@@ -12,7 +12,7 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 
 <title>Mandarin Master</title>
-<meta name="description" content="Mandarin Master — Belajar Bahasa Mandarin dari kosong: Pinyin &amp; Nada, HSK 1–2 (20 Level), Kategori Khas, 18 Perbualan, 10 Kisah Bacaan, Grammar Lab &amp; Writing Lab Hanzi.">
+<meta name="description" content="Mandarin Master — Belajar Bahasa Mandarin dari kosong: Pinyin &amp; Nada, HSK 1–3 (30 Level), 22 Kategori Khas, 30 Perbualan, 18 Kisah Bacaan, Grammar Lab &amp; Writing Lab Hanzi.">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%2310203D'/%3E%3Ccircle cx='50' cy='52' r='28' fill='%23DF92A3'/%3E%3Ccircle cx='40' cy='47' r='4' fill='%2310203D'/%3E%3Ccircle cx='60' cy='47' r='4' fill='%2310203D'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -277,7 +277,7 @@ button:focus-visible,[role="button"]:focus-visible,input:focus-visible{outline:3
         </div>
         <h1 class="logo1">MANDARIN<br>MASTER</h1>
         <p style="color:var(--dp2);font-weight:800;font-size:15px;text-align:center;max-width:270px;margin:0;">
-          Belajar Mandarin dari kosong: Pinyin, Nada, HSK 1–2, Perbualan &amp; Menulis Hanzi
+          Belajar Mandarin dari kosong: Pinyin, Nada, HSK 1–3, Perbualan &amp; Menulis Hanzi
         </p>
       </div>
 
@@ -287,7 +287,7 @@ button:focus-visible,[role="button"]:focus-visible,input:focus-visible{outline:3
           <span class="pil-hud" style="background:var(--dp2);">汉语 2026</span>
         </div>
         <p class="isi1" style="color:var(--nv);">
-          Lengkap dengan Pinyin &amp; Nada, 20 Level (HSK 1–2), 12 Kategori Khas, 18 Situasi Perbualan, 16 Grammar Lab &amp; Kanvas Menulis Hanzi.
+          Lengkap dengan Pinyin &amp; Nada, 30 Level (HSK 1–3), 22 Kategori Khas, 30 Situasi Perbualan, 28 Grammar Lab &amp; Kanvas Menulis Hanzi.
         </p>
         <button class="tb lebar" onclick="masukApp()">Mula Belajar Sekarang</button>
       </div>
@@ -350,7 +350,7 @@ button:focus-visible,[role="button"]:focus-visible,input:focus-visible{outline:3
               <span class="ms">school</span>
             </div>
             <div>
-              <div style="font-weight:800;font-size:16px;color:var(--nv);">Study &amp; Practice (Level 1–20)</div>
+              <div style="font-weight:800;font-size:16px;color:var(--nv);">Study &amp; Practice (Level 1–30)</div>
               <div style="font-size:12px;font-weight:700;color:#475569;"><span id="home-cnt-lvl">Kosa kata, frasa</span> &amp; kuiz visual interaktif</div>
             </div>
           </div>
@@ -389,7 +389,7 @@ button:focus-visible,[role="button"]:focus-visible,input:focus-visible{outline:3
               <span class="ms">forum</span>
             </div>
             <div>
-              <div style="font-weight:800;font-size:16px;color:var(--nv);">Conversation Lab (18 Situasi)</div>
+              <div style="font-weight:800;font-size:16px;color:var(--nv);">Conversation Lab (30 Situasi)</div>
               <div style="font-size:12px;font-weight:700;color:#475569;"><span id="home-cnt-conv">Dialog</span> harian + latihan berlakon bertutur</div>
             </div>
           </div>
@@ -402,7 +402,7 @@ button:focus-visible,[role="button"]:focus-visible,input:focus-visible{outline:3
               <span class="ms">auto_stories</span>
             </div>
             <div>
-              <div style="font-weight:800;font-size:16px;color:var(--nv);">Grammar Lab (16 Topik)</div>
+              <div style="font-weight:800;font-size:16px;color:var(--nv);">Grammar Lab (28 Topik)</div>
               <div style="font-size:12px;font-weight:700;color:#475569;">Susunan ayat, 了, 吗, 把 &amp; Formula</div>
             </div>
           </div>
@@ -474,7 +474,7 @@ button:focus-visible,[role="button"]:focus-visible,input:focus-visible{outline:3
     <section id="scr-levels" class="screen bg-pink-dots">
       <div style="display:flex;align-items:center;justify-content:space-between;">
         <button class="rb nv" onclick="bukaSkim('scr-home')" aria-label="Kembali"><span class="ms">arrow_back</span></button>
-        <h2 class="jd1">20 Level HSK 1–2</h2>
+        <h2 class="jd1">30 Level HSK 1–3</h2>
         <div class="rb ghost"></div>
       </div>
       <div id="list-levels" style="display:flex;flex-direction:column;gap:12px;"></div>
@@ -494,7 +494,7 @@ button:focus-visible,[role="button"]:focus-visible,input:focus-visible{outline:3
     <section id="scr-conv" class="screen bg-pink-dots">
       <div style="display:flex;align-items:center;justify-content:space-between;">
         <button class="rb nv" onclick="bukaSkim('scr-home')" aria-label="Kembali"><span class="ms">arrow_back</span></button>
-        <h2 class="jd1">18 Situasi Dialog</h2>
+        <h2 class="jd1">30 Situasi Dialog</h2>
         <div class="rb ghost"></div>
       </div>
       <input type="text" id="cari-conv" oninput="tapisConv()" placeholder="Cari situasi (cth: Restoran, Hotel, Kafe)..." style="width:100%;padding:12px 16px;border-radius:18px;border:3px solid var(--ink);font-family:'Nunito',sans-serif;font-weight:700;font-size:14px;">
@@ -2470,6 +2470,772 @@ const writingData = [
    "Gurisan 2: Garis tegak ke bawah",
    "Gurisan 3: Garis melintang ke kanan"
   ]
+ },
+ {
+  "char": "川",
+  "rumi": "chuān",
+  "type": "Sungai · 3 gurisan",
+  "kat": "mudah",
+  "gur": [
+   {
+    "t": "garis",
+    "p": [
+     [
+      30,
+      18
+     ],
+     [
+      24,
+      82
+     ]
+    ]
+   },
+   {
+    "t": "garis",
+    "p": [
+     [
+      50,
+      18
+     ],
+     [
+      50,
+      82
+     ]
+    ]
+   },
+   {
+    "t": "garis",
+    "p": [
+     [
+      76,
+      18
+     ],
+     [
+      76,
+      82
+     ]
+    ]
+   }
+  ],
+  "nota": [
+   "Gurisan 1: Sapuan serong ke kiri bawah",
+   "Gurisan 2: Garis tegak ke bawah",
+   "Gurisan 3: Garis tegak ke bawah"
+  ]
+ },
+ {
+  "char": "千",
+  "rumi": "qiān",
+  "type": "Seribu · 3 gurisan",
+  "kat": "mudah",
+  "gur": [
+   {
+    "t": "garis",
+    "p": [
+     [
+      64,
+      16
+     ],
+     [
+      34,
+      32
+     ]
+    ]
+   },
+   {
+    "t": "garis",
+    "p": [
+     [
+      16,
+      44
+     ],
+     [
+      84,
+      44
+     ]
+    ]
+   },
+   {
+    "t": "garis",
+    "p": [
+     [
+      50,
+      44
+     ],
+     [
+      50,
+      88
+     ]
+    ]
+   }
+  ],
+  "nota": [
+   "Gurisan 1: Sapuan serong ke kiri bawah",
+   "Gurisan 2: Garis melintang ke kanan",
+   "Gurisan 3: Garis tegak ke bawah"
+  ]
+ },
+ {
+  "char": "又",
+  "rumi": "yòu",
+  "type": "Lagi / pula · 2 gurisan",
+  "kat": "mudah",
+  "gur": [
+   {
+    "t": "garis",
+    "p": [
+     [
+      18,
+      24
+     ],
+     [
+      78,
+      24
+     ],
+     [
+      24,
+      80
+     ]
+    ]
+   },
+   {
+    "t": "garis",
+    "p": [
+     [
+      32,
+      44
+     ],
+     [
+      84,
+      82
+     ]
+    ]
+   }
+  ],
+  "nota": [
+   "Gurisan 1: Garis berpatah (ikut sudut)",
+   "Gurisan 2: Sapuan serong ke kanan bawah"
+  ]
+ },
+ {
+  "char": "力",
+  "rumi": "lì",
+  "type": "Kekuatan · 2 gurisan",
+  "kat": "mudah",
+  "gur": [
+   {
+    "t": "garis",
+    "p": [
+     [
+      22,
+      34
+     ],
+     [
+      72,
+      34
+     ],
+     [
+      72,
+      82
+     ]
+    ]
+   },
+   {
+    "t": "garis",
+    "p": [
+     [
+      46,
+      14
+     ],
+     [
+      46,
+      50
+     ],
+     [
+      20,
+      84
+     ]
+    ]
+   }
+  ],
+  "nota": [
+   "Gurisan 1: Garis berpatah (ikut sudut)",
+   "Gurisan 2: Sapuan serong ke kiri bawah"
+  ]
+ },
+ {
+  "char": "刀",
+  "rumi": "dāo",
+  "type": "Pisau · 2 gurisan",
+  "kat": "mudah",
+  "gur": [
+   {
+    "t": "garis",
+    "p": [
+     [
+      24,
+      22
+     ],
+     [
+      76,
+      22
+     ],
+     [
+      76,
+      80
+     ]
+    ]
+   },
+   {
+    "t": "garis",
+    "p": [
+     [
+      52,
+      22
+     ],
+     [
+      46,
+      56
+     ],
+     [
+      20,
+      84
+     ]
+    ]
+   }
+  ],
+  "nota": [
+   "Gurisan 1: Garis berpatah (ikut sudut)",
+   "Gurisan 2: Sapuan serong ke kiri bawah"
+  ]
+ },
+ {
+  "char": "了",
+  "rumi": "le / liǎo",
+  "type": "Partikel selesai · 2 gurisan",
+  "kat": "mudah",
+  "gur": [
+   {
+    "t": "garis",
+    "p": [
+     [
+      24,
+      22
+     ],
+     [
+      74,
+      22
+     ],
+     [
+      40,
+      52
+     ]
+    ]
+   },
+   {
+    "t": "garis",
+    "p": [
+     [
+      50,
+      40
+     ],
+     [
+      50,
+      84
+     ],
+     [
+      42,
+      80
+     ]
+    ]
+   }
+  ],
+  "nota": [
+   "Gurisan 1: Garis berpatah (ikut sudut)",
+   "Gurisan 2: Garis berpatah (ikut sudut)"
+  ]
+ },
+ {
+  "char": "太",
+  "rumi": "tài",
+  "type": "Terlalu / sangat · 4 gurisan",
+  "kat": "sederhana",
+  "gur": [
+   {
+    "t": "garis",
+    "p": [
+     [
+      14,
+      38
+     ],
+     [
+      86,
+      38
+     ]
+    ]
+   },
+   {
+    "t": "garis",
+    "p": [
+     [
+      52,
+      14
+     ],
+     [
+      18,
+      84
+     ]
+    ]
+   },
+   {
+    "t": "garis",
+    "p": [
+     [
+      52,
+      38
+     ],
+     [
+      86,
+      84
+     ]
+    ]
+   },
+   {
+    "t": "garis",
+    "p": [
+     [
+      60,
+      66
+     ],
+     [
+      70,
+      78
+     ]
+    ]
+   }
+  ],
+  "nota": [
+   "Gurisan 1: Garis melintang ke kanan",
+   "Gurisan 2: Sapuan serong ke kiri bawah",
+   "Gurisan 3: Sapuan serong ke kanan bawah",
+   "Gurisan 4: Titik pendek"
+  ]
+ },
+ {
+  "char": "本",
+  "rumi": "běn",
+  "type": "Buku (pembilang) / asal · 5 gurisan",
+  "kat": "lanjut",
+  "gur": [
+   {
+    "t": "garis",
+    "p": [
+     [
+      14,
+      38
+     ],
+     [
+      86,
+      38
+     ]
+    ]
+   },
+   {
+    "t": "garis",
+    "p": [
+     [
+      50,
+      14
+     ],
+     [
+      50,
+      86
+     ]
+    ]
+   },
+   {
+    "t": "garis",
+    "p": [
+     [
+      48,
+      40
+     ],
+     [
+      18,
+      78
+     ]
+    ]
+   },
+   {
+    "t": "garis",
+    "p": [
+     [
+      52,
+      40
+     ],
+     [
+      84,
+      78
+     ]
+    ]
+   },
+   {
+    "t": "garis",
+    "p": [
+     [
+      32,
+      70
+     ],
+     [
+      68,
+      70
+     ]
+    ]
+   }
+  ],
+  "nota": [
+   "Gurisan 1: Garis melintang ke kanan",
+   "Gurisan 2: Garis tegak ke bawah",
+   "Gurisan 3: Sapuan serong ke kiri bawah",
+   "Gurisan 4: Sapuan serong ke kanan bawah",
+   "Gurisan 5: Garis melintang ke kanan"
+  ]
+ },
+ {
+  "char": "白",
+  "rumi": "bái",
+  "type": "Putih · 5 gurisan",
+  "kat": "lanjut",
+  "gur": [
+   {
+    "t": "garis",
+    "p": [
+     [
+      48,
+      10
+     ],
+     [
+      38,
+      24
+     ]
+    ]
+   },
+   {
+    "t": "garis",
+    "p": [
+     [
+      28,
+      24
+     ],
+     [
+      28,
+      88
+     ]
+    ]
+   },
+   {
+    "t": "garis",
+    "p": [
+     [
+      28,
+      24
+     ],
+     [
+      72,
+      24
+     ],
+     [
+      72,
+      88
+     ]
+    ]
+   },
+   {
+    "t": "garis",
+    "p": [
+     [
+      28,
+      56
+     ],
+     [
+      72,
+      56
+     ]
+    ]
+   },
+   {
+    "t": "garis",
+    "p": [
+     [
+      28,
+      88
+     ],
+     [
+      72,
+      88
+     ]
+    ]
+   }
+  ],
+  "nota": [
+   "Gurisan 1: Sapuan serong ke kiri bawah",
+   "Gurisan 2: Garis tegak ke bawah",
+   "Gurisan 3: Garis berpatah (ikut sudut)",
+   "Gurisan 4: Garis melintang ke kanan",
+   "Gurisan 5: Garis melintang ke kanan"
+  ]
+ },
+ {
+  "char": "四",
+  "rumi": "sì",
+  "type": "Empat · 5 gurisan",
+  "kat": "lanjut",
+  "gur": [
+   {
+    "t": "garis",
+    "p": [
+     [
+      24,
+      18
+     ],
+     [
+      24,
+      82
+     ]
+    ]
+   },
+   {
+    "t": "garis",
+    "p": [
+     [
+      24,
+      18
+     ],
+     [
+      76,
+      18
+     ],
+     [
+      76,
+      82
+     ]
+    ]
+   },
+   {
+    "t": "garis",
+    "p": [
+     [
+      42,
+      28
+     ],
+     [
+      36,
+      56
+     ]
+    ]
+   },
+   {
+    "t": "garis",
+    "p": [
+     [
+      58,
+      28
+     ],
+     [
+      58,
+      56
+     ],
+     [
+      66,
+      60
+     ]
+    ]
+   },
+   {
+    "t": "garis",
+    "p": [
+     [
+      24,
+      82
+     ],
+     [
+      76,
+      82
+     ]
+    ]
+   }
+  ],
+  "nota": [
+   "Gurisan 1: Garis tegak ke bawah",
+   "Gurisan 2: Garis berpatah (ikut sudut)",
+   "Gurisan 3: Sapuan serong ke kiri bawah",
+   "Gurisan 4: Garis berpatah (ikut sudut)",
+   "Gurisan 5: Garis melintang ke kanan"
+  ]
+ },
+ {
+  "char": "文",
+  "rumi": "wén",
+  "type": "Tulisan / budaya · 4 gurisan",
+  "kat": "sederhana",
+  "gur": [
+   {
+    "t": "garis",
+    "p": [
+     [
+      50,
+      12
+     ],
+     [
+      50,
+      24
+     ]
+    ]
+   },
+   {
+    "t": "garis",
+    "p": [
+     [
+      16,
+      36
+     ],
+     [
+      84,
+      36
+     ]
+    ]
+   },
+   {
+    "t": "garis",
+    "p": [
+     [
+      62,
+      38
+     ],
+     [
+      20,
+      84
+     ]
+    ]
+   },
+   {
+    "t": "garis",
+    "p": [
+     [
+      38,
+      38
+     ],
+     [
+      84,
+      84
+     ]
+    ]
+   }
+  ],
+  "nota": [
+   "Gurisan 1: Titik pendek",
+   "Gurisan 2: Garis melintang ke kanan",
+   "Gurisan 3: Sapuan serong ke kiri bawah",
+   "Gurisan 4: Sapuan serong ke kanan bawah"
+  ]
+ },
+ {
+  "char": "早",
+  "rumi": "zǎo",
+  "type": "Pagi / awal · 6 gurisan",
+  "kat": "lanjut",
+  "gur": [
+   {
+    "t": "garis",
+    "p": [
+     [
+      30,
+      12
+     ],
+     [
+      30,
+      48
+     ]
+    ]
+   },
+   {
+    "t": "garis",
+    "p": [
+     [
+      30,
+      12
+     ],
+     [
+      70,
+      12
+     ],
+     [
+      70,
+      48
+     ]
+    ]
+   },
+   {
+    "t": "garis",
+    "p": [
+     [
+      30,
+      30
+     ],
+     [
+      70,
+      30
+     ]
+    ]
+   },
+   {
+    "t": "garis",
+    "p": [
+     [
+      30,
+      48
+     ],
+     [
+      70,
+      48
+     ]
+    ]
+   },
+   {
+    "t": "garis",
+    "p": [
+     [
+      16,
+      64
+     ],
+     [
+      84,
+      64
+     ]
+    ]
+   },
+   {
+    "t": "garis",
+    "p": [
+     [
+      50,
+      48
+     ],
+     [
+      50,
+      90
+     ]
+    ]
+   }
+  ],
+  "nota": [
+   "Gurisan 1: Garis tegak ke bawah",
+   "Gurisan 2: Garis berpatah (ikut sudut)",
+   "Gurisan 3: Garis melintang ke kanan",
+   "Gurisan 4: Garis melintang ke kanan",
+   "Gurisan 5: Garis melintang ke kanan",
+   "Gurisan 6: Garis tegak ke bawah"
+  ]
  }
 ];
 
@@ -4413,6 +5179,1876 @@ const levelsData = [
     "stroke": "kata tanya"
    }
   ]
+ },
+ {
+  "id": 21,
+  "title": "HSK 3 · Level 21: Sekolah & Belajar",
+  "desc": "Perkataan tentang sekolah, kelas dan cara belajar.",
+  "items": [
+   {
+    "char": "班",
+    "rumi": "bān",
+    "desc": "Kelas",
+    "stroke": "kata nama / 我们班有三十个学生。Wǒmen bān yǒu sānshí gè xuésheng."
+   },
+   {
+    "char": "成绩",
+    "rumi": "chéngjì",
+    "desc": "Keputusan; prestasi",
+    "stroke": "kata nama / 他的成绩很好。Tā de chéngjì hěn hǎo."
+   },
+   {
+    "char": "词典",
+    "rumi": "cídiǎn",
+    "desc": "Kamus",
+    "stroke": "kata nama / 我有一本词典。Wǒ yǒu yì běn cídiǎn."
+   },
+   {
+    "char": "复习",
+    "rumi": "fùxí",
+    "desc": "Mengulang kaji",
+    "stroke": "kata kerja / 考试前要复习。Kǎoshì qián yào fùxí."
+   },
+   {
+    "char": "黑板",
+    "rumi": "hēibǎn",
+    "desc": "Papan hitam",
+    "stroke": "kata nama / 老师在黑板上写字。Lǎoshī zài hēibǎn shang xiě zì."
+   },
+   {
+    "char": "回答",
+    "rumi": "huídá",
+    "desc": "Menjawab",
+    "stroke": "kata kerja / 请回答这个问题。Qǐng huídá zhège wèntí."
+   },
+   {
+    "char": "句子",
+    "rumi": "jùzi",
+    "desc": "Ayat",
+    "stroke": "kata nama / 请读这个句子。Qǐng dú zhège jùzi."
+   },
+   {
+    "char": "练习",
+    "rumi": "liànxí",
+    "desc": "Latihan; berlatih",
+    "stroke": "kata kerja / kata nama / 每天练习写字。Měitiān liànxí xiě zì."
+   },
+   {
+    "char": "年级",
+    "rumi": "niánjí",
+    "desc": "Darjah; tahun (di sekolah)",
+    "stroke": "kata nama / 我哥哥上五年级。Wǒ gēge shàng wǔ niánjí."
+   },
+   {
+    "char": "数学",
+    "rumi": "shùxué",
+    "desc": "Matematik",
+    "stroke": "kata nama / 我喜欢数学。Wǒ xǐhuan shùxué."
+   },
+   {
+    "char": "体育",
+    "rumi": "tǐyù",
+    "desc": "Pendidikan jasmani; sukan",
+    "stroke": "kata nama / 今天有体育课。Jīntiān yǒu tǐyù kè."
+   },
+   {
+    "char": "图书馆",
+    "rumi": "túshūguǎn",
+    "desc": "Perpustakaan",
+    "stroke": "kata nama / 我在图书馆看书。Wǒ zài túshūguǎn kàn shū."
+   },
+   {
+    "char": "校长",
+    "rumi": "xiàozhǎng",
+    "desc": "Pengetua; guru besar",
+    "stroke": "kata nama / 校长很和气。Xiàozhǎng hěn héqi."
+   },
+   {
+    "char": "作业",
+    "rumi": "zuòyè",
+    "desc": "Kerja rumah",
+    "stroke": "kata nama / 我做完作业了。Wǒ zuòwán zuòyè le."
+   },
+   {
+    "char": "笔记本",
+    "rumi": "bǐjìběn",
+    "desc": "Buku nota",
+    "stroke": "kata nama / 我买了一个笔记本。Wǒ mǎi le yí gè bǐjìběn."
+   },
+   {
+    "char": "迟到",
+    "rumi": "chídào",
+    "desc": "Lewat; terlambat",
+    "stroke": "kata kerja / 我今天迟到了。Wǒ jīntiān chídào le."
+   },
+   {
+    "char": "讲",
+    "rumi": "jiǎng",
+    "desc": "Bercakap; menerangkan",
+    "stroke": "kata kerja / 老师在讲故事。Lǎoshī zài jiǎng gùshi."
+   },
+   {
+    "char": "教",
+    "rumi": "jiāo",
+    "desc": "Mengajar",
+    "stroke": "kata kerja / 他教我们汉语。Tā jiāo wǒmen Hànyǔ."
+   },
+   {
+    "char": "聪明",
+    "rumi": "cōngmíng",
+    "desc": "Bijak; pintar",
+    "stroke": "kata sifat / 这个孩子很聪明。Zhège háizi hěn cōngmíng."
+   },
+   {
+    "char": "努力",
+    "rumi": "nǔlì",
+    "desc": "Rajin berusaha",
+    "stroke": "kata sifat / kata kerja / 他学习很努力。Tā xuéxí hěn nǔlì."
+   },
+   {
+    "char": "认真",
+    "rumi": "rènzhēn",
+    "desc": "Bersungguh-sungguh",
+    "stroke": "kata sifat / 她做事很认真。Tā zuòshì hěn rènzhēn."
+   },
+   {
+    "char": "明白",
+    "rumi": "míngbai",
+    "desc": "Faham; jelas",
+    "stroke": "kata kerja / kata sifat / 我明白了。Wǒ míngbai le."
+   },
+   {
+    "char": "了解",
+    "rumi": "liǎojiě",
+    "desc": "Memahami; mengetahui dengan jelas",
+    "stroke": "kata kerja / 我想了解中国文化。Wǒ xiǎng liǎojiě Zhōngguó wénhuà."
+   },
+   {
+    "char": "清楚",
+    "rumi": "qīngchu",
+    "desc": "Jelas",
+    "stroke": "kata sifat / 老师讲得很清楚。Lǎoshī jiǎng de hěn qīngchu."
+   },
+   {
+    "char": "容易",
+    "rumi": "róngyì",
+    "desc": "Mudah",
+    "stroke": "kata sifat / 这个问题很容易。Zhège wèntí hěn róngyì."
+   },
+   {
+    "char": "难",
+    "rumi": "nán",
+    "desc": "Susah; sukar",
+    "stroke": "kata sifat / 数学有点儿难。Shùxué yǒudiǎnr nán."
+   },
+   {
+    "char": "简单",
+    "rumi": "jiǎndān",
+    "desc": "Ringkas; mudah",
+    "stroke": "kata sifat / 这道题很简单。Zhè dào tí hěn jiǎndān."
+   },
+   {
+    "char": "中文",
+    "rumi": "zhōngwén",
+    "desc": "Bahasa Cina (tulisan/bahasa)",
+    "stroke": "kata nama / 他会说中文。Tā huì shuō Zhōngwén."
+   },
+   {
+    "char": "文化",
+    "rumi": "wénhuà",
+    "desc": "Budaya",
+    "stroke": "kata nama / 我喜欢不同的文化。Wǒ xǐhuan bùtóng de wénhuà."
+   },
+   {
+    "char": "历史",
+    "rumi": "lìshǐ",
+    "desc": "Sejarah",
+    "stroke": "kata nama / 他喜欢历史。Tā xǐhuan lìshǐ."
+   }
+  ]
+ },
+ {
+  "id": 22,
+  "title": "HSK 3 · Level 22: Kerja & Pejabat",
+  "desc": "Perkataan tentang tempat kerja, mesyuarat dan membuat keputusan.",
+  "items": [
+   {
+    "char": "办公室",
+    "rumi": "bàngōngshì",
+    "desc": "Pejabat",
+    "stroke": "kata nama / 爸爸在办公室。Bàba zài bàngōngshì."
+   },
+   {
+    "char": "会议",
+    "rumi": "huìyì",
+    "desc": "Mesyuarat",
+    "stroke": "kata nama / 下午有一个会议。Xiàwǔ yǒu yí gè huìyì."
+   },
+   {
+    "char": "经理",
+    "rumi": "jīnglǐ",
+    "desc": "Pengurus",
+    "stroke": "kata nama / 经理今天很忙。Jīnglǐ jīntiān hěn máng."
+   },
+   {
+    "char": "同事",
+    "rumi": "tóngshì",
+    "desc": "Rakan sekerja",
+    "stroke": "kata nama / 他是我的同事。Tā shì wǒ de tóngshì."
+   },
+   {
+    "char": "电子邮件",
+    "rumi": "diànzǐ yóujiàn",
+    "desc": "E-mel",
+    "stroke": "kata nama / 我给他发了电子邮件。Wǒ gěi tā fā le diànzǐ yóujiàn."
+   },
+   {
+    "char": "参加",
+    "rumi": "cānjiā",
+    "desc": "Menyertai",
+    "stroke": "kata kerja / 我想参加比赛。Wǒ xiǎng cānjiā bǐsài."
+   },
+   {
+    "char": "帮忙",
+    "rumi": "bāngmáng",
+    "desc": "Membantu; menolong",
+    "stroke": "kata kerja / 请你帮忙。Qǐng nǐ bāngmáng."
+   },
+   {
+    "char": "办法",
+    "rumi": "bànfǎ",
+    "desc": "Cara; kaedah",
+    "stroke": "kata nama / 我有一个好办法。Wǒ yǒu yí gè hǎo bànfǎ."
+   },
+   {
+    "char": "解决",
+    "rumi": "jiějué",
+    "desc": "Menyelesaikan",
+    "stroke": "kata kerja / 问题解决了。Wèntí jiějué le."
+   },
+   {
+    "char": "决定",
+    "rumi": "juédìng",
+    "desc": "Memutuskan; keputusan",
+    "stroke": "kata kerja / kata nama / 我决定去北京。Wǒ juédìng qù Běijīng."
+   },
+   {
+    "char": "打算",
+    "rumi": "dǎsuàn",
+    "desc": "Bercadang; merancang",
+    "stroke": "kata kerja / 你打算做什么?Nǐ dǎsuàn zuò shénme?"
+   },
+   {
+    "char": "机会",
+    "rumi": "jīhuì",
+    "desc": "Peluang",
+    "stroke": "kata nama / 这是一个好机会。Zhè shì yí gè hǎo jīhuì."
+   },
+   {
+    "char": "需要",
+    "rumi": "xūyào",
+    "desc": "Memerlukan",
+    "stroke": "kata kerja / 我需要你的帮助。Wǒ xūyào nǐ de bāngzhù."
+   },
+   {
+    "char": "要求",
+    "rumi": "yāoqiú",
+    "desc": "Meminta; permintaan; syarat",
+    "stroke": "kata kerja / kata nama / 老师要求我们早到。Lǎoshī yāoqiú wǒmen zǎo dào."
+   },
+   {
+    "char": "同意",
+    "rumi": "tóngyì",
+    "desc": "Setuju",
+    "stroke": "kata kerja / 我同意你的看法。Wǒ tóngyì nǐ de kànfǎ."
+   },
+   {
+    "char": "完成",
+    "rumi": "wánchéng",
+    "desc": "Menyiapkan; menyempurnakan",
+    "stroke": "kata kerja / 我完成了工作。Wǒ wánchéng le gōngzuò."
+   },
+   {
+    "char": "结束",
+    "rumi": "jiéshù",
+    "desc": "Tamat; berakhir",
+    "stroke": "kata kerja / 会议结束了。Huìyì jiéshù le."
+   },
+   {
+    "char": "检查",
+    "rumi": "jiǎnchá",
+    "desc": "Memeriksa",
+    "stroke": "kata kerja / 请检查一下。Qǐng jiǎnchá yíxià."
+   },
+   {
+    "char": "必须",
+    "rumi": "bìxū",
+    "desc": "Mesti; wajib",
+    "stroke": "kata keterangan / 我们必须早点儿走。Wǒmen bìxū zǎodiǎnr zǒu."
+   },
+   {
+    "char": "应该",
+    "rumi": "yīnggāi",
+    "desc": "Patut; seharusnya",
+    "stroke": "kata kerja bantu / 你应该多休息。Nǐ yīnggāi duō xiūxi."
+   },
+   {
+    "char": "愿意",
+    "rumi": "yuànyì",
+    "desc": "Sudi; rela",
+    "stroke": "kata kerja / 我愿意帮你。Wǒ yuànyì bāng nǐ."
+   },
+   {
+    "char": "银行",
+    "rumi": "yínháng",
+    "desc": "Bank",
+    "stroke": "kata nama / 银行九点开门。Yínháng jiǔ diǎn kāimén."
+   },
+   {
+    "char": "影响",
+    "rumi": "yǐngxiǎng",
+    "desc": "Pengaruh; mempengaruhi",
+    "stroke": "kata nama / kata kerja / 天气影响心情。Tiānqì yǐngxiǎng xīnqíng."
+   },
+   {
+    "char": "选择",
+    "rumi": "xuǎnzé",
+    "desc": "Memilih; pilihan",
+    "stroke": "kata kerja / kata nama / 你选择哪个?Nǐ xuǎnzé nǎge?"
+   },
+   {
+    "char": "变化",
+    "rumi": "biànhuà",
+    "desc": "Perubahan",
+    "stroke": "kata nama / 城市变化很大。Chéngshì biànhuà hěn dà."
+   },
+   {
+    "char": "主要",
+    "rumi": "zhǔyào",
+    "desc": "Utama",
+    "stroke": "kata sifat / 这是主要的问题。Zhè shì zhǔyào de wèntí."
+   },
+   {
+    "char": "重要",
+    "rumi": "zhòngyào",
+    "desc": "Penting",
+    "stroke": "kata sifat / 健康很重要。Jiànkāng hěn zhòngyào."
+   },
+   {
+    "char": "经常",
+    "rumi": "jīngcháng",
+    "desc": "Selalu; kerap",
+    "stroke": "kata keterangan / 他经常迟到。Tā jīngcháng chídào."
+   },
+   {
+    "char": "关系",
+    "rumi": "guānxi",
+    "desc": "Hubungan",
+    "stroke": "kata nama / 我们关系很好。Wǒmen guānxi hěn hǎo."
+   },
+   {
+    "char": "关心",
+    "rumi": "guānxīn",
+    "desc": "Mengambil berat",
+    "stroke": "kata kerja / 妈妈很关心我。Māma hěn guānxīn wǒ."
+   }
+  ]
+ },
+ {
+  "id": 23,
+  "title": "HSK 3 · Level 23: Perjalanan & Tempat",
+  "desc": "Perkataan untuk bergerak, arah dan tempat di bandar.",
+  "items": [
+   {
+    "char": "地铁",
+    "rumi": "dìtiě",
+    "desc": "Kereta api bawah tanah (MRT)",
+    "stroke": "kata nama / 我坐地铁去学校。Wǒ zuò dìtiě qù xuéxiào."
+   },
+   {
+    "char": "地图",
+    "rumi": "dìtú",
+    "desc": "Peta",
+    "stroke": "kata nama / 请看地图。Qǐng kàn dìtú."
+   },
+   {
+    "char": "护照",
+    "rumi": "hùzhào",
+    "desc": "Pasport",
+    "stroke": "kata nama / 别忘了带护照。Bié wàng le dài hùzhào."
+   },
+   {
+    "char": "行李箱",
+    "rumi": "xínglǐxiāng",
+    "desc": "Bagasi; beg pakaian",
+    "stroke": "kata nama / 我的行李箱很重。Wǒ de xínglǐxiāng hěn zhòng."
+   },
+   {
+    "char": "街道",
+    "rumi": "jiēdào",
+    "desc": "Jalan; lorong",
+    "stroke": "kata nama / 这条街道很干净。Zhè tiáo jiēdào hěn gānjìng."
+   },
+   {
+    "char": "城市",
+    "rumi": "chéngshì",
+    "desc": "Bandar; bandar raya",
+    "stroke": "kata nama / 北京是大城市。Běijīng shì dà chéngshì."
+   },
+   {
+    "char": "国家",
+    "rumi": "guójiā",
+    "desc": "Negara",
+    "stroke": "kata nama / 中国是一个大国家。Zhōngguó shì yí gè dà guójiā."
+   },
+   {
+    "char": "世界",
+    "rumi": "shìjiè",
+    "desc": "Dunia",
+    "stroke": "kata nama / 世界很大。Shìjiè hěn dà."
+   },
+   {
+    "char": "骑",
+    "rumi": "qí",
+    "desc": "Menunggang; menaiki",
+    "stroke": "kata kerja / 我骑自行车上学。Wǒ qí zìxíngchē shàngxué."
+   },
+   {
+    "char": "自行车",
+    "rumi": "zìxíngchē",
+    "desc": "Basikal",
+    "stroke": "kata nama / 他有一辆新自行车。Tā yǒu yí liàng xīn zìxíngchē."
+   },
+   {
+    "char": "辆",
+    "rumi": "liàng",
+    "desc": "Penjodoh bilangan kenderaan",
+    "stroke": "penjodoh bilangan / 一辆车。Yí liàng chē."
+   },
+   {
+    "char": "站",
+    "rumi": "zhàn",
+    "desc": "Stesen; berdiri",
+    "stroke": "kata nama / kata kerja / 地铁站在前面。Dìtiězhàn zài qiánmiàn."
+   },
+   {
+    "char": "经过",
+    "rumi": "jīngguò",
+    "desc": "Melalui; melewati",
+    "stroke": "kata kerja / 我每天经过这里。Wǒ měitiān jīngguò zhèlǐ."
+   },
+   {
+    "char": "离开",
+    "rumi": "líkāi",
+    "desc": "Meninggalkan",
+    "stroke": "kata kerja / 他八点离开家。Tā bā diǎn líkāi jiā."
+   },
+   {
+    "char": "搬",
+    "rumi": "bān",
+    "desc": "Mengangkat; berpindah (rumah)",
+    "stroke": "kata kerja / 我们要搬家。Wǒmen yào bānjiā."
+   },
+   {
+    "char": "换",
+    "rumi": "huàn",
+    "desc": "Menukar; bertukar",
+    "stroke": "kata kerja / 我要换车。Wǒ yào huàn chē."
+   },
+   {
+    "char": "接",
+    "rumi": "jiē",
+    "desc": "Menjemput; menyambut; menjawab (panggilan)",
+    "stroke": "kata kerja / 我去机场接你。Wǒ qù jīchǎng jiē nǐ."
+   },
+   {
+    "char": "带",
+    "rumi": "dài",
+    "desc": "Membawa",
+    "stroke": "kata kerja / 请带好你的书。Qǐng dài hǎo nǐ de shū."
+   },
+   {
+    "char": "拿",
+    "rumi": "ná",
+    "desc": "Mengambil; memegang",
+    "stroke": "kata kerja / 请拿一下这个。Qǐng ná yíxià zhège."
+   },
+   {
+    "char": "向",
+    "rumi": "xiàng",
+    "desc": "Ke arah; menghala",
+    "stroke": "kata depan / 向前走。Xiàng qián zǒu."
+   },
+   {
+    "char": "北方",
+    "rumi": "běifāng",
+    "desc": "Utara; kawasan utara",
+    "stroke": "kata nama / 北方的冬天很冷。Běifāng de dōngtiān hěn lěng."
+   },
+   {
+    "char": "东",
+    "rumi": "dōng",
+    "desc": "Timur",
+    "stroke": "kata nama / 太阳从东边出来。Tàiyáng cóng dōngbian chūlái."
+   },
+   {
+    "char": "南",
+    "rumi": "nán",
+    "desc": "Selatan",
+    "stroke": "kata nama / 我家在学校的南边。Wǒ jiā zài xuéxiào de nánbian."
+   },
+   {
+    "char": "西",
+    "rumi": "xī",
+    "desc": "Barat",
+    "stroke": "kata nama / 太阳在西边下山。Tàiyáng zài xībian xiàshān."
+   },
+   {
+    "char": "中间",
+    "rumi": "zhōngjiān",
+    "desc": "Tengah; antara",
+    "stroke": "kata nama / 他站在中间。Tā zhàn zài zhōngjiān."
+   },
+   {
+    "char": "地方",
+    "rumi": "dìfang",
+    "desc": "Tempat",
+    "stroke": "kata nama / 这个地方很漂亮。Zhège dìfang hěn piàoliang."
+   },
+   {
+    "char": "楼",
+    "rumi": "lóu",
+    "desc": "Bangunan bertingkat; tingkat",
+    "stroke": "kata nama / 我家住在三楼。Wǒ jiā zhù zài sān lóu."
+   },
+   {
+    "char": "层",
+    "rumi": "céng",
+    "desc": "Tingkat; lapisan",
+    "stroke": "penjodoh bilangan / 这个楼有十层。Zhège lóu yǒu shí céng."
+   },
+   {
+    "char": "电梯",
+    "rumi": "diàntī",
+    "desc": "Lif",
+    "stroke": "kata nama / 我们坐电梯上去。Wǒmen zuò diàntī shàngqù."
+   },
+   {
+    "char": "见面",
+    "rumi": "jiànmiàn",
+    "desc": "Berjumpa",
+    "stroke": "kata kerja / 我们明天见面。Wǒmen míngtiān jiànmiàn."
+   }
+  ]
+ },
+ {
+  "id": 24,
+  "title": "HSK 3 · Level 24: Kesihatan & Badan",
+  "desc": "Perkataan tentang anggota badan, kesihatan dan keadaan diri.",
+  "items": [
+   {
+    "char": "鼻子",
+    "rumi": "bízi",
+    "desc": "Hidung",
+    "stroke": "kata nama / 他的鼻子很大。Tā de bízi hěn dà."
+   },
+   {
+    "char": "耳朵",
+    "rumi": "ěrduo",
+    "desc": "Telinga",
+    "stroke": "kata nama / 我的耳朵很疼。Wǒ de ěrduo hěn téng."
+   },
+   {
+    "char": "脸",
+    "rumi": "liǎn",
+    "desc": "Muka",
+    "stroke": "kata nama / 她的脸红了。Tā de liǎn hóng le."
+   },
+   {
+    "char": "嘴",
+    "rumi": "zuǐ",
+    "desc": "Mulut",
+    "stroke": "kata nama / 请张开嘴。Qǐng zhāngkāi zuǐ."
+   },
+   {
+    "char": "头发",
+    "rumi": "tóufa",
+    "desc": "Rambut",
+    "stroke": "kata nama / 她的头发很长。Tā de tóufa hěn cháng."
+   },
+   {
+    "char": "腿",
+    "rumi": "tuǐ",
+    "desc": "Kaki (dari paha ke tapak)",
+    "stroke": "kata nama / 我的腿很累。Wǒ de tuǐ hěn lèi."
+   },
+   {
+    "char": "脚",
+    "rumi": "jiǎo",
+    "desc": "Kaki (tapak)",
+    "stroke": "kata nama / 我的脚疼。Wǒ de jiǎo téng."
+   },
+   {
+    "char": "疼",
+    "rumi": "téng",
+    "desc": "Sakit",
+    "stroke": "kata sifat / 我头疼。Wǒ tóu téng."
+   },
+   {
+    "char": "感冒",
+    "rumi": "gǎnmào",
+    "desc": "Selesema; demam selsema",
+    "stroke": "kata nama / kata kerja / 我感冒了。Wǒ gǎnmào le."
+   },
+   {
+    "char": "发烧",
+    "rumi": "fāshāo",
+    "desc": "Demam",
+    "stroke": "kata kerja / 他发烧了。Tā fāshāo le."
+   },
+   {
+    "char": "健康",
+    "rumi": "jiànkāng",
+    "desc": "Sihat; kesihatan",
+    "stroke": "kata sifat / kata nama / 祝你身体健康。Zhù nǐ shēntǐ jiànkāng."
+   },
+   {
+    "char": "锻炼",
+    "rumi": "duànliàn",
+    "desc": "Bersenam",
+    "stroke": "kata kerja / 我每天锻炼身体。Wǒ měitiān duànliàn shēntǐ."
+   },
+   {
+    "char": "洗澡",
+    "rumi": "xǐzǎo",
+    "desc": "Mandi",
+    "stroke": "kata kerja / 我晚上洗澡。Wǒ wǎnshang xǐzǎo."
+   },
+   {
+    "char": "刷牙",
+    "rumi": "shuāyá",
+    "desc": "Memberus gigi",
+    "stroke": "kata kerja / 睡觉前要刷牙。Shuìjiào qián yào shuāyá."
+   },
+   {
+    "char": "饿",
+    "rumi": "è",
+    "desc": "Lapar",
+    "stroke": "kata sifat / 我很饿。Wǒ hěn è."
+   },
+   {
+    "char": "渴",
+    "rumi": "kě",
+    "desc": "Dahaga",
+    "stroke": "kata sifat / 我很渴。Wǒ hěn kě."
+   },
+   {
+    "char": "饱",
+    "rumi": "bǎo",
+    "desc": "Kenyang",
+    "stroke": "kata sifat / 我吃饱了。Wǒ chībǎo le."
+   },
+   {
+    "char": "舒服",
+    "rumi": "shūfu",
+    "desc": "Selesa; sihat",
+    "stroke": "kata sifat / 我不太舒服。Wǒ bú tài shūfu."
+   },
+   {
+    "char": "胖",
+    "rumi": "pàng",
+    "desc": "Gemuk",
+    "stroke": "kata sifat / 这只猫很胖。Zhè zhī māo hěn pàng."
+   },
+   {
+    "char": "瘦",
+    "rumi": "shòu",
+    "desc": "Kurus",
+    "stroke": "kata sifat / 他很瘦。Tā hěn shòu."
+   },
+   {
+    "char": "矮",
+    "rumi": "ǎi",
+    "desc": "Pendek (ketinggian)",
+    "stroke": "kata sifat / 我弟弟比我矮。Wǒ dìdi bǐ wǒ ǎi."
+   },
+   {
+    "char": "年轻",
+    "rumi": "niánqīng",
+    "desc": "Muda",
+    "stroke": "kata sifat / 她很年轻。Tā hěn niánqīng."
+   },
+   {
+    "char": "老",
+    "rumi": "lǎo",
+    "desc": "Tua",
+    "stroke": "kata sifat / 爷爷年纪老了。Yéye niánjì lǎo le."
+   },
+   {
+    "char": "担心",
+    "rumi": "dānxīn",
+    "desc": "Bimbang",
+    "stroke": "kata kerja / 别担心。Bié dānxīn."
+   },
+   {
+    "char": "放心",
+    "rumi": "fàngxīn",
+    "desc": "Lega; tenang hati",
+    "stroke": "kata kerja / 你放心吧。Nǐ fàngxīn ba."
+   },
+   {
+    "char": "小心",
+    "rumi": "xiǎoxīn",
+    "desc": "Berhati-hati",
+    "stroke": "kata kerja / 小心!Xiǎoxīn!"
+   },
+   {
+    "char": "生气",
+    "rumi": "shēngqì",
+    "desc": "Marah",
+    "stroke": "kata kerja / 妈妈生气了。Māma shēngqì le."
+   },
+   {
+    "char": "哭",
+    "rumi": "kū",
+    "desc": "Menangis",
+    "stroke": "kata kerja / 小孩哭了。Xiǎohái kū le."
+   },
+   {
+    "char": "公斤",
+    "rumi": "gōngjīn",
+    "desc": "Kilogram",
+    "stroke": "penjodoh bilangan / 一公斤苹果。Yì gōngjīn píngguǒ."
+   },
+   {
+    "char": "照顾",
+    "rumi": "zhàogù",
+    "desc": "Menjaga; menjaga dengan baik",
+    "stroke": "kata kerja / 姐姐照顾弟弟。Jiějie zhàogù dìdi."
+   }
+  ]
+ },
+ {
+  "id": 25,
+  "title": "HSK 3 · Level 25: Rumah & Pakaian",
+  "desc": "Perabot, barang rumah, pakaian dan jiran.",
+  "items": [
+   {
+    "char": "冰箱",
+    "rumi": "bīngxiāng",
+    "desc": "Peti sejuk",
+    "stroke": "kata nama / 牛奶在冰箱里。Niúnǎi zài bīngxiāng lǐ."
+   },
+   {
+    "char": "空调",
+    "rumi": "kōngtiáo",
+    "desc": "Penghawa dingin",
+    "stroke": "kata nama / 请开空调。Qǐng kāi kōngtiáo."
+   },
+   {
+    "char": "灯",
+    "rumi": "dēng",
+    "desc": "Lampu",
+    "stroke": "kata nama / 请关灯。Qǐng guān dēng."
+   },
+   {
+    "char": "厨房",
+    "rumi": "chúfáng",
+    "desc": "Dapur",
+    "stroke": "kata nama / 妈妈在厨房做饭。Māma zài chúfáng zuòfàn."
+   },
+   {
+    "char": "洗手间",
+    "rumi": "xǐshǒujiān",
+    "desc": "Tandas; bilik air",
+    "stroke": "kata nama / 洗手间在哪儿?Xǐshǒujiān zài nǎr?"
+   },
+   {
+    "char": "打扫",
+    "rumi": "dǎsǎo",
+    "desc": "Membersihkan; menyapu",
+    "stroke": "kata kerja / 我打扫房间。Wǒ dǎsǎo fángjiān."
+   },
+   {
+    "char": "干净",
+    "rumi": "gānjìng",
+    "desc": "Bersih",
+    "stroke": "kata sifat / 房间很干净。Fángjiān hěn gānjìng."
+   },
+   {
+    "char": "包",
+    "rumi": "bāo",
+    "desc": "Beg; membungkus",
+    "stroke": "kata nama / 我的包是新的。Wǒ de bāo shì xīn de."
+   },
+   {
+    "char": "帽子",
+    "rumi": "màozi",
+    "desc": "Topi",
+    "stroke": "kata nama / 他戴着一顶帽子。Tā dài zhe yì dǐng màozi."
+   },
+   {
+    "char": "裤子",
+    "rumi": "kùzi",
+    "desc": "Seluar",
+    "stroke": "kata nama / 这条裤子很长。Zhè tiáo kùzi hěn cháng."
+   },
+   {
+    "char": "裙子",
+    "rumi": "qúnzi",
+    "desc": "Skirt (pakaian wanita)",
+    "stroke": "kata nama / 她的裙子很漂亮。Tā de qúnzi hěn piàoliang."
+   },
+   {
+    "char": "衬衫",
+    "rumi": "chènshān",
+    "desc": "Kemeja",
+    "stroke": "kata nama / 我买了一件白衬衫。Wǒ mǎi le yí jiàn bái chènshān."
+   },
+   {
+    "char": "皮鞋",
+    "rumi": "píxié",
+    "desc": "Kasut kulit",
+    "stroke": "kata nama / 爸爸有一双皮鞋。Bàba yǒu yì shuāng píxié."
+   },
+   {
+    "char": "伞",
+    "rumi": "sǎn",
+    "desc": "Payung",
+    "stroke": "kata nama / 下雨了,带伞吧。Xiàyǔ le, dài sǎn ba."
+   },
+   {
+    "char": "双",
+    "rumi": "shuāng",
+    "desc": "Pasang (penjodoh bilangan)",
+    "stroke": "penjodoh bilangan / 一双鞋。Yì shuāng xié."
+   },
+   {
+    "char": "瓶子",
+    "rumi": "píngzi",
+    "desc": "Botol",
+    "stroke": "kata nama / 桌子上有一个瓶子。Zhuōzi shang yǒu yí gè píngzi."
+   },
+   {
+    "char": "盘子",
+    "rumi": "pánzi",
+    "desc": "Pinggan",
+    "stroke": "kata nama / 盘子是干净的。Pánzi shì gānjìng de."
+   },
+   {
+    "char": "碗",
+    "rumi": "wǎn",
+    "desc": "Mangkuk",
+    "stroke": "kata nama / 我吃了一碗米饭。Wǒ chī le yì wǎn mǐfàn."
+   },
+   {
+    "char": "筷子",
+    "rumi": "kuàizi",
+    "desc": "Sepit",
+    "stroke": "kata nama / 他用筷子吃饭。Tā yòng kuàizi chīfàn."
+   },
+   {
+    "char": "照相机",
+    "rumi": "zhàoxiàngjī",
+    "desc": "Kamera",
+    "stroke": "kata nama / 我有一个照相机。Wǒ yǒu yí gè zhàoxiàngjī."
+   },
+   {
+    "char": "照片",
+    "rumi": "zhàopiàn",
+    "desc": "Gambar; foto",
+    "stroke": "kata nama / 这张照片很好看。Zhè zhāng zhàopiàn hěn hǎokàn."
+   },
+   {
+    "char": "信",
+    "rumi": "xìn",
+    "desc": "Surat",
+    "stroke": "kata nama / 我给朋友写了一封信。Wǒ gěi péngyou xiě le yì fēng xìn."
+   },
+   {
+    "char": "邻居",
+    "rumi": "línjū",
+    "desc": "Jiran",
+    "stroke": "kata nama / 我的邻居很友好。Wǒ de línjū hěn yǒuhǎo."
+   },
+   {
+    "char": "花园",
+    "rumi": "huāyuán",
+    "desc": "Taman bunga",
+    "stroke": "kata nama / 花园里有很多花。Huāyuán lǐ yǒu hěn duō huā."
+   },
+   {
+    "char": "放",
+    "rumi": "fàng",
+    "desc": "Meletakkan",
+    "stroke": "kata kerja / 把书放在桌子上。Bǎ shū fàng zài zhuōzi shang."
+   },
+   {
+    "char": "关",
+    "rumi": "guān",
+    "desc": "Menutup; mematikan",
+    "stroke": "kata kerja / 请关门。Qǐng guānmén."
+   },
+   {
+    "char": "旧",
+    "rumi": "jiù",
+    "desc": "Lama; usang",
+    "stroke": "kata sifat / 这本书很旧。Zhè běn shū hěn jiù."
+   },
+   {
+    "char": "超市",
+    "rumi": "chāoshì",
+    "desc": "Pasar raya",
+    "stroke": "kata nama / 我去超市买东西。Wǒ qù chāoshì mǎi dōngxi."
+   },
+   {
+    "char": "阿姨",
+    "rumi": "āyí",
+    "desc": "Mak cik",
+    "stroke": "kata nama / 阿姨,你好!Āyí, nǐ hǎo!"
+   },
+   {
+    "char": "叔叔",
+    "rumi": "shūshu",
+    "desc": "Pak cik",
+    "stroke": "kata nama / 叔叔在公司工作。Shūshu zài gōngsī gōngzuò."
+   }
+  ]
+ },
+ {
+  "id": 26,
+  "title": "HSK 3 · Level 26: Makanan, Bilangan & Tetamu",
+  "desc": "Makanan, penjodoh bilangan, wang dan menyambut tetamu.",
+  "items": [
+   {
+    "char": "菜单",
+    "rumi": "càidān",
+    "desc": "Menu",
+    "stroke": "kata nama / 请给我菜单。Qǐng gěi wǒ càidān."
+   },
+   {
+    "char": "蛋糕",
+    "rumi": "dàngāo",
+    "desc": "Kek",
+    "stroke": "kata nama / 生日有蛋糕。Shēngrì yǒu dàngāo."
+   },
+   {
+    "char": "面包",
+    "rumi": "miànbāo",
+    "desc": "Roti",
+    "stroke": "kata nama / 我早上吃面包。Wǒ zǎoshang chī miànbāo."
+   },
+   {
+    "char": "香蕉",
+    "rumi": "xiāngjiāo",
+    "desc": "Pisang",
+    "stroke": "kata nama / 猴子喜欢香蕉。Hóuzi xǐhuan xiāngjiāo."
+   },
+   {
+    "char": "饮料",
+    "rumi": "yǐnliào",
+    "desc": "Minuman",
+    "stroke": "kata nama / 你想喝什么饮料?Nǐ xiǎng hē shénme yǐnliào?"
+   },
+   {
+    "char": "甜",
+    "rumi": "tián",
+    "desc": "Manis",
+    "stroke": "kata sifat / 这个苹果很甜。Zhège píngguǒ hěn tián."
+   },
+   {
+    "char": "新鲜",
+    "rumi": "xīnxiān",
+    "desc": "Segar",
+    "stroke": "kata sifat / 这些水果很新鲜。Zhèxiē shuǐguǒ hěn xīnxiān."
+   },
+   {
+    "char": "口",
+    "rumi": "kǒu",
+    "desc": "Mulut; penjodoh bilangan (ahli keluarga)",
+    "stroke": "kata nama / 我家有四口人。Wǒ jiā yǒu sì kǒu rén."
+   },
+   {
+    "char": "米",
+    "rumi": "mǐ",
+    "desc": "Meter; beras",
+    "stroke": "kata nama / 他有一米八高。Tā yǒu yì mǐ bā gāo."
+   },
+   {
+    "char": "一共",
+    "rumi": "yígòng",
+    "desc": "Semuanya; jumlah",
+    "stroke": "kata keterangan / 一共多少钱?Yígòng duōshao qián?"
+   },
+   {
+    "char": "半",
+    "rumi": "bàn",
+    "desc": "Setengah",
+    "stroke": "kata bilangan / 现在两点半。Xiànzài liǎng diǎn bàn."
+   },
+   {
+    "char": "万",
+    "rumi": "wàn",
+    "desc": "Sepuluh ribu",
+    "stroke": "kata bilangan / 这里有一万人。Zhèlǐ yǒu yí wàn rén."
+   },
+   {
+    "char": "角",
+    "rumi": "jiǎo",
+    "desc": "Jiao (sepuluh sen RMB)",
+    "stroke": "penjodoh bilangan / 一块五角。Yí kuài wǔ jiǎo."
+   },
+   {
+    "char": "分",
+    "rumi": "fēn",
+    "desc": "Fen (sen); minit; markah",
+    "stroke": "penjodoh bilangan / 我得了九十分。Wǒ dé le jiǔshí fēn."
+   },
+   {
+    "char": "刻",
+    "rumi": "kè",
+    "desc": "Suku jam (15 minit)",
+    "stroke": "penjodoh bilangan / 三点一刻。Sān diǎn yí kè."
+   },
+   {
+    "char": "种",
+    "rumi": "zhǒng",
+    "desc": "Jenis",
+    "stroke": "penjodoh bilangan / 这种水果很好吃。Zhè zhǒng shuǐguǒ hěn hǎochī."
+   },
+   {
+    "char": "只",
+    "rumi": "zhī",
+    "desc": "Ekor (haiwan kecil)",
+    "stroke": "penjodoh bilangan / 一只鸟。Yì zhī niǎo."
+   },
+   {
+    "char": "条",
+    "rumi": "tiáo",
+    "desc": "Penjodoh bilangan benda panjang",
+    "stroke": "penjodoh bilangan / 一条鱼。Yì tiáo yú."
+   },
+   {
+    "char": "位",
+    "rumi": "wèi",
+    "desc": "Orang (penjodoh bilangan hormat)",
+    "stroke": "penjodoh bilangan / 三位客人。Sān wèi kèrén."
+   },
+   {
+    "char": "段",
+    "rumi": "duàn",
+    "desc": "Bahagian; ruas",
+    "stroke": "penjodoh bilangan / 一段时间。Yí duàn shíjiān."
+   },
+   {
+    "char": "满意",
+    "rumi": "mǎnyì",
+    "desc": "Berpuas hati",
+    "stroke": "kata sifat / 我很满意。Wǒ hěn mǎnyì."
+   },
+   {
+    "char": "花",
+    "rumi": "huā",
+    "desc": "Bunga; membelanjakan",
+    "stroke": "kata nama / kata kerja / 我花了五十块。Wǒ huā le wǔshí kuài."
+   },
+   {
+    "char": "差",
+    "rumi": "chà",
+    "desc": "Kurang; buruk",
+    "stroke": "kata sifat / 差五分三点。Chà wǔ fēn sān diǎn."
+   },
+   {
+    "char": "比较",
+    "rumi": "bǐjiào",
+    "desc": "Agak; membandingkan",
+    "stroke": "kata keterangan / 今天比较冷。Jīntiān bǐjiào lěng."
+   },
+   {
+    "char": "欢迎",
+    "rumi": "huānyíng",
+    "desc": "Selamat datang; menyambut",
+    "stroke": "kata kerja / 欢迎你来我家。Huānyíng nǐ lái wǒ jiā."
+   },
+   {
+    "char": "客人",
+    "rumi": "kèrén",
+    "desc": "Tetamu",
+    "stroke": "kata nama / 客人来了。Kèrén lái le."
+   },
+   {
+    "char": "爷爷",
+    "rumi": "yéye",
+    "desc": "Datuk (sebelah bapa)",
+    "stroke": "kata nama / 爷爷七十岁了。Yéye qīshí suì le."
+   },
+   {
+    "char": "奶奶",
+    "rumi": "nǎinai",
+    "desc": "Nenek (sebelah bapa)",
+    "stroke": "kata nama / 奶奶做的菜很好吃。Nǎinai zuò de cài hěn hǎochī."
+   },
+   {
+    "char": "借",
+    "rumi": "jiè",
+    "desc": "Meminjam",
+    "stroke": "kata kerja / 我想借一本书。Wǒ xiǎng jiè yì běn shū."
+   },
+   {
+    "char": "用",
+    "rumi": "yòng",
+    "desc": "Menggunakan",
+    "stroke": "kata kerja / 我用手机看书。Wǒ yòng shǒujī kàn shū."
+   }
+  ]
+ },
+ {
+  "id": 27,
+  "title": "HSK 3 · Level 27: Perasaan & Sifat",
+  "desc": "Perkataan untuk perasaan, sifat dan sikap.",
+  "items": [
+   {
+    "char": "爱好",
+    "rumi": "àihào",
+    "desc": "Hobi; minat",
+    "stroke": "kata nama / 我的爱好是看书。Wǒ de àihào shì kànshū."
+   },
+   {
+    "char": "安静",
+    "rumi": "ānjìng",
+    "desc": "Senyap; tenang",
+    "stroke": "kata sifat / 图书馆很安静。Túshūguǎn hěn ānjìng."
+   },
+   {
+    "char": "可爱",
+    "rumi": "kě'ài",
+    "desc": "Comel",
+    "stroke": "kata sifat / 这只猫很可爱。Zhè zhī māo hěn kě'ài."
+   },
+   {
+    "char": "奇怪",
+    "rumi": "qíguài",
+    "desc": "Pelik",
+    "stroke": "kata sifat / 这件事很奇怪。Zhè jiàn shì hěn qíguài."
+   },
+   {
+    "char": "热情",
+    "rumi": "rèqíng",
+    "desc": "Mesra; peramah",
+    "stroke": "kata sifat / 他对客人很热情。Tā duì kèrén hěn rèqíng."
+   },
+   {
+    "char": "难过",
+    "rumi": "nánguò",
+    "desc": "Sedih",
+    "stroke": "kata sifat / 我今天很难过。Wǒ jīntiān hěn nánguò."
+   },
+   {
+    "char": "害怕",
+    "rumi": "hàipà",
+    "desc": "Takut",
+    "stroke": "kata kerja / 我害怕黑夜。Wǒ hàipà hēiyè."
+   },
+   {
+    "char": "着急",
+    "rumi": "zháojí",
+    "desc": "Cemas; gelisah",
+    "stroke": "kata sifat / 别着急。Bié zháojí."
+   },
+   {
+    "char": "坏",
+    "rumi": "huài",
+    "desc": "Buruk; rosak",
+    "stroke": "kata sifat / 我的手机坏了。Wǒ de shǒujī huài le."
+   },
+   {
+    "char": "久",
+    "rumi": "jiǔ",
+    "desc": "Lama (masa)",
+    "stroke": "kata sifat / 我等了很久。Wǒ děng le hěn jiǔ."
+   },
+   {
+    "char": "短",
+    "rumi": "duǎn",
+    "desc": "Pendek",
+    "stroke": "kata sifat / 这条裙子很短。Zhè tiáo qúnzi hěn duǎn."
+   },
+   {
+    "char": "方便",
+    "rumi": "fāngbiàn",
+    "desc": "Mudah; senang",
+    "stroke": "kata sifat / 坐地铁很方便。Zuò dìtiě hěn fāngbiàn."
+   },
+   {
+    "char": "有名",
+    "rumi": "yǒumíng",
+    "desc": "Terkenal",
+    "stroke": "kata sifat / 这个城市很有名。Zhège chéngshì hěn yǒumíng."
+   },
+   {
+    "char": "像",
+    "rumi": "xiàng",
+    "desc": "Seperti; mirip",
+    "stroke": "kata kerja / 你像你妈妈。Nǐ xiàng nǐ māma."
+   },
+   {
+    "char": "极",
+    "rumi": "jí",
+    "desc": "Sangat; amat",
+    "stroke": "kata keterangan / 这里的风景美极了。Zhèlǐ de fēngjǐng měi jí le."
+   },
+   {
+    "char": "特别",
+    "rumi": "tèbié",
+    "desc": "Istimewa; terutama",
+    "stroke": "kata sifat / kata keterangan / 今天特别热。Jīntiān tèbié rè."
+   },
+   {
+    "char": "一般",
+    "rumi": "yìbān",
+    "desc": "Biasa; lazimnya",
+    "stroke": "kata sifat / 我一般七点起床。Wǒ yìbān qī diǎn qǐchuáng."
+   },
+   {
+    "char": "突然",
+    "rumi": "tūrán",
+    "desc": "Tiba-tiba",
+    "stroke": "kata keterangan / 天突然黑了。Tiān tūrán hēi le."
+   },
+   {
+    "char": "其实",
+    "rumi": "qíshí",
+    "desc": "Sebenarnya",
+    "stroke": "kata keterangan / 其实很简单。Qíshí hěn jiǎndān."
+   },
+   {
+    "char": "当然",
+    "rumi": "dāngrán",
+    "desc": "Sudah tentu",
+    "stroke": "kata keterangan / 当然可以。Dāngrán kěyǐ."
+   },
+   {
+    "char": "终于",
+    "rumi": "zhōngyú",
+    "desc": "Akhirnya",
+    "stroke": "kata keterangan / 我终于完成了。Wǒ zhōngyú wánchéng le."
+   },
+   {
+    "char": "几乎",
+    "rumi": "jīhū",
+    "desc": "Hampir",
+    "stroke": "kata keterangan / 我几乎忘了。Wǒ jīhū wàng le."
+   },
+   {
+    "char": "习惯",
+    "rumi": "xíguàn",
+    "desc": "Kebiasaan; biasa dengan",
+    "stroke": "kata nama / kata kerja / 我习惯早起。Wǒ xíguàn zǎoqǐ."
+   },
+   {
+    "char": "其他",
+    "rumi": "qítā",
+    "desc": "Yang lain",
+    "stroke": "kata ganti / 其他人都来了。Qítā rén dōu lái le."
+   },
+   {
+    "char": "别人",
+    "rumi": "biérén",
+    "desc": "Orang lain",
+    "stroke": "kata ganti / 要帮助别人。Yào bāngzhù biérén."
+   },
+   {
+    "char": "自己",
+    "rumi": "zìjǐ",
+    "desc": "Diri sendiri",
+    "stroke": "kata ganti / 我自己做。Wǒ zìjǐ zuò."
+   },
+   {
+    "char": "相信",
+    "rumi": "xiāngxìn",
+    "desc": "Percaya",
+    "stroke": "kata kerja / 我相信你。Wǒ xiāngxìn nǐ."
+   },
+   {
+    "char": "以为",
+    "rumi": "yǐwéi",
+    "desc": "Menyangka",
+    "stroke": "kata kerja / 我以为你不来了。Wǒ yǐwéi nǐ bù lái le."
+   },
+   {
+    "char": "记得",
+    "rumi": "jìde",
+    "desc": "Ingat",
+    "stroke": "kata kerja / 我记得这个字。Wǒ jìde zhège zì."
+   },
+   {
+    "char": "忘记",
+    "rumi": "wàngjì",
+    "desc": "Lupa",
+    "stroke": "kata kerja / 我忘记带书了。Wǒ wàngjì dài shū le."
+   }
+  ]
+ },
+ {
+  "id": 28,
+  "title": "HSK 3 · Level 28: Kata Hubung & Kata Keterangan",
+  "desc": "Kata penghubung dan kata keterangan yang penting dalam ayat.",
+  "items": [
+   {
+    "char": "把",
+    "rumi": "bǎ",
+    "desc": "Partikel ayat 把 (objek dibawa ke depan)",
+    "stroke": "kata depan / 请把门关上。Qǐng bǎ mén guānshang."
+   },
+   {
+    "char": "被",
+    "rumi": "bèi",
+    "desc": "Partikel pasif (di-)",
+    "stroke": "kata depan / 书被他拿走了。Shū bèi tā názǒu le."
+   },
+   {
+    "char": "跟",
+    "rumi": "gēn",
+    "desc": "Dengan; bersama",
+    "stroke": "kata depan / 我跟朋友去。Wǒ gēn péngyou qù."
+   },
+   {
+    "char": "更",
+    "rumi": "gèng",
+    "desc": "Lebih lagi",
+    "stroke": "kata keterangan / 今天更冷。Jīntiān gèng lěng."
+   },
+   {
+    "char": "刚才",
+    "rumi": "gāngcái",
+    "desc": "Tadi; sebentar tadi",
+    "stroke": "kata nama waktu / 他刚才来过。Tā gāngcái lái guo."
+   },
+   {
+    "char": "关于",
+    "rumi": "guānyú",
+    "desc": "Tentang",
+    "stroke": "kata depan / 这是关于学习的书。Zhè shì guānyú xuéxí de shū."
+   },
+   {
+    "char": "根据",
+    "rumi": "gēnjù",
+    "desc": "Berdasarkan",
+    "stroke": "kata depan / 根据地图走。Gēnjù dìtú zǒu."
+   },
+   {
+    "char": "还是",
+    "rumi": "háishi",
+    "desc": "Atau (dalam soalan); masih",
+    "stroke": "kata hubung / 你喝茶还是喝水?Nǐ hē chá háishi hē shuǐ?"
+   },
+   {
+    "char": "或者",
+    "rumi": "huòzhě",
+    "desc": "Atau (dalam penyata)",
+    "stroke": "kata hubung / 吃米饭或者面条都行。Chī mǐfàn huòzhě miàntiáo dōu xíng."
+   },
+   {
+    "char": "如果",
+    "rumi": "rúguǒ",
+    "desc": "Jika",
+    "stroke": "kata hubung / 如果下雨,我就不去。Rúguǒ xiàyǔ, wǒ jiù bú qù."
+   },
+   {
+    "char": "然后",
+    "rumi": "ránhòu",
+    "desc": "Kemudian",
+    "stroke": "kata hubung / 先吃饭,然后看书。Xiān chīfàn, ránhòu kànshū."
+   },
+   {
+    "char": "为了",
+    "rumi": "wèile",
+    "desc": "Untuk; demi",
+    "stroke": "kata depan / 为了健康,我每天运动。Wèile jiànkāng, wǒ měitiān yùndòng."
+   },
+   {
+    "char": "除了",
+    "rumi": "chúle",
+    "desc": "Selain; kecuali",
+    "stroke": "kata depan / 除了我,大家都来了。Chúle wǒ, dàjiā dōu lái le."
+   },
+   {
+    "char": "一边",
+    "rumi": "yìbiān",
+    "desc": "Sambil",
+    "stroke": "kata keterangan / 他一边走一边听歌。Tā yìbiān zǒu yìbiān tīng gē."
+   },
+   {
+    "char": "一定",
+    "rumi": "yídìng",
+    "desc": "Pasti; mesti",
+    "stroke": "kata keterangan / 我明天一定来。Wǒ míngtiān yídìng lái."
+   },
+   {
+    "char": "一直",
+    "rumi": "yìzhí",
+    "desc": "Terus; sentiasa",
+    "stroke": "kata keterangan / 一直往前走。Yìzhí wǎng qián zǒu."
+   },
+   {
+    "char": "一样",
+    "rumi": "yíyàng",
+    "desc": "Sama",
+    "stroke": "kata sifat / 我们的书一样。Wǒmen de shū yíyàng."
+   },
+   {
+    "char": "一会儿",
+    "rumi": "yíhuìr",
+    "desc": "Sebentar",
+    "stroke": "kata nama / 请等一会儿。Qǐng děng yíhuìr."
+   },
+   {
+    "char": "以前",
+    "rumi": "yǐqián",
+    "desc": "Dahulu; sebelum",
+    "stroke": "kata nama waktu / 以前我住在北京。Yǐqián wǒ zhù zài Běijīng."
+   },
+   {
+    "char": "总是",
+    "rumi": "zǒngshì",
+    "desc": "Selalu",
+    "stroke": "kata keterangan / 他总是很早起床。Tā zǒngshì hěn zǎo qǐchuáng."
+   },
+   {
+    "char": "最后",
+    "rumi": "zuìhòu",
+    "desc": "Akhir; akhirnya",
+    "stroke": "kata nama waktu / 最后一个来的是他。Zuìhòu yí gè lái de shì tā."
+   },
+   {
+    "char": "最近",
+    "rumi": "zuìjìn",
+    "desc": "Kebelakangan ini",
+    "stroke": "kata nama waktu / 最近很忙。Zuìjìn hěn máng."
+   },
+   {
+    "char": "又",
+    "rumi": "yòu",
+    "desc": "Lagi (berulang)",
+    "stroke": "kata keterangan / 他又来了。Tā yòu lái le."
+   },
+   {
+    "char": "越",
+    "rumi": "yuè",
+    "desc": "Semakin",
+    "stroke": "kata keterangan / 雨越下越大。Yǔ yuè xià yuè dà."
+   },
+   {
+    "char": "只有",
+    "rumi": "zhǐyǒu",
+    "desc": "Hanya ada; hanya jika",
+    "stroke": "kata hubung / 只有努力才能成功。Zhǐyǒu nǔlì cái néng chénggōng."
+   },
+   {
+    "char": "啊",
+    "rumi": "a",
+    "desc": "Partikel seruan",
+    "stroke": "partikel / 太好了啊!Tài hǎo le a!"
+   },
+   {
+    "char": "马上",
+    "rumi": "mǎshàng",
+    "desc": "Sebentar lagi; segera",
+    "stroke": "kata keterangan / 我马上来。Wǒ mǎshàng lái."
+   },
+   {
+    "char": "后来",
+    "rumi": "hòulái",
+    "desc": "Kemudian (masa lalu)",
+    "stroke": "kata nama waktu / 后来他回家了。Hòulái tā huíjiā le."
+   },
+   {
+    "char": "多么",
+    "rumi": "duōme",
+    "desc": "Alangkah; betapa",
+    "stroke": "kata keterangan / 多么漂亮的花!Duōme piàoliang de huā!"
+   },
+   {
+    "char": "地",
+    "rumi": "de",
+    "desc": "Partikel kata keterangan (-nya)",
+    "stroke": "partikel / 他高兴地笑了。Tā gāoxìng de xiào le."
+   }
+  ]
+ },
+ {
+  "id": 29,
+  "title": "HSK 3 · Level 29: Alam, Cuaca & Musim",
+  "desc": "Perkataan tentang alam semula jadi, haiwan dan musim.",
+  "items": [
+   {
+    "char": "春",
+    "rumi": "chūn",
+    "desc": "Musim bunga",
+    "stroke": "kata nama / 春天很暖和。Chūntiān hěn nuǎnhuo."
+   },
+   {
+    "char": "夏",
+    "rumi": "xià",
+    "desc": "Musim panas",
+    "stroke": "kata nama / 夏天很热。Xiàtiān hěn rè."
+   },
+   {
+    "char": "秋",
+    "rumi": "qiū",
+    "desc": "Musim luruh",
+    "stroke": "kata nama / 秋天很凉快。Qiūtiān hěn liángkuai."
+   },
+   {
+    "char": "冬",
+    "rumi": "dōng",
+    "desc": "Musim sejuk",
+    "stroke": "kata nama / 冬天会下雪。Dōngtiān huì xiàxuě."
+   },
+   {
+    "char": "草",
+    "rumi": "cǎo",
+    "desc": "Rumput",
+    "stroke": "kata nama / 草是绿的。Cǎo shì lǜ de."
+   },
+   {
+    "char": "树",
+    "rumi": "shù",
+    "desc": "Pokok",
+    "stroke": "kata nama / 树上有一只鸟。Shù shang yǒu yì zhī niǎo."
+   },
+   {
+    "char": "鸟",
+    "rumi": "niǎo",
+    "desc": "Burung",
+    "stroke": "kata nama / 鸟在唱歌。Niǎo zài chànggē."
+   },
+   {
+    "char": "熊猫",
+    "rumi": "xióngmāo",
+    "desc": "Panda",
+    "stroke": "kata nama / 熊猫很可爱。Xióngmāo hěn kě'ài."
+   },
+   {
+    "char": "动物",
+    "rumi": "dòngwù",
+    "desc": "Haiwan",
+    "stroke": "kata nama / 我喜欢动物。Wǒ xǐhuan dòngwù."
+   },
+   {
+    "char": "太阳",
+    "rumi": "tàiyáng",
+    "desc": "Matahari",
+    "stroke": "kata nama / 太阳出来了。Tàiyáng chūlái le."
+   },
+   {
+    "char": "月亮",
+    "rumi": "yuèliang",
+    "desc": "Bulan",
+    "stroke": "kata nama / 今晚的月亮很圆。Jīnwǎn de yuèliang hěn yuán."
+   },
+   {
+    "char": "刮风",
+    "rumi": "guāfēng",
+    "desc": "Angin bertiup",
+    "stroke": "kata kerja / 今天刮大风。Jīntiān guā dàfēng."
+   },
+   {
+    "char": "季节",
+    "rumi": "jìjié",
+    "desc": "Musim",
+    "stroke": "kata nama / 你喜欢哪个季节?Nǐ xǐhuan nǎge jìjié?"
+   },
+   {
+    "char": "蓝",
+    "rumi": "lán",
+    "desc": "Biru",
+    "stroke": "kata sifat / 天很蓝。Tiān hěn lán."
+   },
+   {
+    "char": "绿",
+    "rumi": "lǜ",
+    "desc": "Hijau",
+    "stroke": "kata sifat / 树叶是绿的。Shùyè shì lǜ de."
+   },
+   {
+    "char": "黄",
+    "rumi": "huáng",
+    "desc": "Kuning",
+    "stroke": "kata sifat / 香蕉是黄的。Xiāngjiāo shì huáng de."
+   },
+   {
+    "char": "环境",
+    "rumi": "huánjìng",
+    "desc": "Persekitaran",
+    "stroke": "kata nama / 这里的环境很好。Zhèlǐ de huánjìng hěn hǎo."
+   },
+   {
+    "char": "声音",
+    "rumi": "shēngyīn",
+    "desc": "Bunyi; suara",
+    "stroke": "kata nama / 我听到一个声音。Wǒ tīngdào yí gè shēngyīn."
+   },
+   {
+    "char": "公园",
+    "rumi": "gōngyuán",
+    "desc": "Taman awam",
+    "stroke": "kata nama / 我们去公园玩。Wǒmen qù gōngyuán wán."
+   },
+   {
+    "char": "过去",
+    "rumi": "guòqù",
+    "desc": "Lalu; pergi ke sana",
+    "stroke": "kata kerja / 他走过去了。Tā zǒu guòqù le."
+   },
+   {
+    "char": "发现",
+    "rumi": "fāxiàn",
+    "desc": "Menemui; mendapati",
+    "stroke": "kata kerja / 我发现一只小鸟。Wǒ fāxiàn yì zhī xiǎo niǎo."
+   },
+   {
+    "char": "出现",
+    "rumi": "chūxiàn",
+    "desc": "Muncul",
+    "stroke": "kata kerja / 太阳出现了。Tàiyáng chūxiàn le."
+   },
+   {
+    "char": "遇到",
+    "rumi": "yùdào",
+    "desc": "Terjumpa",
+    "stroke": "kata kerja / 我遇到了老朋友。Wǒ yùdào le lǎo péngyou."
+   },
+   {
+    "char": "山",
+    "rumi": "shān",
+    "desc": "Gunung; bukit",
+    "stroke": "kata nama / 这座山很高。Zhè zuò shān hěn gāo."
+   },
+   {
+    "char": "河",
+    "rumi": "hé",
+    "desc": "Sungai",
+    "stroke": "kata nama / 河里有很多鱼。Hé lǐ yǒu hěn duō yú."
+   },
+   {
+    "char": "海",
+    "rumi": "hǎi",
+    "desc": "Laut",
+    "stroke": "kata nama / 我们去海边玩。Wǒmen qù hǎibiān wán."
+   },
+   {
+    "char": "云",
+    "rumi": "yún",
+    "desc": "Awan",
+    "stroke": "kata nama / 天上有白云。Tiān shang yǒu báiyún."
+   },
+   {
+    "char": "星星",
+    "rumi": "xīngxing",
+    "desc": "Bintang",
+    "stroke": "kata nama / 晚上有很多星星。Wǎnshang yǒu hěn duō xīngxing."
+   },
+   {
+    "char": "风",
+    "rumi": "fēng",
+    "desc": "Angin",
+    "stroke": "kata nama / 今天风很大。Jīntiān fēng hěn dà."
+   },
+   {
+    "char": "石头",
+    "rumi": "shítou",
+    "desc": "Batu",
+    "stroke": "kata nama / 河边有一块大石头。Hé biān yǒu yí kuài dà shítou."
+   }
+  ]
+ },
+ {
+  "id": 30,
+  "title": "HSK 3 · Level 30: Aktiviti, Hobi & Tambahan",
+  "desc": "Hobi, hiburan dan beberapa perkataan berguna yang lain.",
+  "items": [
+   {
+    "char": "画",
+    "rumi": "huà",
+    "desc": "Melukis; lukisan",
+    "stroke": "kata kerja / kata nama / 她喜欢画画。Tā xǐhuan huàhuà."
+   },
+   {
+    "char": "音乐",
+    "rumi": "yīnyuè",
+    "desc": "Muzik",
+    "stroke": "kata nama / 我喜欢听音乐。Wǒ xǐhuan tīng yīnyuè."
+   },
+   {
+    "char": "游戏",
+    "rumi": "yóuxì",
+    "desc": "Permainan",
+    "stroke": "kata nama / 孩子们在玩游戏。Háizimen zài wán yóuxì."
+   },
+   {
+    "char": "故事",
+    "rumi": "gùshi",
+    "desc": "Cerita",
+    "stroke": "kata nama / 奶奶给我讲故事。Nǎinai gěi wǒ jiǎng gùshi."
+   },
+   {
+    "char": "节目",
+    "rumi": "jiémù",
+    "desc": "Rancangan; persembahan",
+    "stroke": "kata nama / 这个节目很好看。Zhège jiémù hěn hǎokàn."
+   },
+   {
+    "char": "新闻",
+    "rumi": "xīnwén",
+    "desc": "Berita",
+    "stroke": "kata nama / 我看新闻。Wǒ kàn xīnwén."
+   },
+   {
+    "char": "节日",
+    "rumi": "jiérì",
+    "desc": "Perayaan; hari kebesaran",
+    "stroke": "kata nama / 春节是大节日。Chūnjié shì dà jiérì."
+   },
+   {
+    "char": "周末",
+    "rumi": "zhōumò",
+    "desc": "Hujung minggu",
+    "stroke": "kata nama / 周末我们去公园。Zhōumò wǒmen qù gōngyuán."
+   },
+   {
+    "char": "上网",
+    "rumi": "shàngwǎng",
+    "desc": "Melayari internet",
+    "stroke": "kata kerja / 我晚上上网。Wǒ wǎnshang shàngwǎng."
+   },
+   {
+    "char": "比赛",
+    "rumi": "bǐsài",
+    "desc": "Pertandingan",
+    "stroke": "kata nama / 明天有足球比赛。Míngtiān yǒu zúqiú bǐsài."
+   },
+   {
+    "char": "爬山",
+    "rumi": "páshān",
+    "desc": "Mendaki gunung",
+    "stroke": "kata kerja / 我们周末去爬山。Wǒmen zhōumò qù páshān."
+   },
+   {
+    "char": "结婚",
+    "rumi": "jiéhūn",
+    "desc": "Berkahwin",
+    "stroke": "kata kerja / 姐姐去年结婚了。Jiějie qùnián jiéhūn le."
+   },
+   {
+    "char": "水平",
+    "rumi": "shuǐpíng",
+    "desc": "Tahap; mutu",
+    "stroke": "kata nama / 他的汉语水平很高。Tā de Hànyǔ shuǐpíng hěn gāo."
+   },
+   {
+    "char": "提高",
+    "rumi": "tígāo",
+    "desc": "Meningkatkan",
+    "stroke": "kata kerja / 我想提高成绩。Wǒ xiǎng tígāo chéngjì."
+   },
+   {
+    "char": "注意",
+    "rumi": "zhùyì",
+    "desc": "Beri perhatian; berhati-hati",
+    "stroke": "kata kerja / 请注意安全。Qǐng zhùyì ānquán."
+   },
+   {
+    "char": "发",
+    "rumi": "fā",
+    "desc": "Menghantar; mengeluarkan",
+    "stroke": "kata kerja / 我给你发短信。Wǒ gěi nǐ fā duǎnxìn."
+   },
+   {
+    "char": "苦",
+    "rumi": "kǔ",
+    "desc": "Pahit",
+    "stroke": "kata sifat / 这个药很苦。Zhège yào hěn kǔ."
+   },
+   {
+    "char": "才",
+    "rumi": "cái",
+    "desc": "Baru (lewat); barulah",
+    "stroke": "kata keterangan / 他十点才起床。Tā shí diǎn cái qǐchuáng."
+   },
+   {
+    "char": "而且",
+    "rumi": "érqiě",
+    "desc": "Lagipun; malah",
+    "stroke": "kata hubung / 他聪明,而且努力。Tā cōngmíng, érqiě nǔlì."
+   },
+   {
+    "char": "当",
+    "rumi": "dāng",
+    "desc": "Menjadi; ketika",
+    "stroke": "kata kerja / 我想当老师。Wǒ xiǎng dāng lǎoshī."
+   },
+   {
+    "char": "先",
+    "rumi": "xiān",
+    "desc": "Dahulu; terlebih dahulu",
+    "stroke": "kata keterangan / 你先走吧。Nǐ xiān zǒu ba."
+   },
+   {
+    "char": "为",
+    "rumi": "wèi",
+    "desc": "Untuk; kerana",
+    "stroke": "kata depan / 我为你高兴。Wǒ wèi nǐ gāoxìng."
+   },
+   {
+    "char": "船",
+    "rumi": "chuán",
+    "desc": "Bot; kapal",
+    "stroke": "kata nama / 我们坐船去。Wǒmen zuò chuán qù."
+   },
+   {
+    "char": "低",
+    "rumi": "dī",
+    "desc": "Rendah",
+    "stroke": "kata sifat / 这张桌子很低。Zhè zhāng zhuōzi hěn dī."
+   },
+   {
+    "char": "按时",
+    "rumi": "ànshí",
+    "desc": "Tepat pada masanya",
+    "stroke": "kata keterangan / 请按时来。Qǐng ànshí lái."
+   },
+   {
+    "char": "不但",
+    "rumi": "bùdàn",
+    "desc": "Bukan sahaja",
+    "stroke": "kata hubung / 他不但聪明,而且努力。Tā bùdàn cōngmíng, érqiě nǔlì."
+   },
+   {
+    "char": "对面",
+    "rumi": "duìmiàn",
+    "desc": "Seberang; depan",
+    "stroke": "kata nama / 学校在医院对面。Xuéxiào zài yīyuàn duìmiàn."
+   },
+   {
+    "char": "附近",
+    "rumi": "fùjìn",
+    "desc": "Kawasan berdekatan",
+    "stroke": "kata nama / 我家附近有公园。Wǒ jiā fùjìn yǒu gōngyuán."
+   },
+   {
+    "char": "汤",
+    "rumi": "tāng",
+    "desc": "Sup",
+    "stroke": "kata nama / 我喝了一碗汤。Wǒ hē le yì wǎn tāng."
+   },
+   {
+    "char": "糖",
+    "rumi": "táng",
+    "desc": "Gula; gula-gula",
+    "stroke": "kata nama / 这个茶要放糖吗?Zhège chá yào fàng táng ma?"
+   }
+  ]
  }
 ];
 
@@ -6060,6 +8696,1990 @@ const specialCategoriesData = [
     "stroke": "Cuaca & alam"
    }
   ]
+ },
+ {
+  "id": "sc-perayaan",
+  "title": "13. Perayaan & Budaya (节日和文化)",
+  "desc": "Perayaan utama di Malaysia dan perkataan budaya.",
+  "items": [
+   {
+    "char": "节日",
+    "rumi": "jiérì",
+    "desc": "Perayaan / hari perayaan",
+    "stroke": "Perayaan & budaya"
+   },
+   {
+    "char": "春节",
+    "rumi": "Chūnjié",
+    "desc": "Tahun Baru Cina",
+    "stroke": "Perayaan & budaya"
+   },
+   {
+    "char": "新年",
+    "rumi": "xīnnián",
+    "desc": "Tahun baru",
+    "stroke": "Perayaan & budaya"
+   },
+   {
+    "char": "新年快乐",
+    "rumi": "xīnnián kuàilè",
+    "desc": "Selamat Tahun Baru",
+    "stroke": "Perayaan & budaya"
+   },
+   {
+    "char": "恭喜发财",
+    "rumi": "gōngxǐ fācái",
+    "desc": "Selamat dan semoga murah rezeki",
+    "stroke": "Perayaan & budaya"
+   },
+   {
+    "char": "红包",
+    "rumi": "hóngbāo",
+    "desc": "Angpau",
+    "stroke": "Perayaan & budaya"
+   },
+   {
+    "char": "灯笼",
+    "rumi": "dēnglong",
+    "desc": "Tanglung",
+    "stroke": "Perayaan & budaya"
+   },
+   {
+    "char": "对联",
+    "rumi": "duìlián",
+    "desc": "Kuplet merah (hiasan pintu)",
+    "stroke": "Perayaan & budaya"
+   },
+   {
+    "char": "年夜饭",
+    "rumi": "niányèfàn",
+    "desc": "Jamuan malam reunion",
+    "stroke": "Perayaan & budaya"
+   },
+   {
+    "char": "拜年",
+    "rumi": "bàinián",
+    "desc": "Berkunjung memberi ucapan Tahun Baru",
+    "stroke": "Perayaan & budaya"
+   },
+   {
+    "char": "舞狮",
+    "rumi": "wǔshī",
+    "desc": "Tarian singa",
+    "stroke": "Perayaan & budaya"
+   },
+   {
+    "char": "烟花",
+    "rumi": "yānhuā",
+    "desc": "Bunga api",
+    "stroke": "Perayaan & budaya"
+   },
+   {
+    "char": "年糕",
+    "rumi": "niángāo",
+    "desc": "Kuih bakul",
+    "stroke": "Perayaan & budaya"
+   },
+   {
+    "char": "橘子",
+    "rumi": "júzi",
+    "desc": "Limau mandarin",
+    "stroke": "Perayaan & budaya"
+   },
+   {
+    "char": "元宵节",
+    "rumi": "Yuánxiāojié",
+    "desc": "Pesta Tanglung (Chap Goh Mei)",
+    "stroke": "Perayaan & budaya"
+   },
+   {
+    "char": "中秋节",
+    "rumi": "Zhōngqiūjié",
+    "desc": "Pesta Kuih Bulan",
+    "stroke": "Perayaan & budaya"
+   },
+   {
+    "char": "月饼",
+    "rumi": "yuèbǐng",
+    "desc": "Kuih bulan",
+    "stroke": "Perayaan & budaya"
+   },
+   {
+    "char": "月亮",
+    "rumi": "yuèliang",
+    "desc": "Bulan",
+    "stroke": "Perayaan & budaya"
+   },
+   {
+    "char": "开斋节",
+    "rumi": "Kāizhāijié",
+    "desc": "Hari Raya Aidilfitri",
+    "stroke": "Perayaan & budaya"
+   },
+   {
+    "char": "斋月",
+    "rumi": "zhāiyuè",
+    "desc": "Bulan Ramadan",
+    "stroke": "Perayaan & budaya"
+   },
+   {
+    "char": "屠妖节",
+    "rumi": "Túyāojié",
+    "desc": "Deepavali",
+    "stroke": "Perayaan & budaya"
+   },
+   {
+    "char": "圣诞节",
+    "rumi": "Shèngdànjié",
+    "desc": "Hari Krismas",
+    "stroke": "Perayaan & budaya"
+   },
+   {
+    "char": "国庆日",
+    "rumi": "Guóqìngrì",
+    "desc": "Hari Kebangsaan",
+    "stroke": "Perayaan & budaya"
+   },
+   {
+    "char": "礼物",
+    "rumi": "lǐwù",
+    "desc": "Hadiah",
+    "stroke": "Perayaan & budaya"
+   },
+   {
+    "char": "祝福",
+    "rumi": "zhùfú",
+    "desc": "Ucapan restu / doa baik",
+    "stroke": "Perayaan & budaya"
+   },
+   {
+    "char": "团圆",
+    "rumi": "tuányuán",
+    "desc": "Berkumpul sekeluarga",
+    "stroke": "Perayaan & budaya"
+   },
+   {
+    "char": "庆祝",
+    "rumi": "qìngzhù",
+    "desc": "Meraikan / menyambut",
+    "stroke": "Perayaan & budaya"
+   },
+   {
+    "char": "放假",
+    "rumi": "fàngjià",
+    "desc": "Bercuti",
+    "stroke": "Perayaan & budaya"
+   },
+   {
+    "char": "热闹",
+    "rumi": "rènao",
+    "desc": "Meriah / riuh-rendah",
+    "stroke": "Perayaan & budaya"
+   },
+   {
+    "char": "拜访",
+    "rumi": "bàifǎng",
+    "desc": "Menziarah / melawat",
+    "stroke": "Perayaan & budaya"
+   },
+   {
+    "char": "生日快乐",
+    "rumi": "shēngrì kuàilè",
+    "desc": "Selamat hari lahir",
+    "stroke": "Perayaan & budaya"
+   }
+  ]
+ },
+ {
+  "id": "sc-kerja",
+  "title": "14. Pekerjaan (职业)",
+  "desc": "Jenis pekerjaan dan perkataan di tempat kerja.",
+  "items": [
+   {
+    "char": "工作",
+    "rumi": "gōngzuò",
+    "desc": "Kerja / pekerjaan",
+    "stroke": "Kata nama: pekerjaan"
+   },
+   {
+    "char": "老师",
+    "rumi": "lǎoshī",
+    "desc": "Guru",
+    "stroke": "Kata nama: pekerjaan"
+   },
+   {
+    "char": "医生",
+    "rumi": "yīshēng",
+    "desc": "Doktor",
+    "stroke": "Kata nama: pekerjaan"
+   },
+   {
+    "char": "护士",
+    "rumi": "hùshi",
+    "desc": "Jururawat",
+    "stroke": "Kata nama: pekerjaan"
+   },
+   {
+    "char": "警察",
+    "rumi": "jǐngchá",
+    "desc": "Polis",
+    "stroke": "Kata nama: pekerjaan"
+   },
+   {
+    "char": "消防员",
+    "rumi": "xiāofángyuán",
+    "desc": "Anggota bomba",
+    "stroke": "Kata nama: pekerjaan"
+   },
+   {
+    "char": "司机",
+    "rumi": "sījī",
+    "desc": "Pemandu",
+    "stroke": "Kata nama: pekerjaan"
+   },
+   {
+    "char": "厨师",
+    "rumi": "chúshī",
+    "desc": "Tukang masak / chef",
+    "stroke": "Kata nama: pekerjaan"
+   },
+   {
+    "char": "农民",
+    "rumi": "nóngmín",
+    "desc": "Petani",
+    "stroke": "Kata nama: pekerjaan"
+   },
+   {
+    "char": "渔民",
+    "rumi": "yúmín",
+    "desc": "Nelayan",
+    "stroke": "Kata nama: pekerjaan"
+   },
+   {
+    "char": "工人",
+    "rumi": "gōngrén",
+    "desc": "Pekerja",
+    "stroke": "Kata nama: pekerjaan"
+   },
+   {
+    "char": "工程师",
+    "rumi": "gōngchéngshī",
+    "desc": "Jurutera",
+    "stroke": "Kata nama: pekerjaan"
+   },
+   {
+    "char": "律师",
+    "rumi": "lǜshī",
+    "desc": "Peguam",
+    "stroke": "Kata nama: pekerjaan"
+   },
+   {
+    "char": "会计",
+    "rumi": "kuàijì",
+    "desc": "Akauntan",
+    "stroke": "Kata nama: pekerjaan"
+   },
+   {
+    "char": "军人",
+    "rumi": "jūnrén",
+    "desc": "Askar",
+    "stroke": "Kata nama: pekerjaan"
+   },
+   {
+    "char": "科学家",
+    "rumi": "kēxuéjiā",
+    "desc": "Saintis",
+    "stroke": "Kata nama: pekerjaan"
+   },
+   {
+    "char": "画家",
+    "rumi": "huàjiā",
+    "desc": "Pelukis",
+    "stroke": "Kata nama: pekerjaan"
+   },
+   {
+    "char": "歌手",
+    "rumi": "gēshǒu",
+    "desc": "Penyanyi",
+    "stroke": "Kata nama: pekerjaan"
+   },
+   {
+    "char": "演员",
+    "rumi": "yǎnyuán",
+    "desc": "Pelakon",
+    "stroke": "Kata nama: pekerjaan"
+   },
+   {
+    "char": "记者",
+    "rumi": "jìzhě",
+    "desc": "Wartawan",
+    "stroke": "Kata nama: pekerjaan"
+   },
+   {
+    "char": "商人",
+    "rumi": "shāngrén",
+    "desc": "Ahli perniagaan",
+    "stroke": "Kata nama: pekerjaan"
+   },
+   {
+    "char": "老板",
+    "rumi": "lǎobǎn",
+    "desc": "Bos / tauke",
+    "stroke": "Kata nama: pekerjaan"
+   },
+   {
+    "char": "经理",
+    "rumi": "jīnglǐ",
+    "desc": "Pengurus",
+    "stroke": "Kata nama: pekerjaan"
+   },
+   {
+    "char": "秘书",
+    "rumi": "mìshū",
+    "desc": "Setiausaha",
+    "stroke": "Kata nama: pekerjaan"
+   },
+   {
+    "char": "店员",
+    "rumi": "diànyuán",
+    "desc": "Pekerja kedai",
+    "stroke": "Kata nama: pekerjaan"
+   },
+   {
+    "char": "邮递员",
+    "rumi": "yóudìyuán",
+    "desc": "Posmen",
+    "stroke": "Kata nama: pekerjaan"
+   },
+   {
+    "char": "理发师",
+    "rumi": "lǐfàshī",
+    "desc": "Tukang gunting rambut",
+    "stroke": "Kata nama: pekerjaan"
+   },
+   {
+    "char": "飞行员",
+    "rumi": "fēixíngyuán",
+    "desc": "Juruterbang",
+    "stroke": "Kata nama: pekerjaan"
+   },
+   {
+    "char": "上班",
+    "rumi": "shàngbān",
+    "desc": "Pergi kerja",
+    "stroke": "Kata nama: pekerjaan"
+   },
+   {
+    "char": "下班",
+    "rumi": "xiàbān",
+    "desc": "Pulang kerja",
+    "stroke": "Kata nama: pekerjaan"
+   }
+  ]
+ },
+ {
+  "id": "sc-sekolah",
+  "title": "15. Sekolah & Alat Tulis (学校和文具)",
+  "desc": "Perkataan di sekolah, mata pelajaran dan alat tulis.",
+  "items": [
+   {
+    "char": "小学",
+    "rumi": "xiǎoxué",
+    "desc": "Sekolah rendah",
+    "stroke": "Sekolah & alat tulis"
+   },
+   {
+    "char": "中学",
+    "rumi": "zhōngxué",
+    "desc": "Sekolah menengah",
+    "stroke": "Sekolah & alat tulis"
+   },
+   {
+    "char": "大学",
+    "rumi": "dàxué",
+    "desc": "Universiti",
+    "stroke": "Sekolah & alat tulis"
+   },
+   {
+    "char": "校长",
+    "rumi": "xiàozhǎng",
+    "desc": "Pengetua / guru besar",
+    "stroke": "Sekolah & alat tulis"
+   },
+   {
+    "char": "同学",
+    "rumi": "tóngxué",
+    "desc": "Rakan sekelas",
+    "stroke": "Sekolah & alat tulis"
+   },
+   {
+    "char": "校服",
+    "rumi": "xiàofú",
+    "desc": "Pakaian seragam sekolah",
+    "stroke": "Sekolah & alat tulis"
+   },
+   {
+    "char": "书包",
+    "rumi": "shūbāo",
+    "desc": "Beg sekolah",
+    "stroke": "Sekolah & alat tulis"
+   },
+   {
+    "char": "课本",
+    "rumi": "kèběn",
+    "desc": "Buku teks",
+    "stroke": "Sekolah & alat tulis"
+   },
+   {
+    "char": "本子",
+    "rumi": "běnzi",
+    "desc": "Buku tulis",
+    "stroke": "Sekolah & alat tulis"
+   },
+   {
+    "char": "铅笔",
+    "rumi": "qiānbǐ",
+    "desc": "Pensel",
+    "stroke": "Sekolah & alat tulis"
+   },
+   {
+    "char": "钢笔",
+    "rumi": "gāngbǐ",
+    "desc": "Pen mata runcing",
+    "stroke": "Sekolah & alat tulis"
+   },
+   {
+    "char": "圆珠笔",
+    "rumi": "yuánzhūbǐ",
+    "desc": "Pen mata bulat",
+    "stroke": "Sekolah & alat tulis"
+   },
+   {
+    "char": "橡皮",
+    "rumi": "xiàngpí",
+    "desc": "Pemadam",
+    "stroke": "Sekolah & alat tulis"
+   },
+   {
+    "char": "尺子",
+    "rumi": "chǐzi",
+    "desc": "Pembaris",
+    "stroke": "Sekolah & alat tulis"
+   },
+   {
+    "char": "剪刀",
+    "rumi": "jiǎndāo",
+    "desc": "Gunting",
+    "stroke": "Sekolah & alat tulis"
+   },
+   {
+    "char": "胶水",
+    "rumi": "jiāoshuǐ",
+    "desc": "Gam",
+    "stroke": "Sekolah & alat tulis"
+   },
+   {
+    "char": "文具盒",
+    "rumi": "wénjùhé",
+    "desc": "Kotak pensel",
+    "stroke": "Sekolah & alat tulis"
+   },
+   {
+    "char": "黑板",
+    "rumi": "hēibǎn",
+    "desc": "Papan hitam",
+    "stroke": "Sekolah & alat tulis"
+   },
+   {
+    "char": "粉笔",
+    "rumi": "fěnbǐ",
+    "desc": "Kapur tulis",
+    "stroke": "Sekolah & alat tulis"
+   },
+   {
+    "char": "课桌",
+    "rumi": "kèzhuō",
+    "desc": "Meja belajar",
+    "stroke": "Sekolah & alat tulis"
+   },
+   {
+    "char": "操场",
+    "rumi": "cāochǎng",
+    "desc": "Padang sekolah",
+    "stroke": "Sekolah & alat tulis"
+   },
+   {
+    "char": "上课",
+    "rumi": "shàngkè",
+    "desc": "Mula kelas / masuk kelas",
+    "stroke": "Sekolah & alat tulis"
+   },
+   {
+    "char": "下课",
+    "rumi": "xiàkè",
+    "desc": "Tamat kelas",
+    "stroke": "Sekolah & alat tulis"
+   },
+   {
+    "char": "放学",
+    "rumi": "fàngxué",
+    "desc": "Sekolah bersurai",
+    "stroke": "Sekolah & alat tulis"
+   },
+   {
+    "char": "作业",
+    "rumi": "zuòyè",
+    "desc": "Kerja rumah",
+    "stroke": "Sekolah & alat tulis"
+   },
+   {
+    "char": "考试",
+    "rumi": "kǎoshì",
+    "desc": "Peperiksaan",
+    "stroke": "Sekolah & alat tulis"
+   },
+   {
+    "char": "成绩",
+    "rumi": "chéngjī",
+    "desc": "Keputusan / markah",
+    "stroke": "Sekolah & alat tulis"
+   },
+   {
+    "char": "词典",
+    "rumi": "cídiǎn",
+    "desc": "Kamus",
+    "stroke": "Sekolah & alat tulis"
+   },
+   {
+    "char": "数学",
+    "rumi": "shùxué",
+    "desc": "Matematik",
+    "stroke": "Sekolah & alat tulis"
+   },
+   {
+    "char": "科学",
+    "rumi": "kēxué",
+    "desc": "Sains",
+    "stroke": "Sekolah & alat tulis"
+   },
+   {
+    "char": "华语",
+    "rumi": "Huáyǔ",
+    "desc": "Bahasa Mandarin",
+    "stroke": "Sekolah & alat tulis"
+   },
+   {
+    "char": "马来语",
+    "rumi": "Mǎláiyǔ",
+    "desc": "Bahasa Melayu",
+    "stroke": "Sekolah & alat tulis"
+   },
+   {
+    "char": "体育",
+    "rumi": "tǐyù",
+    "desc": "Pendidikan jasmani",
+    "stroke": "Sekolah & alat tulis"
+   }
+  ]
+ },
+ {
+  "id": "sc-rumah",
+  "title": "16. Rumah & Perabot (家和家具)",
+  "desc": "Bahagian rumah dan perabot di dalamnya.",
+  "items": [
+   {
+    "char": "房子",
+    "rumi": "fángzi",
+    "desc": "Rumah / bangunan rumah",
+    "stroke": "Rumah & perabot"
+   },
+   {
+    "char": "客厅",
+    "rumi": "kètīng",
+    "desc": "Ruang tamu",
+    "stroke": "Rumah & perabot"
+   },
+   {
+    "char": "卧室",
+    "rumi": "wòshì",
+    "desc": "Bilik tidur",
+    "stroke": "Rumah & perabot"
+   },
+   {
+    "char": "浴室",
+    "rumi": "yùshì",
+    "desc": "Bilik mandi",
+    "stroke": "Rumah & perabot"
+   },
+   {
+    "char": "厕所",
+    "rumi": "cèsuǒ",
+    "desc": "Tandas",
+    "stroke": "Rumah & perabot"
+   },
+   {
+    "char": "厨房",
+    "rumi": "chúfáng",
+    "desc": "Dapur",
+    "stroke": "Rumah & perabot"
+   },
+   {
+    "char": "阳台",
+    "rumi": "yángtái",
+    "desc": "Balkoni",
+    "stroke": "Rumah & perabot"
+   },
+   {
+    "char": "花园",
+    "rumi": "huāyuán",
+    "desc": "Taman bunga",
+    "stroke": "Rumah & perabot"
+   },
+   {
+    "char": "门",
+    "rumi": "mén",
+    "desc": "Pintu",
+    "stroke": "Rumah & perabot"
+   },
+   {
+    "char": "窗户",
+    "rumi": "chuānghu",
+    "desc": "Tingkap",
+    "stroke": "Rumah & perabot"
+   },
+   {
+    "char": "墙",
+    "rumi": "qiáng",
+    "desc": "Dinding",
+    "stroke": "Rumah & perabot"
+   },
+   {
+    "char": "屋顶",
+    "rumi": "wūdǐng",
+    "desc": "Bumbung",
+    "stroke": "Rumah & perabot"
+   },
+   {
+    "char": "楼梯",
+    "rumi": "lóutī",
+    "desc": "Tangga",
+    "stroke": "Rumah & perabot"
+   },
+   {
+    "char": "桌子",
+    "rumi": "zhuōzi",
+    "desc": "Meja",
+    "stroke": "Rumah & perabot"
+   },
+   {
+    "char": "椅子",
+    "rumi": "yǐzi",
+    "desc": "Kerusi",
+    "stroke": "Rumah & perabot"
+   },
+   {
+    "char": "沙发",
+    "rumi": "shāfā",
+    "desc": "Sofa",
+    "stroke": "Rumah & perabot"
+   },
+   {
+    "char": "床",
+    "rumi": "chuáng",
+    "desc": "Katil",
+    "stroke": "Rumah & perabot"
+   },
+   {
+    "char": "枕头",
+    "rumi": "zhěntou",
+    "desc": "Bantal",
+    "stroke": "Rumah & perabot"
+   },
+   {
+    "char": "被子",
+    "rumi": "bèizi",
+    "desc": "Selimut",
+    "stroke": "Rumah & perabot"
+   },
+   {
+    "char": "衣柜",
+    "rumi": "yīguì",
+    "desc": "Almari pakaian",
+    "stroke": "Rumah & perabot"
+   },
+   {
+    "char": "书架",
+    "rumi": "shūjià",
+    "desc": "Rak buku",
+    "stroke": "Rumah & perabot"
+   },
+   {
+    "char": "灯",
+    "rumi": "dēng",
+    "desc": "Lampu",
+    "stroke": "Rumah & perabot"
+   },
+   {
+    "char": "电视",
+    "rumi": "diànshì",
+    "desc": "Televisyen",
+    "stroke": "Rumah & perabot"
+   },
+   {
+    "char": "电风扇",
+    "rumi": "diànfēngshàn",
+    "desc": "Kipas elektrik",
+    "stroke": "Rumah & perabot"
+   },
+   {
+    "char": "空调",
+    "rumi": "kōngtiáo",
+    "desc": "Penghawa dingin",
+    "stroke": "Rumah & perabot"
+   },
+   {
+    "char": "冰箱",
+    "rumi": "bīngxiāng",
+    "desc": "Peti sejuk",
+    "stroke": "Rumah & perabot"
+   },
+   {
+    "char": "洗衣机",
+    "rumi": "xǐyījī",
+    "desc": "Mesin basuh",
+    "stroke": "Rumah & perabot"
+   },
+   {
+    "char": "镜子",
+    "rumi": "jìngzi",
+    "desc": "Cermin",
+    "stroke": "Rumah & perabot"
+   },
+   {
+    "char": "窗帘",
+    "rumi": "chuānglián",
+    "desc": "Langsir",
+    "stroke": "Rumah & perabot"
+   },
+   {
+    "char": "地毯",
+    "rumi": "dìtǎn",
+    "desc": "Permaidani / karpet",
+    "stroke": "Rumah & perabot"
+   },
+   {
+    "char": "垃圾桶",
+    "rumi": "lājītǒng",
+    "desc": "Tong sampah",
+    "stroke": "Rumah & perabot"
+   },
+   {
+    "char": "毛巾",
+    "rumi": "máojīn",
+    "desc": "Tuala",
+    "stroke": "Rumah & perabot"
+   }
+  ]
+ },
+ {
+  "id": "sc-dapur",
+  "title": "17. Dapur & Peralatan Makan (厨房和餐具)",
+  "desc": "Peralatan dapur, cara memasak dan perkataan makanan halal.",
+  "items": [
+   {
+    "char": "碗",
+    "rumi": "wǎn",
+    "desc": "Mangkuk",
+    "stroke": "Dapur & peralatan makan"
+   },
+   {
+    "char": "盘子",
+    "rumi": "pánzi",
+    "desc": "Pinggan",
+    "stroke": "Dapur & peralatan makan"
+   },
+   {
+    "char": "筷子",
+    "rumi": "kuàizi",
+    "desc": "Sepit / penyepit makanan",
+    "stroke": "Dapur & peralatan makan"
+   },
+   {
+    "char": "勺子",
+    "rumi": "sháozi",
+    "desc": "Sudu",
+    "stroke": "Dapur & peralatan makan"
+   },
+   {
+    "char": "叉子",
+    "rumi": "chāzi",
+    "desc": "Garpu",
+    "stroke": "Dapur & peralatan makan"
+   },
+   {
+    "char": "刀",
+    "rumi": "dāo",
+    "desc": "Pisau",
+    "stroke": "Dapur & peralatan makan"
+   },
+   {
+    "char": "杯子",
+    "rumi": "bēizi",
+    "desc": "Cawan / gelas",
+    "stroke": "Dapur & peralatan makan"
+   },
+   {
+    "char": "茶壶",
+    "rumi": "cháhú",
+    "desc": "Teko teh",
+    "stroke": "Dapur & peralatan makan"
+   },
+   {
+    "char": "锅",
+    "rumi": "guō",
+    "desc": "Periuk",
+    "stroke": "Dapur & peralatan makan"
+   },
+   {
+    "char": "炒锅",
+    "rumi": "chǎoguō",
+    "desc": "Kuali",
+    "stroke": "Dapur & peralatan makan"
+   },
+   {
+    "char": "平底锅",
+    "rumi": "píngdǐguō",
+    "desc": "Kuali leper",
+    "stroke": "Dapur & peralatan makan"
+   },
+   {
+    "char": "电饭锅",
+    "rumi": "diànfànguō",
+    "desc": "Periuk nasi elektrik",
+    "stroke": "Dapur & peralatan makan"
+   },
+   {
+    "char": "水壶",
+    "rumi": "shuǐhú",
+    "desc": "Cerek",
+    "stroke": "Dapur & peralatan makan"
+   },
+   {
+    "char": "菜刀",
+    "rumi": "càidāo",
+    "desc": "Pisau dapur",
+    "stroke": "Dapur & peralatan makan"
+   },
+   {
+    "char": "砧板",
+    "rumi": "zhēnbǎn",
+    "desc": "Papan pemotong",
+    "stroke": "Dapur & peralatan makan"
+   },
+   {
+    "char": "微波炉",
+    "rumi": "wēibōlú",
+    "desc": "Ketuhar gelombang mikro",
+    "stroke": "Dapur & peralatan makan"
+   },
+   {
+    "char": "烤箱",
+    "rumi": "kǎoxiāng",
+    "desc": "Ketuhar",
+    "stroke": "Dapur & peralatan makan"
+   },
+   {
+    "char": "盖子",
+    "rumi": "gàizi",
+    "desc": "Penutup",
+    "stroke": "Dapur & peralatan makan"
+   },
+   {
+    "char": "饭盒",
+    "rumi": "fànhé",
+    "desc": "Bekas makanan",
+    "stroke": "Dapur & peralatan makan"
+   },
+   {
+    "char": "吸管",
+    "rumi": "xīguǎn",
+    "desc": "Penyedut minuman",
+    "stroke": "Dapur & peralatan makan"
+   },
+   {
+    "char": "桌布",
+    "rumi": "zhuōbù",
+    "desc": "Alas meja",
+    "stroke": "Dapur & peralatan makan"
+   },
+   {
+    "char": "盐",
+    "rumi": "yán",
+    "desc": "Garam",
+    "stroke": "Dapur & peralatan makan"
+   },
+   {
+    "char": "糖",
+    "rumi": "táng",
+    "desc": "Gula",
+    "stroke": "Dapur & peralatan makan"
+   },
+   {
+    "char": "油",
+    "rumi": "yóu",
+    "desc": "Minyak",
+    "stroke": "Dapur & peralatan makan"
+   },
+   {
+    "char": "酱油",
+    "rumi": "jiàngyóu",
+    "desc": "Kicap",
+    "stroke": "Dapur & peralatan makan"
+   },
+   {
+    "char": "做饭",
+    "rumi": "zuòfàn",
+    "desc": "Memasak",
+    "stroke": "Dapur & peralatan makan"
+   },
+   {
+    "char": "煮",
+    "rumi": "zhǔ",
+    "desc": "Rebus / masak",
+    "stroke": "Dapur & peralatan makan"
+   },
+   {
+    "char": "炒",
+    "rumi": "chǎo",
+    "desc": "Goreng kacau",
+    "stroke": "Dapur & peralatan makan"
+   },
+   {
+    "char": "蒸",
+    "rumi": "zhēng",
+    "desc": "Kukus",
+    "stroke": "Dapur & peralatan makan"
+   },
+   {
+    "char": "炸",
+    "rumi": "zhá",
+    "desc": "Goreng dalam minyak",
+    "stroke": "Dapur & peralatan makan"
+   },
+   {
+    "char": "清真",
+    "rumi": "qīngzhēn",
+    "desc": "Halal",
+    "stroke": "Dapur & peralatan makan"
+   },
+   {
+    "char": "清真食品",
+    "rumi": "qīngzhēn shípǐn",
+    "desc": "Makanan halal",
+    "stroke": "Dapur & peralatan makan"
+   }
+  ]
+ },
+ {
+  "id": "sc-perasaan",
+  "title": "18. Perasaan & Keadaan Diri (心情和感觉)",
+  "desc": "Perasaan, emosi dan keadaan badan.",
+  "items": [
+   {
+    "char": "开心",
+    "rumi": "kāixīn",
+    "desc": "Gembira",
+    "stroke": "Perasaan"
+   },
+   {
+    "char": "高兴",
+    "rumi": "gāoxìng",
+    "desc": "Gembira / seronok",
+    "stroke": "Perasaan"
+   },
+   {
+    "char": "快乐",
+    "rumi": "kuàilè",
+    "desc": "Bahagia",
+    "stroke": "Perasaan"
+   },
+   {
+    "char": "难过",
+    "rumi": "nánguò",
+    "desc": "Sedih",
+    "stroke": "Perasaan"
+   },
+   {
+    "char": "伤心",
+    "rumi": "shāngxīn",
+    "desc": "Sedih hati",
+    "stroke": "Perasaan"
+   },
+   {
+    "char": "生气",
+    "rumi": "shēngqì",
+    "desc": "Marah",
+    "stroke": "Perasaan"
+   },
+   {
+    "char": "害怕",
+    "rumi": "hàipà",
+    "desc": "Takut",
+    "stroke": "Perasaan"
+   },
+   {
+    "char": "紧张",
+    "rumi": "jǐnzhāng",
+    "desc": "Gementar / cemas",
+    "stroke": "Perasaan"
+   },
+   {
+    "char": "担心",
+    "rumi": "dānxīn",
+    "desc": "Bimbang",
+    "stroke": "Perasaan"
+   },
+   {
+    "char": "兴奋",
+    "rumi": "xīngfèn",
+    "desc": "Teruja",
+    "stroke": "Perasaan"
+   },
+   {
+    "char": "惊讶",
+    "rumi": "jīngyà",
+    "desc": "Terkejut",
+    "stroke": "Perasaan"
+   },
+   {
+    "char": "失望",
+    "rumi": "shīwàng",
+    "desc": "Kecewa",
+    "stroke": "Perasaan"
+   },
+   {
+    "char": "骄傲",
+    "rumi": "jiāo'ào",
+    "desc": "Bangga",
+    "stroke": "Perasaan"
+   },
+   {
+    "char": "害羞",
+    "rumi": "hàixiū",
+    "desc": "Malu",
+    "stroke": "Perasaan"
+   },
+   {
+    "char": "孤单",
+    "rumi": "gūdān",
+    "desc": "Kesepian",
+    "stroke": "Perasaan"
+   },
+   {
+    "char": "无聊",
+    "rumi": "wúliáo",
+    "desc": "Bosan",
+    "stroke": "Perasaan"
+   },
+   {
+    "char": "累",
+    "rumi": "lèi",
+    "desc": "Penat",
+    "stroke": "Perasaan"
+   },
+   {
+    "char": "饿",
+    "rumi": "è",
+    "desc": "Lapar",
+    "stroke": "Perasaan"
+   },
+   {
+    "char": "渴",
+    "rumi": "kě",
+    "desc": "Dahaga",
+    "stroke": "Perasaan"
+   },
+   {
+    "char": "困",
+    "rumi": "kùn",
+    "desc": "Mengantuk",
+    "stroke": "Perasaan"
+   },
+   {
+    "char": "感动",
+    "rumi": "gǎndòng",
+    "desc": "Terharu",
+    "stroke": "Perasaan"
+   },
+   {
+    "char": "满意",
+    "rumi": "mǎnyì",
+    "desc": "Berpuas hati",
+    "stroke": "Perasaan"
+   },
+   {
+    "char": "放心",
+    "rumi": "fàngxīn",
+    "desc": "Lega / tidak risau",
+    "stroke": "Perasaan"
+   },
+   {
+    "char": "感谢",
+    "rumi": "gǎnxiè",
+    "desc": "Berterima kasih",
+    "stroke": "Perasaan"
+   },
+   {
+    "char": "喜欢",
+    "rumi": "xǐhuan",
+    "desc": "Suka",
+    "stroke": "Perasaan"
+   },
+   {
+    "char": "爱",
+    "rumi": "ài",
+    "desc": "Cinta / sayang",
+    "stroke": "Perasaan"
+   },
+   {
+    "char": "讨厌",
+    "rumi": "tǎoyàn",
+    "desc": "Benci / tidak suka",
+    "stroke": "Perasaan"
+   },
+   {
+    "char": "笑",
+    "rumi": "xiào",
+    "desc": "Ketawa / senyum",
+    "stroke": "Perasaan"
+   },
+   {
+    "char": "哭",
+    "rumi": "kū",
+    "desc": "Menangis",
+    "stroke": "Perasaan"
+   },
+   {
+    "char": "心情",
+    "rumi": "xīnqíng",
+    "desc": "Perasaan / mood",
+    "stroke": "Perasaan"
+   },
+   {
+    "char": "我很开心。",
+    "rumi": "Wǒ hěn kāixīn.",
+    "desc": "Saya sangat gembira.",
+    "stroke": "Perasaan"
+   }
+  ]
+ },
+ {
+  "id": "sc-hobi",
+  "title": "19. Hobi & Sukan (爱好和运动)",
+  "desc": "Hobi, sukan dan aktiviti masa lapang.",
+  "items": [
+   {
+    "char": "爱好",
+    "rumi": "àihào",
+    "desc": "Hobi",
+    "stroke": "Hobi & sukan"
+   },
+   {
+    "char": "唱歌",
+    "rumi": "chànggē",
+    "desc": "Menyanyi",
+    "stroke": "Hobi & sukan"
+   },
+   {
+    "char": "跳舞",
+    "rumi": "tiàowǔ",
+    "desc": "Menari",
+    "stroke": "Hobi & sukan"
+   },
+   {
+    "char": "画画",
+    "rumi": "huàhuà",
+    "desc": "Melukis",
+    "stroke": "Hobi & sukan"
+   },
+   {
+    "char": "看书",
+    "rumi": "kànshū",
+    "desc": "Membaca buku",
+    "stroke": "Hobi & sukan"
+   },
+   {
+    "char": "听音乐",
+    "rumi": "tīng yīnyuè",
+    "desc": "Mendengar muzik",
+    "stroke": "Hobi & sukan"
+   },
+   {
+    "char": "弹钢琴",
+    "rumi": "tán gāngqín",
+    "desc": "Bermain piano",
+    "stroke": "Hobi & sukan"
+   },
+   {
+    "char": "玩游戏",
+    "rumi": "wán yóuxì",
+    "desc": "Bermain permainan",
+    "stroke": "Hobi & sukan"
+   },
+   {
+    "char": "摄影",
+    "rumi": "shèyǐng",
+    "desc": "Fotografi",
+    "stroke": "Hobi & sukan"
+   },
+   {
+    "char": "拍照",
+    "rumi": "pāizhào",
+    "desc": "Mengambil gambar",
+    "stroke": "Hobi & sukan"
+   },
+   {
+    "char": "钓鱼",
+    "rumi": "diàoyú",
+    "desc": "Memancing",
+    "stroke": "Hobi & sukan"
+   },
+   {
+    "char": "旅行",
+    "rumi": "lǚxíng",
+    "desc": "Melancong",
+    "stroke": "Hobi & sukan"
+   },
+   {
+    "char": "游泳",
+    "rumi": "yóuyǒng",
+    "desc": "Berenang",
+    "stroke": "Hobi & sukan"
+   },
+   {
+    "char": "跑步",
+    "rumi": "pǎobù",
+    "desc": "Berlari",
+    "stroke": "Hobi & sukan"
+   },
+   {
+    "char": "爬山",
+    "rumi": "páshān",
+    "desc": "Mendaki gunung",
+    "stroke": "Hobi & sukan"
+   },
+   {
+    "char": "骑自行车",
+    "rumi": "qí zìxíngchē",
+    "desc": "Berbasikal",
+    "stroke": "Hobi & sukan"
+   },
+   {
+    "char": "踢足球",
+    "rumi": "tī zúqiú",
+    "desc": "Bermain bola sepak",
+    "stroke": "Hobi & sukan"
+   },
+   {
+    "char": "打篮球",
+    "rumi": "dǎ lánqiú",
+    "desc": "Bermain bola keranjang",
+    "stroke": "Hobi & sukan"
+   },
+   {
+    "char": "打羽毛球",
+    "rumi": "dǎ yǔmáoqiú",
+    "desc": "Bermain badminton",
+    "stroke": "Hobi & sukan"
+   },
+   {
+    "char": "打乒乓球",
+    "rumi": "dǎ pīngpāngqiú",
+    "desc": "Bermain pingpong",
+    "stroke": "Hobi & sukan"
+   },
+   {
+    "char": "打网球",
+    "rumi": "dǎ wǎngqiú",
+    "desc": "Bermain tenis",
+    "stroke": "Hobi & sukan"
+   },
+   {
+    "char": "藤球",
+    "rumi": "téngqiú",
+    "desc": "Sepak takraw",
+    "stroke": "Hobi & sukan"
+   },
+   {
+    "char": "武术",
+    "rumi": "wǔshù",
+    "desc": "Seni bela diri",
+    "stroke": "Hobi & sukan"
+   },
+   {
+    "char": "散步",
+    "rumi": "sànbù",
+    "desc": "Berjalan-jalan",
+    "stroke": "Hobi & sukan"
+   },
+   {
+    "char": "运动",
+    "rumi": "yùndòng",
+    "desc": "Bersukan / sukan",
+    "stroke": "Hobi & sukan"
+   },
+   {
+    "char": "比赛",
+    "rumi": "bǐsài",
+    "desc": "Pertandingan",
+    "stroke": "Hobi & sukan"
+   },
+   {
+    "char": "冠军",
+    "rumi": "guànjūn",
+    "desc": "Juara",
+    "stroke": "Hobi & sukan"
+   },
+   {
+    "char": "足球",
+    "rumi": "zúqiú",
+    "desc": "Bola sepak",
+    "stroke": "Hobi & sukan"
+   },
+   {
+    "char": "篮球",
+    "rumi": "lánqiú",
+    "desc": "Bola keranjang",
+    "stroke": "Hobi & sukan"
+   },
+   {
+    "char": "种花",
+    "rumi": "zhòng huā",
+    "desc": "Menanam bunga",
+    "stroke": "Hobi & sukan"
+   },
+   {
+    "char": "做手工",
+    "rumi": "zuò shǒugōng",
+    "desc": "Membuat kraf tangan",
+    "stroke": "Hobi & sukan"
+   },
+   {
+    "char": "下棋",
+    "rumi": "xiàqí",
+    "desc": "Bermain catur",
+    "stroke": "Hobi & sukan"
+   }
+  ]
+ },
+ {
+  "id": "sc-teknologi",
+  "title": "20. Teknologi & Telefon (科技和手机)",
+  "desc": "Telefon, komputer dan internet.",
+  "items": [
+   {
+    "char": "手机",
+    "rumi": "shǒujī",
+    "desc": "Telefon bimbit",
+    "stroke": "Teknologi & telefon"
+   },
+   {
+    "char": "电脑",
+    "rumi": "diànnǎo",
+    "desc": "Komputer",
+    "stroke": "Teknologi & telefon"
+   },
+   {
+    "char": "笔记本电脑",
+    "rumi": "bǐjìběn diànnǎo",
+    "desc": "Komputer riba",
+    "stroke": "Teknologi & telefon"
+   },
+   {
+    "char": "平板电脑",
+    "rumi": "píngbǎn diànnǎo",
+    "desc": "Tablet",
+    "stroke": "Teknologi & telefon"
+   },
+   {
+    "char": "电话",
+    "rumi": "diànhuà",
+    "desc": "Telefon",
+    "stroke": "Teknologi & telefon"
+   },
+   {
+    "char": "打电话",
+    "rumi": "dǎ diànhuà",
+    "desc": "Menelefon",
+    "stroke": "Teknologi & telefon"
+   },
+   {
+    "char": "短信",
+    "rumi": "duǎnxìn",
+    "desc": "Mesej teks (SMS)",
+    "stroke": "Teknologi & telefon"
+   },
+   {
+    "char": "网络",
+    "rumi": "wǎngluò",
+    "desc": "Rangkaian / internet",
+    "stroke": "Teknologi & telefon"
+   },
+   {
+    "char": "上网",
+    "rumi": "shàngwǎng",
+    "desc": "Melayari internet",
+    "stroke": "Teknologi & telefon"
+   },
+   {
+    "char": "无线网络",
+    "rumi": "wúxiàn wǎngluò",
+    "desc": "Wi-Fi",
+    "stroke": "Teknologi & telefon"
+   },
+   {
+    "char": "密码",
+    "rumi": "mìmǎ",
+    "desc": "Kata laluan",
+    "stroke": "Teknologi & telefon"
+   },
+   {
+    "char": "充电",
+    "rumi": "chōngdiàn",
+    "desc": "Mengecas",
+    "stroke": "Teknologi & telefon"
+   },
+   {
+    "char": "充电器",
+    "rumi": "chōngdiànqì",
+    "desc": "Pengecas",
+    "stroke": "Teknologi & telefon"
+   },
+   {
+    "char": "电池",
+    "rumi": "diànchí",
+    "desc": "Bateri",
+    "stroke": "Teknologi & telefon"
+   },
+   {
+    "char": "耳机",
+    "rumi": "ěrjī",
+    "desc": "Fon kepala",
+    "stroke": "Teknologi & telefon"
+   },
+   {
+    "char": "键盘",
+    "rumi": "jiànpán",
+    "desc": "Papan kekunci",
+    "stroke": "Teknologi & telefon"
+   },
+   {
+    "char": "鼠标",
+    "rumi": "shǔbiāo",
+    "desc": "Tetikus",
+    "stroke": "Teknologi & telefon"
+   },
+   {
+    "char": "屏幕",
+    "rumi": "píngmù",
+    "desc": "Skrin",
+    "stroke": "Teknologi & telefon"
+   },
+   {
+    "char": "相机",
+    "rumi": "xiàngjī",
+    "desc": "Kamera",
+    "stroke": "Teknologi & telefon"
+   },
+   {
+    "char": "照片",
+    "rumi": "zhàopiàn",
+    "desc": "Gambar / foto",
+    "stroke": "Teknologi & telefon"
+   },
+   {
+    "char": "视频",
+    "rumi": "shìpín",
+    "desc": "Video",
+    "stroke": "Teknologi & telefon"
+   },
+   {
+    "char": "应用程序",
+    "rumi": "yìngyòng chéngxù",
+    "desc": "Aplikasi",
+    "stroke": "Teknologi & telefon"
+   },
+   {
+    "char": "下载",
+    "rumi": "xiàzài",
+    "desc": "Muat turun",
+    "stroke": "Teknologi & telefon"
+   },
+   {
+    "char": "发送",
+    "rumi": "fāsòng",
+    "desc": "Hantar",
+    "stroke": "Teknologi & telefon"
+   },
+   {
+    "char": "电子邮件",
+    "rumi": "diànzǐ yóujiàn",
+    "desc": "E-mel",
+    "stroke": "Teknologi & telefon"
+   },
+   {
+    "char": "网站",
+    "rumi": "wǎngzhàn",
+    "desc": "Laman web",
+    "stroke": "Teknologi & telefon"
+   },
+   {
+    "char": "搜索",
+    "rumi": "sōusuǒ",
+    "desc": "Mencari / carian",
+    "stroke": "Teknologi & telefon"
+   },
+   {
+    "char": "开机",
+    "rumi": "kāijī",
+    "desc": "Hidupkan (peranti)",
+    "stroke": "Teknologi & telefon"
+   },
+   {
+    "char": "关机",
+    "rumi": "guānjī",
+    "desc": "Matikan (peranti)",
+    "stroke": "Teknologi & telefon"
+   },
+   {
+    "char": "视频通话",
+    "rumi": "shìpín tōnghuà",
+    "desc": "Panggilan video",
+    "stroke": "Teknologi & telefon"
+   },
+   {
+    "char": "机器人",
+    "rumi": "jīqìrén",
+    "desc": "Robot",
+    "stroke": "Teknologi & telefon"
+   },
+   {
+    "char": "打印机",
+    "rumi": "dǎyìnjī",
+    "desc": "Pencetak",
+    "stroke": "Teknologi & telefon"
+   }
+  ]
+ },
+ {
+  "id": "sc-kedai",
+  "title": "21. Kedai & Pembelian (商店和购物)",
+  "desc": "Membeli-belah, harga dan ayat di kedai.",
+  "items": [
+   {
+    "char": "买",
+    "rumi": "mǎi",
+    "desc": "Beli",
+    "stroke": "Kedai & pembelian"
+   },
+   {
+    "char": "卖",
+    "rumi": "mài",
+    "desc": "Jual",
+    "stroke": "Kedai & pembelian"
+   },
+   {
+    "char": "钱",
+    "rumi": "qián",
+    "desc": "Duit",
+    "stroke": "Kedai & pembelian"
+   },
+   {
+    "char": "价钱",
+    "rumi": "jiàqian",
+    "desc": "Harga",
+    "stroke": "Kedai & pembelian"
+   },
+   {
+    "char": "多少钱",
+    "rumi": "duōshao qián",
+    "desc": "Berapa harganya",
+    "stroke": "Kedai & pembelian"
+   },
+   {
+    "char": "便宜",
+    "rumi": "piányi",
+    "desc": "Murah",
+    "stroke": "Kedai & pembelian"
+   },
+   {
+    "char": "贵",
+    "rumi": "guì",
+    "desc": "Mahal",
+    "stroke": "Kedai & pembelian"
+   },
+   {
+    "char": "太贵了。",
+    "rumi": "Tài guì le.",
+    "desc": "Terlalu mahal.",
+    "stroke": "Kedai & pembelian"
+   },
+   {
+    "char": "可以便宜一点吗？",
+    "rumi": "Kěyǐ piányi yìdiǎn ma?",
+    "desc": "Boleh murah sedikit?",
+    "stroke": "Kedai & pembelian"
+   },
+   {
+    "char": "打折",
+    "rumi": "dǎzhé",
+    "desc": "Diskaun",
+    "stroke": "Kedai & pembelian"
+   },
+   {
+    "char": "现金",
+    "rumi": "xiànjīn",
+    "desc": "Tunai",
+    "stroke": "Kedai & pembelian"
+   },
+   {
+    "char": "刷卡",
+    "rumi": "shuākǎ",
+    "desc": "Bayar dengan kad",
+    "stroke": "Kedai & pembelian"
+   },
+   {
+    "char": "找钱",
+    "rumi": "zhǎoqián",
+    "desc": "Memulangkan baki",
+    "stroke": "Kedai & pembelian"
+   },
+   {
+    "char": "零钱",
+    "rumi": "língqián",
+    "desc": "Duit kecil / syiling",
+    "stroke": "Kedai & pembelian"
+   },
+   {
+    "char": "收据",
+    "rumi": "shōujù",
+    "desc": "Resit",
+    "stroke": "Kedai & pembelian"
+   },
+   {
+    "char": "购物",
+    "rumi": "gòuwù",
+    "desc": "Membeli-belah",
+    "stroke": "Kedai & pembelian"
+   },
+   {
+    "char": "超市",
+    "rumi": "chāoshì",
+    "desc": "Pasar raya",
+    "stroke": "Kedai & pembelian"
+   },
+   {
+    "char": "市场",
+    "rumi": "shìchǎng",
+    "desc": "Pasar",
+    "stroke": "Kedai & pembelian"
+   },
+   {
+    "char": "商场",
+    "rumi": "shāngchǎng",
+    "desc": "Pusat membeli-belah",
+    "stroke": "Kedai & pembelian"
+   },
+   {
+    "char": "购物袋",
+    "rumi": "gòuwùdài",
+    "desc": "Beg membeli-belah",
+    "stroke": "Kedai & pembelian"
+   },
+   {
+    "char": "购物车",
+    "rumi": "gòuwùchē",
+    "desc": "Troli",
+    "stroke": "Kedai & pembelian"
+   },
+   {
+    "char": "顾客",
+    "rumi": "gùkè",
+    "desc": "Pelanggan",
+    "stroke": "Kedai & pembelian"
+   },
+   {
+    "char": "收银员",
+    "rumi": "shōuyínyuán",
+    "desc": "Juruwang",
+    "stroke": "Kedai & pembelian"
+   },
+   {
+    "char": "新鲜",
+    "rumi": "xīnxiān",
+    "desc": "Segar",
+    "stroke": "Kedai & pembelian"
+   },
+   {
+    "char": "试穿",
+    "rumi": "shìchuān",
+    "desc": "Cuba pakai",
+    "stroke": "Kedai & pembelian"
+   },
+   {
+    "char": "我要这个。",
+    "rumi": "Wǒ yào zhège.",
+    "desc": "Saya mahu yang ini.",
+    "stroke": "Kedai & pembelian"
+   },
+   {
+    "char": "一共",
+    "rumi": "yígòng",
+    "desc": "Semuanya / jumlah",
+    "stroke": "Kedai & pembelian"
+   },
+   {
+    "char": "付款",
+    "rumi": "fùkuǎn",
+    "desc": "Membayar",
+    "stroke": "Kedai & pembelian"
+   },
+   {
+    "char": "包装",
+    "rumi": "bāozhuāng",
+    "desc": "Bungkus / pembungkusan",
+    "stroke": "Kedai & pembelian"
+   },
+   {
+    "char": "礼品",
+    "rumi": "lǐpǐn",
+    "desc": "Hadiah",
+    "stroke": "Kedai & pembelian"
+   },
+   {
+    "char": "退货",
+    "rumi": "tuìhuò",
+    "desc": "Memulangkan barang",
+    "stroke": "Kedai & pembelian"
+   },
+   {
+    "char": "欢迎光临",
+    "rumi": "huānyíng guānglín",
+    "desc": "Selamat datang (ke kedai)",
+    "stroke": "Kedai & pembelian"
+   }
+  ]
+ },
+ {
+  "id": "sc-malaysia",
+  "title": "22. Malaysia & Tempat Penting (马来西亚和名胜)",
+  "desc": "Negeri, bandar, tempat penting dan budaya Malaysia.",
+  "items": [
+   {
+    "char": "马来西亚",
+    "rumi": "Mǎláixīyà",
+    "desc": "Malaysia",
+    "stroke": "Malaysia & tempat penting"
+   },
+   {
+    "char": "吉隆坡",
+    "rumi": "Jílóngpō",
+    "desc": "Kuala Lumpur",
+    "stroke": "Malaysia & tempat penting"
+   },
+   {
+    "char": "槟城",
+    "rumi": "Bīnchéng",
+    "desc": "Pulau Pinang",
+    "stroke": "Malaysia & tempat penting"
+   },
+   {
+    "char": "马六甲",
+    "rumi": "Mǎliùjiǎ",
+    "desc": "Melaka",
+    "stroke": "Malaysia & tempat penting"
+   },
+   {
+    "char": "新山",
+    "rumi": "Xīnshān",
+    "desc": "Johor Bahru",
+    "stroke": "Malaysia & tempat penting"
+   },
+   {
+    "char": "怡保",
+    "rumi": "Yíbǎo",
+    "desc": "Ipoh",
+    "stroke": "Malaysia & tempat penting"
+   },
+   {
+    "char": "古晋",
+    "rumi": "Gǔjìn",
+    "desc": "Kuching",
+    "stroke": "Malaysia & tempat penting"
+   },
+   {
+    "char": "亚庇",
+    "rumi": "Yàbì",
+    "desc": "Kota Kinabalu",
+    "stroke": "Malaysia & tempat penting"
+   },
+   {
+    "char": "柔佛",
+    "rumi": "Róufó",
+    "desc": "Johor",
+    "stroke": "Malaysia & tempat penting"
+   },
+   {
+    "char": "沙巴",
+    "rumi": "Shābā",
+    "desc": "Sabah",
+    "stroke": "Malaysia & tempat penting"
+   },
+   {
+    "char": "砂拉越",
+    "rumi": "Shālāyuè",
+    "desc": "Sarawak",
+    "stroke": "Malaysia & tempat penting"
+   },
+   {
+    "char": "兰卡威",
+    "rumi": "Lánkǎwēi",
+    "desc": "Langkawi",
+    "stroke": "Malaysia & tempat penting"
+   },
+   {
+    "char": "首都",
+    "rumi": "shǒudū",
+    "desc": "Ibu negara",
+    "stroke": "Malaysia & tempat penting"
+   },
+   {
+    "char": "州",
+    "rumi": "zhōu",
+    "desc": "Negeri",
+    "stroke": "Malaysia & tempat penting"
+   },
+   {
+    "char": "双子塔",
+    "rumi": "Shuāngzǐtǎ",
+    "desc": "Menara Berkembar",
+    "stroke": "Malaysia & tempat penting"
+   },
+   {
+    "char": "清真寺",
+    "rumi": "qīngzhēnsì",
+    "desc": "Masjid",
+    "stroke": "Malaysia & tempat penting"
+   },
+   {
+    "char": "寺庙",
+    "rumi": "sìmiào",
+    "desc": "Tokong / kuil",
+    "stroke": "Malaysia & tempat penting"
+   },
+   {
+    "char": "教堂",
+    "rumi": "jiàotáng",
+    "desc": "Gereja",
+    "stroke": "Malaysia & tempat penting"
+   },
+   {
+    "char": "国旗",
+    "rumi": "guóqí",
+    "desc": "Bendera negara",
+    "stroke": "Malaysia & tempat penting"
+   },
+   {
+    "char": "国歌",
+    "rumi": "guógē",
+    "desc": "Lagu kebangsaan",
+    "stroke": "Malaysia & tempat penting"
+   },
+   {
+    "char": "国语",
+    "rumi": "guóyǔ",
+    "desc": "Bahasa kebangsaan",
+    "stroke": "Malaysia & tempat penting"
+   },
+   {
+    "char": "大红花",
+    "rumi": "dàhónghuā",
+    "desc": "Bunga raya",
+    "stroke": "Malaysia & tempat penting"
+   },
+   {
+    "char": "马来人",
+    "rumi": "Mǎláirén",
+    "desc": "Orang Melayu",
+    "stroke": "Malaysia & tempat penting"
+   },
+   {
+    "char": "华人",
+    "rumi": "Huárén",
+    "desc": "Orang Cina",
+    "stroke": "Malaysia & tempat penting"
+   },
+   {
+    "char": "印度人",
+    "rumi": "Yìndùrén",
+    "desc": "Orang India",
+    "stroke": "Malaysia & tempat penting"
+   },
+   {
+    "char": "多元文化",
+    "rumi": "duōyuán wénhuà",
+    "desc": "Pelbagai budaya",
+    "stroke": "Malaysia & tempat penting"
+   },
+   {
+    "char": "海滩",
+    "rumi": "hǎitān",
+    "desc": "Pantai",
+    "stroke": "Malaysia & tempat penting"
+   },
+   {
+    "char": "岛",
+    "rumi": "dǎo",
+    "desc": "Pulau",
+    "stroke": "Malaysia & tempat penting"
+   },
+   {
+    "char": "热带雨林",
+    "rumi": "rèdài yǔlín",
+    "desc": "Hutan hujan tropika",
+    "stroke": "Malaysia & tempat penting"
+   },
+   {
+    "char": "国家公园",
+    "rumi": "guójiā gōngyuán",
+    "desc": "Taman negara",
+    "stroke": "Malaysia & tempat penting"
+   },
+   {
+    "char": "夜市",
+    "rumi": "yèshì",
+    "desc": "Pasar malam",
+    "stroke": "Malaysia & tempat penting"
+   },
+   {
+    "char": "椰浆饭",
+    "rumi": "yējiāngfàn",
+    "desc": "Nasi lemak",
+    "stroke": "Malaysia & tempat penting"
+   },
+   {
+    "char": "沙爹",
+    "rumi": "shādiē",
+    "desc": "Sate",
+    "stroke": "Malaysia & tempat penting"
+   },
+   {
+    "char": "叻沙",
+    "rumi": "lèshā",
+    "desc": "Laksa",
+    "stroke": "Malaysia & tempat penting"
+   }
+  ]
  }
 ];
 
@@ -7053,6 +11673,666 @@ const conversationLabData = [
     "stroke": "Menenangkan"
    }
   ]
+ },
+ {
+  "id": "cv-19",
+  "title": "Situasi 19: Di Bank/ATM (在银行)",
+  "desc": "Frasa asas ketika berurusan di bank dan ATM.",
+  "items": [
+   {
+    "char": "你好，我想开一个账户。",
+    "rumi": "Nǐ hǎo, wǒ xiǎng kāi yí ge zhànghù.",
+    "desc": "Helo, saya nak buka akaun.",
+    "stroke": "Buka akaun"
+   },
+   {
+    "char": "请给我你的身份证。",
+    "rumi": "Qǐng gěi wǒ nǐ de shēnfènzhèng.",
+    "desc": "Sila beri saya kad pengenalan awak.",
+    "stroke": "Pengenalan"
+   },
+   {
+    "char": "我想存五百块钱。",
+    "rumi": "Wǒ xiǎng cún wǔbǎi kuài qián.",
+    "desc": "Saya nak simpan lima ratus ringgit.",
+    "stroke": "Simpan wang"
+   },
+   {
+    "char": "我想取一百块钱。",
+    "rumi": "Wǒ xiǎng qǔ yìbǎi kuài qián.",
+    "desc": "Saya nak keluarkan seratus ringgit.",
+    "stroke": "Keluar wang"
+   },
+   {
+    "char": "自动取款机在哪儿？",
+    "rumi": "Zìdòng qǔkuǎnjī zài nǎr?",
+    "desc": "Di mana mesin ATM?",
+    "stroke": "Mesin ATM"
+   },
+   {
+    "char": "我忘了密码。",
+    "rumi": "Wǒ wàng le mìmǎ.",
+    "desc": "Saya lupa kata laluan.",
+    "stroke": "Kata laluan"
+   },
+   {
+    "char": "请在这里签名。",
+    "rumi": "Qǐng zài zhèlǐ qiānmíng.",
+    "desc": "Sila tandatangan di sini.",
+    "stroke": "Tandatangan"
+   },
+   {
+    "char": "办好了，谢谢你。",
+    "rumi": "Bàn hǎo le, xièxie nǐ.",
+    "desc": "Dah siap, terima kasih.",
+    "stroke": "Selesai"
+   }
+  ]
+ },
+ {
+  "id": "cv-20",
+  "title": "Situasi 20: Di Pejabat Pos (在邮局)",
+  "desc": "Frasa untuk menghantar surat dan bungkusan.",
+  "items": [
+   {
+    "char": "我想寄一封信。",
+    "rumi": "Wǒ xiǎng jì yì fēng xìn.",
+    "desc": "Saya nak pos sepucuk surat.",
+    "stroke": "Pos surat"
+   },
+   {
+    "char": "这个包裹要寄到北京。",
+    "rumi": "Zhège bāoguǒ yào jì dào Běijīng.",
+    "desc": "Bungkusan ini nak dihantar ke Beijing.",
+    "stroke": "Bungkusan"
+   },
+   {
+    "char": "寄到那里要几天？",
+    "rumi": "Jì dào nàlǐ yào jǐ tiān?",
+    "desc": "Berapa hari nak sampai ke sana?",
+    "stroke": "Tempoh"
+   },
+   {
+    "char": "要三天左右。",
+    "rumi": "Yào sān tiān zuǒyòu.",
+    "desc": "Lebih kurang tiga hari.",
+    "stroke": "Anggaran hari"
+   },
+   {
+    "char": "请问多少钱？",
+    "rumi": "Qǐngwèn duōshao qián?",
+    "desc": "Berapa harganya?",
+    "stroke": "Harga"
+   },
+   {
+    "char": "我要买两张邮票。",
+    "rumi": "Wǒ yào mǎi liǎng zhāng yóupiào.",
+    "desc": "Saya nak beli dua keping setem.",
+    "stroke": "Setem"
+   },
+   {
+    "char": "请在这里写地址。",
+    "rumi": "Qǐng zài zhèlǐ xiě dìzhǐ.",
+    "desc": "Sila tulis alamat di sini.",
+    "stroke": "Alamat"
+   },
+   {
+    "char": "好的，我写好了。",
+    "rumi": "Hǎo de, wǒ xiě hǎo le.",
+    "desc": "Baik, saya dah tulis.",
+    "stroke": "Siap"
+   }
+  ]
+ },
+ {
+  "id": "cv-21",
+  "title": "Situasi 21: Di Perpustakaan (在图书馆)",
+  "desc": "Frasa untuk meminjam dan memulangkan buku.",
+  "items": [
+   {
+    "char": "我想借两本书。",
+    "rumi": "Wǒ xiǎng jiè liǎng běn shū.",
+    "desc": "Saya nak pinjam dua buah buku.",
+    "stroke": "Pinjam buku"
+   },
+   {
+    "char": "请问，借书证怎么办？",
+    "rumi": "Qǐngwèn, jièshūzhèng zěnme bàn?",
+    "desc": "Boleh tanya, bagaimana nak buat kad perpustakaan?",
+    "stroke": "Kad ahli"
+   },
+   {
+    "char": "这本书可以借多久？",
+    "rumi": "Zhè běn shū kěyǐ jiè duō jiǔ?",
+    "desc": "Buku ini boleh dipinjam berapa lama?",
+    "stroke": "Tempoh pinjam"
+   },
+   {
+    "char": "可以借两个星期。",
+    "rumi": "Kěyǐ jiè liǎng ge xīngqī.",
+    "desc": "Boleh pinjam dua minggu.",
+    "stroke": "Dua minggu"
+   },
+   {
+    "char": "这里请小声说话。",
+    "rumi": "Zhèlǐ qǐng xiǎoshēng shuōhuà.",
+    "desc": "Sila bercakap perlahan di sini.",
+    "stroke": "Senyap"
+   },
+   {
+    "char": "儿童书在哪里？",
+    "rumi": "Értóng shū zài nǎlǐ?",
+    "desc": "Di mana buku kanak-kanak?",
+    "stroke": "Buku kanak-kanak"
+   },
+   {
+    "char": "我要还这本书。",
+    "rumi": "Wǒ yào huán zhè běn shū.",
+    "desc": "Saya nak pulangkan buku ini.",
+    "stroke": "Pulang buku"
+   },
+   {
+    "char": "我想续借一次。",
+    "rumi": "Wǒ xiǎng xùjiè yí cì.",
+    "desc": "Saya nak lanjutkan pinjaman sekali.",
+    "stroke": "Lanjut pinjam"
+   }
+  ]
+ },
+ {
+  "id": "cv-22",
+  "title": "Situasi 22: Membeli Telefon (买手机)",
+  "desc": "Frasa ketika memilih dan membeli telefon bimbit.",
+  "items": [
+   {
+    "char": "我想买一个新手机。",
+    "rumi": "Wǒ xiǎng mǎi yí ge xīn shǒujī.",
+    "desc": "Saya nak beli telefon baharu.",
+    "stroke": "Beli telefon"
+   },
+   {
+    "char": "这个手机多少钱？",
+    "rumi": "Zhège shǒujī duōshao qián?",
+    "desc": "Berapa harga telefon ini?",
+    "stroke": "Harga"
+   },
+   {
+    "char": "有别的颜色吗？",
+    "rumi": "Yǒu bié de yánsè ma?",
+    "desc": "Ada warna lain?",
+    "stroke": "Warna"
+   },
+   {
+    "char": "我喜欢蓝色的。",
+    "rumi": "Wǒ xǐhuan lánsè de.",
+    "desc": "Saya suka yang berwarna biru.",
+    "stroke": "Pilihan"
+   },
+   {
+    "char": "电池能用多久？",
+    "rumi": "Diànchí néng yòng duō jiǔ?",
+    "desc": "Bateri boleh tahan berapa lama?",
+    "stroke": "Bateri"
+   },
+   {
+    "char": "太贵了，能便宜一点吗？",
+    "rumi": "Tài guì le, néng piányi yìdiǎn ma?",
+    "desc": "Terlalu mahal, boleh murah sikit?",
+    "stroke": "Tawar harga"
+   },
+   {
+    "char": "有一年的保修。",
+    "rumi": "Yǒu yì nián de bǎoxiū.",
+    "desc": "Ada jaminan selama setahun.",
+    "stroke": "Jaminan"
+   },
+   {
+    "char": "好，我买这个。",
+    "rumi": "Hǎo, wǒ mǎi zhège.",
+    "desc": "Baik, saya beli yang ini.",
+    "stroke": "Putuskan"
+   }
+  ]
+ },
+ {
+  "id": "cv-23",
+  "title": "Situasi 23: Menempah Meja (订位)",
+  "desc": "Frasa untuk menempah meja di restoran.",
+  "items": [
+   {
+    "char": "你好，我想订一张桌子。",
+    "rumi": "Nǐ hǎo, wǒ xiǎng dìng yì zhāng zhuōzi.",
+    "desc": "Helo, saya nak tempah sebuah meja.",
+    "stroke": "Tempah meja"
+   },
+   {
+    "char": "今天晚上七点，可以吗？",
+    "rumi": "Jīntiān wǎnshang qī diǎn, kěyǐ ma?",
+    "desc": "Malam ini pukul tujuh, boleh?",
+    "stroke": "Masa"
+   },
+   {
+    "char": "一共几位？",
+    "rumi": "Yígòng jǐ wèi?",
+    "desc": "Berapa orang semuanya?",
+    "stroke": "Bilangan orang"
+   },
+   {
+    "char": "四个人，两个大人，两个小孩。",
+    "rumi": "Sì ge rén, liǎng ge dàrén, liǎng ge xiǎohái.",
+    "desc": "Empat orang, dua dewasa, dua kanak-kanak.",
+    "stroke": "Keluarga"
+   },
+   {
+    "char": "请问你叫什么名字？",
+    "rumi": "Qǐngwèn nǐ jiào shénme míngzi?",
+    "desc": "Boleh tahu siapa nama awak?",
+    "stroke": "Nama"
+   },
+   {
+    "char": "我们不吃猪肉。",
+    "rumi": "Wǒmen bù chī zhūròu.",
+    "desc": "Kami tak makan daging babi.",
+    "stroke": "Pantang makan"
+   },
+   {
+    "char": "没问题，有清真菜。",
+    "rumi": "Méi wèntí, yǒu qīngzhēn cài.",
+    "desc": "Tiada masalah, ada hidangan halal.",
+    "stroke": "Halal"
+   },
+   {
+    "char": "谢谢，七点见。",
+    "rumi": "Xièxie, qī diǎn jiàn.",
+    "desc": "Terima kasih, jumpa pukul tujuh.",
+    "stroke": "Penutup"
+   }
+  ]
+ },
+ {
+  "id": "cv-24",
+  "title": "Situasi 24: Janji Temu Doktor Gigi (看牙医)",
+  "desc": "Frasa untuk membuat janji temu dan berjumpa doktor gigi.",
+  "items": [
+   {
+    "char": "我想预约看牙医。",
+    "rumi": "Wǒ xiǎng yùyuē kàn yáyī.",
+    "desc": "Saya nak buat janji temu doktor gigi.",
+    "stroke": "Janji temu"
+   },
+   {
+    "char": "我的牙很疼。",
+    "rumi": "Wǒ de yá hěn téng.",
+    "desc": "Gigi saya sangat sakit.",
+    "stroke": "Sakit gigi"
+   },
+   {
+    "char": "星期三下午可以吗？",
+    "rumi": "Xīngqīsān xiàwǔ kěyǐ ma?",
+    "desc": "Rabu petang boleh?",
+    "stroke": "Hari"
+   },
+   {
+    "char": "两点半可以吗？",
+    "rumi": "Liǎng diǎn bàn kěyǐ ma?",
+    "desc": "Pukul dua setengah boleh?",
+    "stroke": "Masa"
+   },
+   {
+    "char": "请张开嘴。",
+    "rumi": "Qǐng zhāngkāi zuǐ.",
+    "desc": "Sila buka mulut.",
+    "stroke": "Periksa"
+   },
+   {
+    "char": "你要少吃糖。",
+    "rumi": "Nǐ yào shǎo chī táng.",
+    "desc": "Awak kena kurangkan makan gula.",
+    "stroke": "Nasihat"
+   },
+   {
+    "char": "每天要刷两次牙。",
+    "rumi": "Měitiān yào shuā liǎng cì yá.",
+    "desc": "Setiap hari kena memberus gigi dua kali.",
+    "stroke": "Memberus gigi"
+   },
+   {
+    "char": "谢谢医生，下次见。",
+    "rumi": "Xièxie yīshēng, xiàcì jiàn.",
+    "desc": "Terima kasih doktor, jumpa lagi.",
+    "stroke": "Penutup"
+   }
+  ]
+ },
+ {
+  "id": "cv-25",
+  "title": "Situasi 25: Kerja Berkumpulan di Sekolah (小组作业)",
+  "desc": "Frasa untuk berbincang dan membahagikan tugas dengan rakan sekelas.",
+  "items": [
+   {
+    "char": "我们一起做这个作业吧。",
+    "rumi": "Wǒmen yìqǐ zuò zhège zuòyè ba.",
+    "desc": "Mari kita buat tugasan ini bersama.",
+    "stroke": "Ajak"
+   },
+   {
+    "char": "你负责写，我负责画。",
+    "rumi": "Nǐ fùzé xiě, wǒ fùzé huà.",
+    "desc": "Awak bertanggungjawab menulis, saya melukis.",
+    "stroke": "Bahagi tugas"
+   },
+   {
+    "char": "谁来做报告？",
+    "rumi": "Shéi lái zuò bàogào?",
+    "desc": "Siapa nak buat pembentangan?",
+    "stroke": "Pembentangan"
+   },
+   {
+    "char": "我们什么时候见面？",
+    "rumi": "Wǒmen shénme shíhou jiànmiàn?",
+    "desc": "Bila kita nak berjumpa?",
+    "stroke": "Masa"
+   },
+   {
+    "char": "明天下课以后，在图书馆。",
+    "rumi": "Míngtiān xiàkè yǐhòu, zài túshūguǎn.",
+    "desc": "Esok selepas habis kelas, di perpustakaan.",
+    "stroke": "Tempat"
+   },
+   {
+    "char": "这个想法很好！",
+    "rumi": "Zhège xiǎngfǎ hěn hǎo!",
+    "desc": "Idea ini sangat bagus!",
+    "stroke": "Memuji"
+   },
+   {
+    "char": "我不明白，请再说一遍。",
+    "rumi": "Wǒ bù míngbai, qǐng zài shuō yí biàn.",
+    "desc": "Saya tak faham, tolong cakap sekali lagi.",
+    "stroke": "Minta ulang"
+   },
+   {
+    "char": "大家都很努力，谢谢！",
+    "rumi": "Dàjiā dōu hěn nǔlì, xièxie!",
+    "desc": "Semua orang sangat berusaha, terima kasih!",
+    "stroke": "Penghargaan"
+   }
+  ]
+ },
+ {
+  "id": "cv-26",
+  "title": "Situasi 26: Perayaan Tahun Baru Cina/Hari Raya (节日)",
+  "desc": "Ucapan dan frasa ketika menyambut perayaan dan menerima tetamu.",
+  "items": [
+   {
+    "char": "新年快乐！",
+    "rumi": "Xīnnián kuàilè!",
+    "desc": "Selamat Tahun Baru!",
+    "stroke": "Tahun Baru"
+   },
+   {
+    "char": "开斋节快乐！",
+    "rumi": "Kāizhāijié kuàilè!",
+    "desc": "Selamat Hari Raya Aidilfitri!",
+    "stroke": "Hari Raya"
+   },
+   {
+    "char": "祝你身体健康！",
+    "rumi": "Zhù nǐ shēntǐ jiànkāng!",
+    "desc": "Semoga awak sihat selalu!",
+    "stroke": "Doa"
+   },
+   {
+    "char": "欢迎来我家做客。",
+    "rumi": "Huānyíng lái wǒ jiā zuòkè.",
+    "desc": "Selamat datang ke rumah saya.",
+    "stroke": "Jemput tetamu"
+   },
+   {
+    "char": "这是给你的红包。",
+    "rumi": "Zhè shì gěi nǐ de hóngbāo.",
+    "desc": "Ini angpau untuk awak.",
+    "stroke": "Angpau"
+   },
+   {
+    "char": "谢谢，恭喜发财！",
+    "rumi": "Xièxie, gōngxǐ fācái!",
+    "desc": "Terima kasih, selamat bertambah rezeki!",
+    "stroke": "Ucapan"
+   },
+   {
+    "char": "请多吃一点。",
+    "rumi": "Qǐng duō chī yìdiǎn.",
+    "desc": "Sila makan lebih sikit.",
+    "stroke": "Menjamu"
+   },
+   {
+    "char": "这些菜都很好吃。",
+    "rumi": "Zhèxiē cài dōu hěn hǎochī.",
+    "desc": "Semua hidangan ini sedap.",
+    "stroke": "Memuji"
+   }
+  ]
+ },
+ {
+  "id": "cv-27",
+  "title": "Situasi 27: Hilang Barang (丢东西)",
+  "desc": "Frasa ketika barang hilang dan bertanya di kaunter barang hilang.",
+  "items": [
+   {
+    "char": "对不起，我的书包不见了。",
+    "rumi": "Duìbuqǐ, wǒ de shūbāo bú jiàn le.",
+    "desc": "Maaf, beg sekolah saya hilang.",
+    "stroke": "Barang hilang"
+   },
+   {
+    "char": "你最后在哪里看到它？",
+    "rumi": "Nǐ zuìhòu zài nǎlǐ kàndào tā?",
+    "desc": "Di mana kali terakhir awak nampak beg itu?",
+    "stroke": "Soalan"
+   },
+   {
+    "char": "我想是在公共汽车上。",
+    "rumi": "Wǒ xiǎng shì zài gōnggòng qìchē shàng.",
+    "desc": "Saya rasa di dalam bas.",
+    "stroke": "Tempat"
+   },
+   {
+    "char": "它是什么颜色的？",
+    "rumi": "Tā shì shénme yánsè de?",
+    "desc": "Warna apa beg itu?",
+    "stroke": "Warna"
+   },
+   {
+    "char": "是红色的，很大。",
+    "rumi": "Shì hóngsè de, hěn dà.",
+    "desc": "Warna merah, besar.",
+    "stroke": "Ciri"
+   },
+   {
+    "char": "里面有什么东西？",
+    "rumi": "Lǐmiàn yǒu shénme dōngxi?",
+    "desc": "Apa yang ada di dalamnya?",
+    "stroke": "Isi"
+   },
+   {
+    "char": "里面有我的课本。",
+    "rumi": "Lǐmiàn yǒu wǒ de kèběn.",
+    "desc": "Di dalamnya ada buku teks saya.",
+    "stroke": "Isi"
+   },
+   {
+    "char": "请留下你的电话号码。",
+    "rumi": "Qǐng liúxià nǐ de diànhuà hàomǎ.",
+    "desc": "Sila tinggalkan nombor telefon awak.",
+    "stroke": "Hubungi"
+   }
+  ]
+ },
+ {
+  "id": "cv-28",
+  "title": "Situasi 28: Di Lapangan Terbang (在机场)",
+  "desc": "Frasa untuk daftar masuk dan menunggu penerbangan.",
+  "items": [
+   {
+    "char": "我要办登机手续。",
+    "rumi": "Wǒ yào bàn dēngjī shǒuxù.",
+    "desc": "Saya nak buat pendaftaran masuk penerbangan.",
+    "stroke": "Daftar masuk"
+   },
+   {
+    "char": "请给我你的护照。",
+    "rumi": "Qǐng gěi wǒ nǐ de hùzhào.",
+    "desc": "Sila beri saya pasport awak.",
+    "stroke": "Pasport"
+   },
+   {
+    "char": "你有几件行李？",
+    "rumi": "Nǐ yǒu jǐ jiàn xíngli?",
+    "desc": "Awak ada berapa beg bagasi?",
+    "stroke": "Bagasi"
+   },
+   {
+    "char": "我有一件行李。",
+    "rumi": "Wǒ yǒu yí jiàn xíngli.",
+    "desc": "Saya ada satu bagasi.",
+    "stroke": "Jawab"
+   },
+   {
+    "char": "你想坐靠窗的位子吗？",
+    "rumi": "Nǐ xiǎng zuò kào chuāng de wèizi ma?",
+    "desc": "Awak nak duduk di tepi tingkap?",
+    "stroke": "Tempat duduk"
+   },
+   {
+    "char": "登机口在几号？",
+    "rumi": "Dēngjīkǒu zài jǐ hào?",
+    "desc": "Pintu berlepas nombor berapa?",
+    "stroke": "Pintu berlepas"
+   },
+   {
+    "char": "飞机几点起飞？",
+    "rumi": "Fēijī jǐ diǎn qǐfēi?",
+    "desc": "Pukul berapa kapal terbang berlepas?",
+    "stroke": "Masa berlepas"
+   },
+   {
+    "char": "飞机晚点了。",
+    "rumi": "Fēijī wǎndiǎn le.",
+    "desc": "Kapal terbang tertangguh.",
+    "stroke": "Kelewatan"
+   }
+  ]
+ },
+ {
+  "id": "cv-29",
+  "title": "Situasi 29: Menyewa Rumah (租房子)",
+  "desc": "Frasa ketika bertanya tentang rumah sewa.",
+  "items": [
+   {
+    "char": "我想租一个房子。",
+    "rumi": "Wǒ xiǎng zū yí ge fángzi.",
+    "desc": "Saya nak sewa sebuah rumah.",
+    "stroke": "Sewa rumah"
+   },
+   {
+    "char": "这个房子有几个房间？",
+    "rumi": "Zhège fángzi yǒu jǐ ge fángjiān?",
+    "desc": "Rumah ini ada berapa bilik?",
+    "stroke": "Bilik"
+   },
+   {
+    "char": "有三个房间，两个卫生间。",
+    "rumi": "Yǒu sān ge fángjiān, liǎng ge wèishēngjiān.",
+    "desc": "Ada tiga bilik, dua bilik air.",
+    "stroke": "Bilik air"
+   },
+   {
+    "char": "一个月多少钱？",
+    "rumi": "Yí ge yuè duōshao qián?",
+    "desc": "Berapa sewa sebulan?",
+    "stroke": "Sewa"
+   },
+   {
+    "char": "一个月一千五百块。",
+    "rumi": "Yí ge yuè yìqiān wǔbǎi kuài.",
+    "desc": "Sebulan seribu lima ratus ringgit.",
+    "stroke": "Harga sewa"
+   },
+   {
+    "char": "离学校远不远？",
+    "rumi": "Lí xuéxiào yuǎn bu yuǎn?",
+    "desc": "Jauh tak dari sekolah?",
+    "stroke": "Jarak"
+   },
+   {
+    "char": "很近，走路十分钟。",
+    "rumi": "Hěn jìn, zǒulù shí fēnzhōng.",
+    "desc": "Dekat, berjalan kaki sepuluh minit.",
+    "stroke": "Dekat"
+   },
+   {
+    "char": "我们可以明天来看看吗？",
+    "rumi": "Wǒmen kěyǐ míngtiān lái kànkan ma?",
+    "desc": "Boleh kami datang tengok esok?",
+    "stroke": "Lawatan"
+   }
+  ]
+ },
+ {
+  "id": "cv-30",
+  "title": "Situasi 30: Bual-bual Hujung Minggu (周末聊天)",
+  "desc": "Frasa untuk berbual tentang rancangan hujung minggu.",
+  "items": [
+   {
+    "char": "这个周末你有空吗？",
+    "rumi": "Zhège zhōumò nǐ yǒu kòng ma?",
+    "desc": "Hujung minggu ini awak free?",
+    "stroke": "Bertanya"
+   },
+   {
+    "char": "你周末一般做什么？",
+    "rumi": "Nǐ zhōumò yìbān zuò shénme?",
+    "desc": "Awak biasanya buat apa pada hujung minggu?",
+    "stroke": "Kebiasaan"
+   },
+   {
+    "char": "我喜欢在家看书。",
+    "rumi": "Wǒ xǐhuan zài jiā kàn shū.",
+    "desc": "Saya suka membaca buku di rumah.",
+    "stroke": "Hobi"
+   },
+   {
+    "char": "我想去公园散步。",
+    "rumi": "Wǒ xiǎng qù gōngyuán sànbù.",
+    "desc": "Saya nak berjalan-jalan di taman.",
+    "stroke": "Taman"
+   },
+   {
+    "char": "星期天我要去爷爷家。",
+    "rumi": "Xīngqītiān wǒ yào qù yéye jiā.",
+    "desc": "Hari Ahad saya nak ke rumah datuk.",
+    "stroke": "Keluarga"
+   },
+   {
+    "char": "我们一起去打篮球，好吗？",
+    "rumi": "Wǒmen yìqǐ qù dǎ lánqiú, hǎo ma?",
+    "desc": "Jom kita main bola keranjang, boleh?",
+    "stroke": "Ajak"
+   },
+   {
+    "char": "天气好的话，我们去爬山吧。",
+    "rumi": "Tiānqì hǎo dehuà, wǒmen qù páshān ba.",
+    "desc": "Kalau cuaca baik, jom kita mendaki gunung.",
+    "stroke": "Rancangan"
+   },
+   {
+    "char": "祝你周末愉快！",
+    "rumi": "Zhù nǐ zhōumò yúkuài!",
+    "desc": "Selamat menikmati hujung minggu!",
+    "stroke": "Ucapan"
+   }
+  ]
  }
 ];
 
@@ -7744,6 +13024,810 @@ const grammarLabData = [
     "stroke": "请问 = boleh saya tanya (untuk memulakan soalan sopan)."
    }
   ]
+ },
+ {
+  "id": "g17",
+  "title": "17. 把 Ayat (把字句)",
+  "desc": "把 membawa objek ke depan kata kerja untuk menekankan apa yang dilakukan kepada objek itu. Struktur: Subjek + 把 + Objek + Kata kerja + hasil.",
+  "items": [
+   {
+    "char": "我把书放在桌子上。",
+    "rumi": "Wǒ bǎ shū fàng zài zhuōzi shàng.",
+    "desc": "Saya letak buku di atas meja.",
+    "stroke": "Subjek + 把 + objek + kata kerja + 在 + tempat.\n放在 = letak di."
+   },
+   {
+    "char": "请把门打开。",
+    "rumi": "Qǐng bǎ mén dǎkāi.",
+    "desc": "Tolong buka pintu.",
+    "stroke": "Arahan sopan: 请 + 把 + objek + kata kerja + hasil (开)."
+   },
+   {
+    "char": "他把作业做完了。",
+    "rumi": "Tā bǎ zuòyè zuò wán le.",
+    "desc": "Dia sudah siap membuat kerja rumah.",
+    "stroke": "Kata kerja dalam ayat 把 mesti ada hasil atau 了, tidak boleh berdiri sendiri."
+   },
+   {
+    "char": "妈妈把衣服洗干净了。",
+    "rumi": "Māma bǎ yīfu xǐ gānjìng le.",
+    "desc": "Ibu sudah mencuci baju hingga bersih.",
+    "stroke": "干净 ialah hasil bagi 洗. Tip: objek selepas 把 biasanya sesuatu yang tertentu (衣服 itu)."
+   },
+   {
+    "char": "我把手机忘在家里了。",
+    "rumi": "Wǒ bǎ shǒujī wàng zài jiā lǐ le.",
+    "desc": "Saya tertinggal telefon di rumah.",
+    "stroke": "忘在 + tempat = tertinggal di tempat itu."
+   },
+   {
+    "char": "请你把窗户关上。",
+    "rumi": "Qǐng nǐ bǎ chuānghu guānshàng.",
+    "desc": "Tolong tutup tingkap.",
+    "stroke": "关上 = tutup (hasil: tertutup). Sesuai untuk permintaan."
+   },
+   {
+    "char": "弟弟把水喝完了。",
+    "rumi": "Dìdi bǎ shuǐ hē wán le.",
+    "desc": "Adik sudah habiskan air itu.",
+    "stroke": "喝完 = minum sampai habis."
+   },
+   {
+    "char": "老师把黑板擦干净了。",
+    "rumi": "Lǎoshī bǎ hēibǎn cā gānjìng le.",
+    "desc": "Cikgu sudah mengelap papan hitam hingga bersih.",
+    "stroke": "Pola sama: 把 + objek + kata kerja + 干净 + 了."
+   },
+   {
+    "char": "我没把书带来。",
+    "rumi": "Wǒ méi bǎ shū dàilái.",
+    "desc": "Saya tidak bawa buku itu.",
+    "stroke": "Penafian (没 / 不) diletak SEBELUM 把, bukan sebelum kata kerja."
+   },
+   {
+    "char": "你把这个词写在本子上吧。",
+    "rumi": "Nǐ bǎ zhège cí xiě zài běnzi shàng ba.",
+    "desc": "Tulislah perkataan ini dalam buku.",
+    "stroke": "吧 menjadikan arahan lebih lembut."
+   }
+  ]
+ },
+ {
+  "id": "g18",
+  "title": "18. 被 Ayat (被字句)",
+  "desc": "被 menunjukkan ayat pasif: Penerima + 被 + (pelaku) + kata kerja + hasil. Pelaku boleh ditinggalkan.",
+  "items": [
+   {
+    "char": "我的书被弟弟拿走了。",
+    "rumi": "Wǒ de shū bèi dìdi názǒu le.",
+    "desc": "Buku saya diambil oleh adik.",
+    "stroke": "Penerima + 被 + pelaku + kata kerja + hasil (走)."
+   },
+   {
+    "char": "花瓶被打破了。",
+    "rumi": "Huāpíng bèi dǎpò le.",
+    "desc": "Pasu bunga telah pecah.",
+    "stroke": "Pelaku boleh tidak disebut jika tidak penting."
+   },
+   {
+    "char": "蛋糕被哥哥吃完了。",
+    "rumi": "Dàngāo bèi gēge chī wán le.",
+    "desc": "Kek habis dimakan oleh abang.",
+    "stroke": "Kata kerja selepas 被 mesti ada hasil atau 了."
+   },
+   {
+    "char": "窗户被风吹开了。",
+    "rumi": "Chuānghu bèi fēng chuī kāi le.",
+    "desc": "Tingkap terbuka ditiup angin.",
+    "stroke": "Pelaku boleh benda atau alam seperti 风 (angin)."
+   },
+   {
+    "char": "他被老师表扬了。",
+    "rumi": "Tā bèi lǎoshī biǎoyáng le.",
+    "desc": "Dia dipuji oleh cikgu.",
+    "stroke": "被 boleh juga untuk perkara baik, bukan hanya perkara malang."
+   },
+   {
+    "char": "我的自行车被借走了。",
+    "rumi": "Wǒ de zìxíngchē bèi jièzǒu le.",
+    "desc": "Basikal saya sudah dipinjam orang.",
+    "stroke": "Tanpa pelaku: Penerima + 被 + kata kerja + hasil."
+   },
+   {
+    "char": "小猫被妹妹抱走了。",
+    "rumi": "Xiǎomāo bèi mèimei bàozǒu le.",
+    "desc": "Anak kucing dibawa pergi oleh adik.",
+    "stroke": "抱走 = dukung lalu bawa pergi."
+   },
+   {
+    "char": "衣服被雨淋湿了。",
+    "rumi": "Yīfu bèi yǔ línshī le.",
+    "desc": "Baju basah kena hujan.",
+    "stroke": "淋湿 = basah kerana kena hujan."
+   },
+   {
+    "char": "手机没被找到。",
+    "rumi": "Shǒujī méi bèi zhǎodào.",
+    "desc": "Telefon itu tidak ditemui.",
+    "stroke": "Penafian 没 diletak sebelum 被."
+   },
+   {
+    "char": "门被我关上了。",
+    "rumi": "Mén bèi wǒ guānshàng le.",
+    "desc": "Pintu itu sudah saya tutup.",
+    "stroke": "Pelaku (我) mesti disebut jika mahu menunjukkan siapa yang melakukannya."
+   }
+  ]
+ },
+ {
+  "id": "g19",
+  "title": "19. 过 (pernah)",
+  "desc": "过 (guo) selepas kata kerja menunjukkan pernah mengalami sesuatu. Penafian: 没 + kata kerja + 过.",
+  "items": [
+   {
+    "char": "我去过吉隆坡。",
+    "rumi": "Wǒ qùguo Jílóngpō.",
+    "desc": "Saya pernah pergi ke Kuala Lumpur.",
+    "stroke": "Kata kerja + 过 = pernah. 过 disebut ringan (tanpa tanda nada)."
+   },
+   {
+    "char": "你吃过榴莲吗？",
+    "rumi": "Nǐ chīguo liúlián ma?",
+    "desc": "Awak pernah makan durian?",
+    "stroke": "Soalan pengalaman: kata kerja + 过 + 吗？"
+   },
+   {
+    "char": "我没看过这部电影。",
+    "rumi": "Wǒ méi kànguo zhè bù diànyǐng.",
+    "desc": "Saya tidak pernah menonton filem ini.",
+    "stroke": "Penafian: 没 + kata kerja + 过. 过 kekal, jangan guna 了."
+   },
+   {
+    "char": "他学过华语。",
+    "rumi": "Tā xuéguo Huáyǔ.",
+    "desc": "Dia pernah belajar bahasa Mandarin.",
+    "stroke": "Pengalaman lalu, tidak semestinya berterusan hingga sekarang."
+   },
+   {
+    "char": "你坐过飞机吗？",
+    "rumi": "Nǐ zuòguo fēijī ma?",
+    "desc": "Awak pernah naik kapal terbang?",
+    "stroke": "Jawapan pendek: 坐过 (pernah) atau 没坐过 (tidak pernah)."
+   },
+   {
+    "char": "我见过他一次。",
+    "rumi": "Wǒ jiànguo tā yí cì.",
+    "desc": "Saya pernah berjumpa dengannya sekali.",
+    "stroke": "Kekerapan (一次) diletak selepas 过."
+   },
+   {
+    "char": "弟弟没去过海边。",
+    "rumi": "Dìdi méi qùguo hǎibiān.",
+    "desc": "Adik tidak pernah pergi ke tepi laut.",
+    "stroke": "没 + 去 + 过 = tidak pernah pergi."
+   },
+   {
+    "char": "她吃过月饼。",
+    "rumi": "Tā chīguo yuèbǐng.",
+    "desc": "Dia pernah makan kuih bulan.",
+    "stroke": "Struktur paling asas: Subjek + kata kerja + 过 + objek."
+   },
+   {
+    "char": "你去过槟城没有？",
+    "rumi": "Nǐ qùguo Bīnchéng méiyǒu?",
+    "desc": "Pernahkah awak ke Pulau Pinang?",
+    "stroke": "Cara lain bertanya: ...过 + 没有？"
+   },
+   {
+    "char": "我以前住过这里。",
+    "rumi": "Wǒ yǐqián zhùguo zhèlǐ.",
+    "desc": "Dahulu saya pernah tinggal di sini.",
+    "stroke": "以前 (dahulu) sesuai dipadankan dengan 过."
+   }
+  ]
+ },
+ {
+  "id": "g20",
+  "title": "20. 着 / 正在...呢 / 要...了 (keadaan, sedang, hampir)",
+  "desc": "着 = keadaan berterusan; 正在 / 在 ... 呢 = sedang berlaku; 要...了 = hampir / akan berlaku.",
+  "items": [
+   {
+    "char": "门开着。",
+    "rumi": "Mén kāizhe.",
+    "desc": "Pintu sedang terbuka.",
+    "stroke": "Kata kerja + 着 = keadaan yang berterusan (pintu kekal terbuka)."
+   },
+   {
+    "char": "他穿着红衣服。",
+    "rumi": "Tā chuānzhe hóng yīfu.",
+    "desc": "Dia memakai baju merah.",
+    "stroke": "穿着 = berada dalam keadaan memakai."
+   },
+   {
+    "char": "墙上挂着一张地图。",
+    "rumi": "Qiáng shàng guàzhe yì zhāng dìtú.",
+    "desc": "Ada sebuah peta tergantung di dinding.",
+    "stroke": "Tempat + kata kerja + 着 + benda = di tempat itu ada ..."
+   },
+   {
+    "char": "他正在看书。",
+    "rumi": "Tā zhèngzài kàn shū.",
+    "desc": "Dia sedang membaca buku.",
+    "stroke": "正在 + kata kerja = sedang melakukan."
+   },
+   {
+    "char": "妈妈在做饭呢。",
+    "rumi": "Māma zài zuòfàn ne.",
+    "desc": "Ibu sedang memasak.",
+    "stroke": "在 ... 呢: 呢 di hujung menekankan perbuatan sedang berlaku."
+   },
+   {
+    "char": "外面正下着雨呢。",
+    "rumi": "Wàimiàn zhèng xiàzhe yǔ ne.",
+    "desc": "Di luar sedang hujan.",
+    "stroke": "Boleh gabung 正 + 着 + 呢 untuk rasa 'sedang berterusan'."
+   },
+   {
+    "char": "孩子们在唱歌。",
+    "rumi": "Háizimen zài chànggē.",
+    "desc": "Kanak-kanak sedang menyanyi.",
+    "stroke": "在 sahaja pun sudah cukup untuk 'sedang'."
+   },
+   {
+    "char": "他们没在看电视。",
+    "rumi": "Tāmen méi zài kàn diànshì.",
+    "desc": "Mereka tidak sedang menonton televisyen.",
+    "stroke": "Penafian 'sedang': 没 (有) + 在 + kata kerja."
+   },
+   {
+    "char": "火车要到了。",
+    "rumi": "Huǒchē yào dào le.",
+    "desc": "Kereta api hampir tiba.",
+    "stroke": "要 ... 了 = akan / hampir berlaku tidak lama lagi."
+   },
+   {
+    "char": "我们快要放假了。",
+    "rumi": "Wǒmen kuài yào fàngjià le.",
+    "desc": "Kita hampir bercuti.",
+    "stroke": "快要 ... 了 = tidak lama lagi (lebih dekat daripada 要)."
+   }
+  ]
+ },
+ {
+  "id": "g21",
+  "title": "21. 得 (kompleman darjah)",
+  "desc": "Kata kerja + 得 + kata sifat menerangkan bagaimana sesuatu tindakan dilakukan. Jika ada objek, ulang kata kerja.",
+  "items": [
+   {
+    "char": "他跑得很快。",
+    "rumi": "Tā pǎo de hěn kuài.",
+    "desc": "Dia berlari dengan sangat laju.",
+    "stroke": "Kata kerja + 得 + 很 + kata sifat."
+   },
+   {
+    "char": "她唱歌唱得很好听。",
+    "rumi": "Tā chànggē chàng de hěn hǎotīng.",
+    "desc": "Dia menyanyi dengan sangat merdu.",
+    "stroke": "Ada objek (歌): ulang kata kerja, 唱歌唱得 ..."
+   },
+   {
+    "char": "你说得太快了。",
+    "rumi": "Nǐ shuō de tài kuài le.",
+    "desc": "Awak bercakap terlalu laju.",
+    "stroke": "太 ... 了 = terlalu."
+   },
+   {
+    "char": "我写字写得不好。",
+    "rumi": "Wǒ xiězì xiě de bù hǎo.",
+    "desc": "Tulisan saya tidak cantik.",
+    "stroke": "Penafian: 不 diletak sebelum kata sifat, bukan sebelum 得."
+   },
+   {
+    "char": "哥哥游泳游得很棒。",
+    "rumi": "Gēge yóuyǒng yóu de hěn bàng.",
+    "desc": "Abang berenang dengan sangat hebat.",
+    "stroke": "棒 = hebat. Tip: 得 selepas kata kerja yang diulang."
+   },
+   {
+    "char": "她起得很早。",
+    "rumi": "Tā qǐ de hěn zǎo.",
+    "desc": "Dia bangun sangat awal.",
+    "stroke": "Tiada objek, jadi kata kerja tidak perlu diulang."
+   },
+   {
+    "char": "妈妈做饭做得好吃极了。",
+    "rumi": "Māma zuòfàn zuò de hǎochī jíle.",
+    "desc": "Masakan ibu sedap sangat.",
+    "stroke": "极了 = sangat-sangat, diletak selepas kata sifat."
+   },
+   {
+    "char": "你说华语说得怎么样？",
+    "rumi": "Nǐ shuō Huáyǔ shuō de zěnmeyàng?",
+    "desc": "Bagaimana tahap Mandarin awak?",
+    "stroke": "得 + 怎么样 untuk bertanya tentang tahap sesuatu perbuatan."
+   },
+   {
+    "char": "他今天来得很晚。",
+    "rumi": "Tā jīntiān lái de hěn wǎn.",
+    "desc": "Hari ini dia datang sangat lewat.",
+    "stroke": "Menerangkan cara atau tahap tindakan yang sudah berlaku."
+   },
+   {
+    "char": "弟弟吃得很多。",
+    "rumi": "Dìdi chī de hěn duō.",
+    "desc": "Adik makan banyak.",
+    "stroke": "Kata sifat 多 / 少 juga boleh selepas 得."
+   }
+  ]
+ },
+ {
+  "id": "g22",
+  "title": "22. Kompleman Hasil (完 好 到 见 懂 错)",
+  "desc": "Tambah 完, 好, 到, 见, 懂 atau 错 selepas kata kerja untuk menunjukkan hasil tindakan. Penafian: 没 + kata kerja + hasil.",
+  "items": [
+   {
+    "char": "我做完作业了。",
+    "rumi": "Wǒ zuò wán zuòyè le.",
+    "desc": "Saya sudah siap membuat kerja rumah.",
+    "stroke": "完 = habis / selesai."
+   },
+   {
+    "char": "饭做好了。",
+    "rumi": "Fàn zuò hǎo le.",
+    "desc": "Nasi sudah siap dimasak.",
+    "stroke": "好 = siap dengan baik, bersedia."
+   },
+   {
+    "char": "我找到钥匙了。",
+    "rumi": "Wǒ zhǎodào yàoshi le.",
+    "desc": "Saya sudah menjumpai kunci.",
+    "stroke": "找到 = mencari dan berjaya jumpa. 到 menunjukkan tercapai."
+   },
+   {
+    "char": "你看见我的书了吗？",
+    "rumi": "Nǐ kànjiàn wǒ de shū le ma?",
+    "desc": "Awak ada nampak buku saya?",
+    "stroke": "见 selepas 看 / 听 = berjaya nampak / dengar."
+   },
+   {
+    "char": "老师的话我听懂了。",
+    "rumi": "Lǎoshī de huà wǒ tīngdǒng le.",
+    "desc": "Saya faham kata-kata cikgu.",
+    "stroke": "懂 = faham. 听懂 = dengar dan faham."
+   },
+   {
+    "char": "你写错了。",
+    "rumi": "Nǐ xiě cuò le.",
+    "desc": "Awak tersalah tulis.",
+    "stroke": "错 = salah. Tip: 写错 / 说错 / 看错 sangat kerap digunakan."
+   },
+   {
+    "char": "我没听见。",
+    "rumi": "Wǒ méi tīngjiàn.",
+    "desc": "Saya tidak dengar.",
+    "stroke": "Penafian: 没 + kata kerja + hasil. Hasil kekal."
+   },
+   {
+    "char": "他还没吃完。",
+    "rumi": "Tā hái méi chī wán.",
+    "desc": "Dia belum habis makan.",
+    "stroke": "还没 ... = belum. Jangan guna 了 dalam penafian."
+   },
+   {
+    "char": "我买到票了。",
+    "rumi": "Wǒ mǎidào piào le.",
+    "desc": "Saya berjaya membeli tiket.",
+    "stroke": "买到 = beli dan berjaya dapat."
+   },
+   {
+    "char": "这个字你看懂了吗？",
+    "rumi": "Zhège zì nǐ kàndǒng le ma?",
+    "desc": "Awak faham tak perkataan ini?",
+    "stroke": "Objek boleh diletak di depan untuk topik: 这个字 ..."
+   }
+  ]
+ },
+ {
+  "id": "g23",
+  "title": "23. Perbandingan Lanjutan (没有 / 跟...一样)",
+  "desc": "Sambungan topik 13: 没有 = tidak seperti, 跟...一样 = sama dengan, 一点 / 得多 = beza sedikit atau banyak.",
+  "items": [
+   {
+    "char": "我没有他高。",
+    "rumi": "Wǒ méiyǒu tā gāo.",
+    "desc": "Saya tidak setinggi dia.",
+    "stroke": "A + 没有 + B + kata sifat = A tidak sehebat B."
+   },
+   {
+    "char": "今天没有昨天热。",
+    "rumi": "Jīntiān méiyǒu zuótiān rè.",
+    "desc": "Hari ini tidak sepanas semalam.",
+    "stroke": "Jangan letak 很 selepas 没有."
+   },
+   {
+    "char": "我的书包跟你的一样。",
+    "rumi": "Wǒ de shūbāo gēn nǐ de yíyàng.",
+    "desc": "Beg saya sama dengan beg awak.",
+    "stroke": "A + 跟 + B + 一样 = A sama dengan B. 你的 = beg awak."
+   },
+   {
+    "char": "这个跟那个不一样。",
+    "rumi": "Zhège gēn nàge bù yíyàng.",
+    "desc": "Yang ini tidak sama dengan yang itu.",
+    "stroke": "Penafian: 不一样. 不 + 一样 dibaca bù yíyàng."
+   },
+   {
+    "char": "他跟我一样大。",
+    "rumi": "Tā gēn wǒ yíyàng dà.",
+    "desc": "Dia sebaya dengan saya.",
+    "stroke": "一样 + kata sifat = sama dari segi sifat itu."
+   },
+   {
+    "char": "哥哥比我高一点。",
+    "rumi": "Gēge bǐ wǒ gāo yìdiǎn.",
+    "desc": "Abang lebih tinggi sedikit daripada saya.",
+    "stroke": "比 + kata sifat + 一点 = sedikit lebih."
+   },
+   {
+    "char": "姐姐比我大三岁。",
+    "rumi": "Jiějie bǐ wǒ dà sān suì.",
+    "desc": "Kakak tiga tahun lebih tua daripada saya.",
+    "stroke": "Jumlah beza diletak di hujung ayat."
+   },
+   {
+    "char": "这里比那里凉快得多。",
+    "rumi": "Zhèlǐ bǐ nàlǐ liángkuai de duō.",
+    "desc": "Di sini jauh lebih sejuk daripada di sana.",
+    "stroke": "... 得多 = jauh lebih."
+   },
+   {
+    "char": "这件衣服没有那件贵。",
+    "rumi": "Zhè jiàn yīfu méiyǒu nà jiàn guì.",
+    "desc": "Baju ini tidak semahal yang itu.",
+    "stroke": "没有 sesuai untuk membandingkan secara 'kurang daripada'."
+   },
+   {
+    "char": "他说得跟老师一样好。",
+    "rumi": "Tā shuō de gēn lǎoshī yíyàng hǎo.",
+    "desc": "Dia bercakap sebaik cikgu.",
+    "stroke": "Boleh digabung dengan 得: ... 得 + 跟 + B + 一样 + kata sifat."
+   }
+  ]
+ },
+ {
+  "id": "g24",
+  "title": "24. 如果...就 (jika...maka)",
+  "desc": "如果 = jika (syarat), 就 = maka (keputusan). 就 mesti diletak sebelum kata kerja. 要是 = kalau (lebih lisan).",
+  "items": [
+   {
+    "char": "如果明天下雨，我就不去了。",
+    "rumi": "Rúguǒ míngtiān xiàyǔ, wǒ jiù bú qù le.",
+    "desc": "Jika esok hujan, saya tidak pergi.",
+    "stroke": "如果 + syarat, subjek + 就 + keputusan."
+   },
+   {
+    "char": "如果你累了，就休息一下。",
+    "rumi": "Rúguǒ nǐ lèi le, jiù xiūxi yíxià.",
+    "desc": "Jika awak penat, berehatlah sebentar.",
+    "stroke": "Subjek kedua boleh dibuang jika sama."
+   },
+   {
+    "char": "如果有时间，我就去看你。",
+    "rumi": "Rúguǒ yǒu shíjiān, wǒ jiù qù kàn nǐ.",
+    "desc": "Jika ada masa, saya akan melawat awak.",
+    "stroke": "就 diletak sebelum 去."
+   },
+   {
+    "char": "要是你喜欢，就拿去吧。",
+    "rumi": "Yàoshi nǐ xǐhuan, jiù ná qù ba.",
+    "desc": "Kalau awak suka, ambillah.",
+    "stroke": "要是 = kalau, bentuk lisan bagi 如果."
+   },
+   {
+    "char": "如果你不懂，就问老师。",
+    "rumi": "Rúguǒ nǐ bù dǒng, jiù wèn lǎoshī.",
+    "desc": "Jika awak tidak faham, tanyalah cikgu.",
+    "stroke": "Sesuai untuk memberi nasihat."
+   },
+   {
+    "char": "如果天气好，我们就去公园。",
+    "rumi": "Rúguǒ tiānqì hǎo, wǒmen jiù qù gōngyuán.",
+    "desc": "Jika cuaca baik, kita pergi ke taman.",
+    "stroke": "Syarat boleh jadi ayat pendek tanpa kata kerja (天气好)."
+   },
+   {
+    "char": "要是太贵，我就不买。",
+    "rumi": "Yàoshi tài guì, wǒ jiù bù mǎi.",
+    "desc": "Kalau terlalu mahal, saya tidak beli.",
+    "stroke": "Penafian diletak selepas 就: 就不买."
+   },
+   {
+    "char": "如果你来，我就很高兴。",
+    "rumi": "Rúguǒ nǐ lái, wǒ jiù hěn gāoxìng.",
+    "desc": "Jika awak datang, saya akan sangat gembira.",
+    "stroke": "就 juga boleh diletak sebelum kata sifat."
+   },
+   {
+    "char": "你如果饿了，就先吃吧。",
+    "rumi": "Nǐ rúguǒ è le, jiù xiān chī ba.",
+    "desc": "Kalau awak lapar, makanlah dahulu.",
+    "stroke": "Subjek boleh diletak sebelum 如果."
+   },
+   {
+    "char": "如果我考得好，爸爸就送我一个礼物。",
+    "rumi": "Rúguǒ wǒ kǎo de hǎo, bàba jiù sòng wǒ yí gè lǐwù.",
+    "desc": "Jika saya dapat markah baik, ayah akan hadiahkan saya sebuah hadiah.",
+    "stroke": "考得好 = menjawab peperiksaan dengan baik (得 kompleman)."
+   }
+  ]
+ },
+ {
+  "id": "g25",
+  "title": "25. 一边...一边 / 先...然后 / 一...就",
+  "desc": "一边...一边 = sambil (serentak); 先...然后 = dahulu...kemudian (urutan); 一...就 = sebaik...terus.",
+  "items": [
+   {
+    "char": "他一边走路，一边听音乐。",
+    "rumi": "Tā yìbiān zǒulù, yìbiān tīng yīnyuè.",
+    "desc": "Dia berjalan sambil mendengar muzik.",
+    "stroke": "一边 + kata kerja 1, 一边 + kata kerja 2 = dua perbuatan serentak."
+   },
+   {
+    "char": "妈妈一边做饭，一边唱歌。",
+    "rumi": "Māma yìbiān zuòfàn, yìbiān chànggē.",
+    "desc": "Ibu memasak sambil menyanyi.",
+    "stroke": "Subjek mesti sama untuk kedua-dua perbuatan."
+   },
+   {
+    "char": "我们一边吃饭，一边聊天。",
+    "rumi": "Wǒmen yìbiān chīfàn, yìbiān liáotiān.",
+    "desc": "Kami makan sambil berbual.",
+    "stroke": "聊天 = berbual."
+   },
+   {
+    "char": "不要一边吃饭一边看手机。",
+    "rumi": "Bú yào yìbiān chīfàn yìbiān kàn shǒujī.",
+    "desc": "Jangan makan sambil melihat telefon.",
+    "stroke": "不要 + 一边...一边 untuk nasihat."
+   },
+   {
+    "char": "我先洗手，然后吃饭。",
+    "rumi": "Wǒ xiān xǐshǒu, ránhòu chīfàn.",
+    "desc": "Saya basuh tangan dahulu, kemudian makan.",
+    "stroke": "先 + perbuatan pertama, 然后 + perbuatan kedua."
+   },
+   {
+    "char": "先做作业，然后玩游戏。",
+    "rumi": "Xiān zuò zuòyè, ránhòu wán yóuxì.",
+    "desc": "Siapkan kerja rumah dahulu, kemudian main permainan.",
+    "stroke": "Subjek boleh dibuang dalam arahan."
+   },
+   {
+    "char": "他先坐地铁，再换公共汽车。",
+    "rumi": "Tā xiān zuò dìtiě, zài huàn gōnggòngqìchē.",
+    "desc": "Dia naik tren dahulu, kemudian bertukar ke bas.",
+    "stroke": "再 boleh menggantikan 然后 dalam urutan perbuatan."
+   },
+   {
+    "char": "老师先写字，然后让我们读。",
+    "rumi": "Lǎoshī xiān xiě zì, ránhòu ràng wǒmen dú.",
+    "desc": "Cikgu menulis perkataan dahulu, kemudian menyuruh kami membaca.",
+    "stroke": "让 + orang + kata kerja = menyuruh / membenarkan."
+   },
+   {
+    "char": "我一回家就洗澡。",
+    "rumi": "Wǒ yì huí jiā jiù xǐzǎo.",
+    "desc": "Sebaik pulang ke rumah, saya terus mandi.",
+    "stroke": "一 + perbuatan 1, 就 + perbuatan 2 = sebaik...terus."
+   },
+   {
+    "char": "他一看见我就笑了。",
+    "rumi": "Tā yí kànjiàn wǒ jiù xiào le.",
+    "desc": "Sebaik nampak saya, dia terus tersenyum.",
+    "stroke": "Dua perbuatan berlaku berturutan dengan cepat."
+   }
+  ]
+ },
+ {
+  "id": "g26",
+  "title": "26. 又 / 再 / 还",
+  "desc": "又 = lagi (sudah berulang); 再 = lagi (akan berulang); 还 = masih / lagi / tambahan.",
+  "items": [
+   {
+    "char": "他昨天来了，今天又来了。",
+    "rumi": "Tā zuótiān lái le, jīntiān yòu lái le.",
+    "desc": "Dia datang semalam, hari ini datang lagi.",
+    "stroke": "又 untuk perbuatan yang sudah berulang (selalunya + 了)."
+   },
+   {
+    "char": "请再说一遍。",
+    "rumi": "Qǐng zài shuō yí biàn.",
+    "desc": "Tolong cakap sekali lagi.",
+    "stroke": "再 untuk ulangan yang belum berlaku (permintaan / rancangan)."
+   },
+   {
+    "char": "明天我再来。",
+    "rumi": "Míngtiān wǒ zài lái.",
+    "desc": "Esok saya datang lagi.",
+    "stroke": "再 + kata kerja = akan buat lagi."
+   },
+   {
+    "char": "我还想吃一碗饭。",
+    "rumi": "Wǒ hái xiǎng chī yì wǎn fàn.",
+    "desc": "Saya mahu makan semangkuk nasi lagi.",
+    "stroke": "还 = tambahan lagi."
+   },
+   {
+    "char": "他还在睡觉。",
+    "rumi": "Tā hái zài shuìjiào.",
+    "desc": "Dia masih tidur.",
+    "stroke": "还 + 在 = masih sedang."
+   },
+   {
+    "char": "你还有问题吗？",
+    "rumi": "Nǐ hái yǒu wèntí ma?",
+    "desc": "Awak ada soalan lagi?",
+    "stroke": "还有 = ada lagi."
+   },
+   {
+    "char": "今天又热又湿。",
+    "rumi": "Jīntiān yòu rè yòu shī.",
+    "desc": "Hari ini panas dan lembap.",
+    "stroke": "又 ... 又 ... = dua sifat serentak."
+   },
+   {
+    "char": "这个苹果又大又甜。",
+    "rumi": "Zhège píngguǒ yòu dà yòu tián.",
+    "desc": "Epal ini besar dan manis.",
+    "stroke": "又 ... 又 ... sesuai untuk memuji."
+   },
+   {
+    "char": "我又饿了。",
+    "rumi": "Wǒ yòu è le.",
+    "desc": "Saya lapar lagi.",
+    "stroke": "又 ... 了 = keadaan berulang."
+   },
+   {
+    "char": "你再等一下。",
+    "rumi": "Nǐ zài děng yíxià.",
+    "desc": "Tunggu sebentar lagi.",
+    "stroke": "再 dalam arahan = lagi."
+   }
+  ]
+ },
+ {
+  "id": "g27",
+  "title": "27. 从...到 / 离 (asal, hala tuju & jarak)",
+  "desc": "从 = dari; 到 = hingga / ke; 离 = jarak antara dua titik atau masa (bukan arah).",
+  "items": [
+   {
+    "char": "我从家走到学校。",
+    "rumi": "Wǒ cóng jiā zǒu dào xuéxiào.",
+    "desc": "Saya berjalan dari rumah ke sekolah.",
+    "stroke": "从 + tempat asal + kata kerja + 到 + destinasi."
+   },
+   {
+    "char": "从这里到车站很近。",
+    "rumi": "Cóng zhèlǐ dào chēzhàn hěn jìn.",
+    "desc": "Dari sini ke stesen sangat dekat.",
+    "stroke": "从 A 到 B = dari A hingga B."
+   },
+   {
+    "char": "我家离学校很近。",
+    "rumi": "Wǒ jiā lí xuéxiào hěn jìn.",
+    "desc": "Rumah saya dekat dengan sekolah.",
+    "stroke": "A + 离 + B + 近 / 远 = A dekat / jauh dari B."
+   },
+   {
+    "char": "银行离这儿不远。",
+    "rumi": "Yínháng lí zhèr bù yuǎn.",
+    "desc": "Bank tidak jauh dari sini.",
+    "stroke": "这儿 = di sini (sebutan lisan, sama dengan 这里)."
+   },
+   {
+    "char": "从星期一到星期五，我们上课。",
+    "rumi": "Cóng xīngqīyī dào xīngqīwǔ, wǒmen shàngkè.",
+    "desc": "Dari Isnin hingga Jumaat, kami ke sekolah.",
+    "stroke": "从...到 juga untuk tempoh masa."
+   },
+   {
+    "char": "我从早上八点工作到下午五点。",
+    "rumi": "Wǒ cóng zǎoshang bā diǎn gōngzuò dào xiàwǔ wǔ diǎn.",
+    "desc": "Saya bekerja dari pukul lapan pagi hingga pukul lima petang.",
+    "stroke": "Kata kerja diletak antara 从 dan 到 jika perlu."
+   },
+   {
+    "char": "从吉隆坡到槟城坐车要四个小时。",
+    "rumi": "Cóng Jílóngpō dào Bīnchéng zuò chē yào sì gè xiǎoshí.",
+    "desc": "Dari Kuala Lumpur ke Pulau Pinang naik kereta mengambil empat jam.",
+    "stroke": "要 + tempoh = memerlukan masa."
+   },
+   {
+    "char": "离放假还有两天。",
+    "rumi": "Lí fàngjià hái yǒu liǎng tiān.",
+    "desc": "Tinggal dua hari lagi sebelum cuti.",
+    "stroke": "离 + peristiwa + 还有 + masa = berapa lama lagi."
+   },
+   {
+    "char": "你家离这里远吗？",
+    "rumi": "Nǐ jiā lí zhèlǐ yuǎn ma?",
+    "desc": "Rumah awak jauh dari sini?",
+    "stroke": "Soalan jarak: 离 + tempat + 远吗？"
+   },
+   {
+    "char": "从我家到海边不太远。",
+    "rumi": "Cóng wǒ jiā dào hǎibiān bú tài yuǎn.",
+    "desc": "Dari rumah saya ke tepi laut tidak begitu jauh.",
+    "stroke": "不太 = tidak begitu."
+   }
+  ]
+ },
+ {
+  "id": "g28",
+  "title": "28. 对 / 给 / 跟 (kata sendi)",
+  "desc": "对 = kepada / terhadap; 给 = untuk / kepada (penerima); 跟 = dengan / bersama. Kata sendi diletak sebelum kata kerja.",
+  "items": [
+   {
+    "char": "他对我很好。",
+    "rumi": "Tā duì wǒ hěn hǎo.",
+    "desc": "Dia baik kepada saya.",
+    "stroke": "对 + orang + sifat = sikap terhadap seseorang."
+   },
+   {
+    "char": "我对音乐有兴趣。",
+    "rumi": "Wǒ duì yīnyuè yǒu xìngqù.",
+    "desc": "Saya berminat dengan muzik.",
+    "stroke": "对 + benda + 有兴趣 = berminat dalam sesuatu."
+   },
+   {
+    "char": "妈妈给我做了一件衣服。",
+    "rumi": "Māma gěi wǒ zuò le yí jiàn yīfu.",
+    "desc": "Ibu menjahit sehelai baju untuk saya.",
+    "stroke": "给 + penerima + kata kerja = melakukan untuk seseorang."
+   },
+   {
+    "char": "我给奶奶打电话。",
+    "rumi": "Wǒ gěi nǎinai dǎ diànhuà.",
+    "desc": "Saya menelefon nenek.",
+    "stroke": "给 + orang + 打电话 = menelefon seseorang."
+   },
+   {
+    "char": "请给我一杯水。",
+    "rumi": "Qǐng gěi wǒ yì bēi shuǐ.",
+    "desc": "Tolong beri saya segelas air.",
+    "stroke": "给 juga kata kerja sendiri: beri."
+   },
+   {
+    "char": "我跟朋友去公园。",
+    "rumi": "Wǒ gēn péngyou qù gōngyuán.",
+    "desc": "Saya pergi ke taman bersama kawan.",
+    "stroke": "跟 + orang + kata kerja = melakukan bersama seseorang."
+   },
+   {
+    "char": "我想跟你学华语。",
+    "rumi": "Wǒ xiǎng gēn nǐ xué Huáyǔ.",
+    "desc": "Saya mahu belajar Mandarin daripada awak.",
+    "stroke": "跟...学 = belajar daripada seseorang."
+   },
+   {
+    "char": "他跟老师问好。",
+    "rumi": "Tā gēn lǎoshī wènhǎo.",
+    "desc": "Dia memberi salam kepada cikgu.",
+    "stroke": "跟 + orang + 问好 = bertanya khabar / memberi salam."
+   },
+   {
+    "char": "这个对身体很好。",
+    "rumi": "Zhège duì shēntǐ hěn hǎo.",
+    "desc": "Ini sangat baik untuk badan.",
+    "stroke": "对 + benda + 好 / 不好 = baik / tidak baik untuk sesuatu."
+   },
+   {
+    "char": "他没给我写信。",
+    "rumi": "Tā méi gěi wǒ xiě xìn.",
+    "desc": "Dia tidak menulis surat kepada saya.",
+    "stroke": "Penafian diletak sebelum kata sendi: 没 + 给."
+   }
+  ]
  }
 ];
 
@@ -8286,6 +14370,366 @@ const rolePlayData = {
     "谢谢，请叫警察。",
     "Xièxie, qǐng jiào jǐngchá.",
     "Terima kasih, tolong panggil polis."
+   ]
+  ]
+ },
+ "cv-19": {
+  "app": "Kakitangan bank",
+  "awak": "Pelanggan",
+  "g": [
+   [
+    "a",
+    "你好，请问要办什么？",
+    "Nǐ hǎo, qǐngwèn yào bàn shénme?",
+    "Helo, boleh saya tahu nak uruskan apa?"
+   ],
+   [
+    "u",
+    "我想开一个账户。",
+    "Wǒ xiǎng kāi yí ge zhànghù.",
+    "Saya nak buka akaun."
+   ],
+   [
+    "a",
+    "请给我你的身份证。",
+    "Qǐng gěi wǒ nǐ de shēnfènzhèng.",
+    "Sila beri saya kad pengenalan awak."
+   ],
+   [
+    "u",
+    "好的，在这里。",
+    "Hǎo de, zài zhèlǐ.",
+    "Baik, ini dia."
+   ]
+  ]
+ },
+ "cv-20": {
+  "app": "Kakitangan pos",
+  "awak": "Pelanggan",
+  "g": [
+   [
+    "a",
+    "你好，要寄什么？",
+    "Nǐ hǎo, yào jì shénme?",
+    "Helo, nak hantar apa?"
+   ],
+   [
+    "u",
+    "我要寄这个包裹。",
+    "Wǒ yào jì zhège bāoguǒ.",
+    "Saya nak hantar bungkusan ini."
+   ],
+   [
+    "a",
+    "请在这里写地址。",
+    "Qǐng zài zhèlǐ xiě dìzhǐ.",
+    "Sila tulis alamat di sini."
+   ],
+   [
+    "u",
+    "好的，要几天？",
+    "Hǎo de, yào jǐ tiān?",
+    "Baik, berapa hari?"
+   ]
+  ]
+ },
+ "cv-21": {
+  "app": "Pustakawan",
+  "awak": "Pengunjung",
+  "g": [
+   [
+    "a",
+    "你好，需要帮忙吗？",
+    "Nǐ hǎo, xūyào bāngmáng ma?",
+    "Helo, perlukan bantuan?"
+   ],
+   [
+    "u",
+    "我想借两本书。",
+    "Wǒ xiǎng jiè liǎng běn shū.",
+    "Saya nak pinjam dua buah buku."
+   ],
+   [
+    "a",
+    "请给我你的借书证。",
+    "Qǐng gěi wǒ nǐ de jièshūzhèng.",
+    "Sila beri saya kad perpustakaan awak."
+   ],
+   [
+    "u",
+    "好的，可以借多久？",
+    "Hǎo de, kěyǐ jiè duō jiǔ?",
+    "Baik, boleh pinjam berapa lama?"
+   ]
+  ]
+ },
+ "cv-22": {
+  "app": "Jurujual",
+  "awak": "Pembeli",
+  "g": [
+   [
+    "a",
+    "欢迎光临，想看什么？",
+    "Huānyíng guānglín, xiǎng kàn shénme?",
+    "Selamat datang, nak tengok apa?"
+   ],
+   [
+    "u",
+    "我想买一个新手机。",
+    "Wǒ xiǎng mǎi yí ge xīn shǒujī.",
+    "Saya nak beli telefon baharu."
+   ],
+   [
+    "a",
+    "这个很好用，两千块。",
+    "Zhège hěn hǎoyòng, liǎngqiān kuài.",
+    "Yang ini sangat sesuai, dua ribu ringgit."
+   ],
+   [
+    "u",
+    "太贵了，能便宜一点吗？",
+    "Tài guì le, néng piányi yìdiǎn ma?",
+    "Terlalu mahal, boleh murah sikit?"
+   ]
+  ]
+ },
+ "cv-23": {
+  "app": "Pelayan restoran",
+  "awak": "Pelanggan",
+  "g": [
+   [
+    "a",
+    "你好，请问几位？",
+    "Nǐ hǎo, qǐngwèn jǐ wèi?",
+    "Helo, berapa orang?"
+   ],
+   [
+    "u",
+    "四位，今天晚上七点。",
+    "Sì wèi, jīntiān wǎnshang qī diǎn.",
+    "Empat orang, malam ini pukul tujuh."
+   ],
+   [
+    "a",
+    "好的，请问你叫什么名字？",
+    "Hǎo de, qǐngwèn nǐ jiào shénme míngzi?",
+    "Baik, boleh tahu siapa nama awak?"
+   ],
+   [
+    "u",
+    "我叫小明，谢谢。",
+    "Wǒ jiào Xiǎomíng, xièxie.",
+    "Saya Xiaoming, terima kasih."
+   ]
+  ]
+ },
+ "cv-24": {
+  "app": "Jururawat pergigian",
+  "awak": "Pesakit",
+  "g": [
+   [
+    "a",
+    "你好，有什么可以帮你？",
+    "Nǐ hǎo, yǒu shénme kěyǐ bāng nǐ?",
+    "Helo, apa yang boleh saya bantu?"
+   ],
+   [
+    "u",
+    "我想预约看牙医。",
+    "Wǒ xiǎng yùyuē kàn yáyī.",
+    "Saya nak buat janji temu doktor gigi."
+   ],
+   [
+    "a",
+    "星期三下午可以吗？",
+    "Xīngqīsān xiàwǔ kěyǐ ma?",
+    "Rabu petang boleh?"
+   ],
+   [
+    "u",
+    "可以，谢谢你。",
+    "Kěyǐ, xièxie nǐ.",
+    "Boleh, terima kasih."
+   ]
+  ]
+ },
+ "cv-25": {
+  "app": "Ketua kumpulan",
+  "awak": "Ahli kumpulan",
+  "g": [
+   [
+    "a",
+    "我们一起做这个作业吧。",
+    "Wǒmen yìqǐ zuò zhège zuòyè ba.",
+    "Mari kita buat tugasan ini bersama."
+   ],
+   [
+    "u",
+    "好啊，我负责写。",
+    "Hǎo a, wǒ fùzé xiě.",
+    "Boleh, saya bertanggungjawab menulis."
+   ],
+   [
+    "a",
+    "那我负责画。",
+    "Nà wǒ fùzé huà.",
+    "Kalau begitu saya yang melukis."
+   ],
+   [
+    "u",
+    "我们明天在图书馆见面吧。",
+    "Wǒmen míngtiān zài túshūguǎn jiànmiàn ba.",
+    "Mari kita berjumpa di perpustakaan esok."
+   ]
+  ]
+ },
+ "cv-26": {
+  "app": "Tuan rumah",
+  "awak": "Tetamu",
+  "g": [
+   [
+    "a",
+    "新年快乐，欢迎来我家！",
+    "Xīnnián kuàilè, huānyíng lái wǒ jiā!",
+    "Selamat Tahun Baru, selamat datang ke rumah saya!"
+   ],
+   [
+    "u",
+    "新年快乐，祝你身体健康！",
+    "Xīnnián kuàilè, zhù nǐ shēntǐ jiànkāng!",
+    "Selamat Tahun Baru, semoga awak sihat selalu!"
+   ],
+   [
+    "a",
+    "请多吃一点。",
+    "Qǐng duō chī yìdiǎn.",
+    "Sila makan lebih sikit."
+   ],
+   [
+    "u",
+    "谢谢，这些菜都很好吃。",
+    "Xièxie, zhèxiē cài dōu hěn hǎochī.",
+    "Terima kasih, semua hidangan ini sedap."
+   ]
+  ]
+ },
+ "cv-27": {
+  "app": "Kakitangan kaunter barang hilang",
+  "awak": "Orang yang kehilangan",
+  "g": [
+   [
+    "a",
+    "你好，有什么事？",
+    "Nǐ hǎo, yǒu shénme shì?",
+    "Helo, ada apa-apa masalah?"
+   ],
+   [
+    "u",
+    "我的书包不见了。",
+    "Wǒ de shūbāo bú jiàn le.",
+    "Beg sekolah saya hilang."
+   ],
+   [
+    "a",
+    "它是什么颜色的？",
+    "Tā shì shénme yánsè de?",
+    "Warna apa beg itu?"
+   ],
+   [
+    "u",
+    "是红色的，很大。",
+    "Shì hóngsè de, hěn dà.",
+    "Warna merah, besar."
+   ]
+  ]
+ },
+ "cv-28": {
+  "app": "Kakitangan lapangan terbang",
+  "awak": "Penumpang",
+  "g": [
+   [
+    "a",
+    "你好，请给我你的护照。",
+    "Nǐ hǎo, qǐng gěi wǒ nǐ de hùzhào.",
+    "Helo, sila beri saya pasport awak."
+   ],
+   [
+    "u",
+    "好的，给你。",
+    "Hǎo de, gěi nǐ.",
+    "Baik, ini dia."
+   ],
+   [
+    "a",
+    "你有几件行李？",
+    "Nǐ yǒu jǐ jiàn xíngli?",
+    "Awak ada berapa beg bagasi?"
+   ],
+   [
+    "u",
+    "我有一件行李。",
+    "Wǒ yǒu yí jiàn xíngli.",
+    "Saya ada satu bagasi."
+   ]
+  ]
+ },
+ "cv-29": {
+  "app": "Tuan rumah sewa",
+  "awak": "Penyewa",
+  "g": [
+   [
+    "a",
+    "你好，你想看房子吗？",
+    "Nǐ hǎo, nǐ xiǎng kàn fángzi ma?",
+    "Helo, awak nak tengok rumah?"
+   ],
+   [
+    "u",
+    "想，一个月多少钱？",
+    "Xiǎng, yí ge yuè duōshao qián?",
+    "Nak, berapa sewa sebulan?"
+   ],
+   [
+    "a",
+    "一个月一千五百块。",
+    "Yí ge yuè yìqiān wǔbǎi kuài.",
+    "Sebulan seribu lima ratus ringgit."
+   ],
+   [
+    "u",
+    "好的，我们明天来看看吧。",
+    "Hǎo de, wǒmen míngtiān lái kànkan ba.",
+    "Baik, kami datang tengok esok."
+   ]
+  ]
+ },
+ "cv-30": {
+  "app": "Kawan A",
+  "awak": "Kawan B",
+  "g": [
+   [
+    "a",
+    "这个周末你有空吗？",
+    "Zhège zhōumò nǐ yǒu kòng ma?",
+    "Hujung minggu ini awak free?"
+   ],
+   [
+    "u",
+    "有，你想做什么？",
+    "Yǒu, nǐ xiǎng zuò shénme?",
+    "Ada, awak nak buat apa?"
+   ],
+   [
+    "a",
+    "我们一起去打篮球，好吗？",
+    "Wǒmen yìqǐ qù dǎ lánqiú, hǎo ma?",
+    "Jom kita main bola keranjang, boleh?"
+   ],
+   [
+    "u",
+    "好主意！",
+    "Hǎo zhǔyi!",
+    "Idea yang bagus!"
    ]
   ]
  }
@@ -10297,6 +16741,916 @@ const bacaData = [
      "Sebuah beg"
     ],
     "j": 0
+   }
+  ]
+ },
+ {
+  "id": "bc-11",
+  "tahap": 1,
+  "ko": "我的好朋友",
+  "ms": "Kawan Baik Saya",
+  "emoji": "👫",
+  "ayat": [
+   [
+    "我有一个好朋友。",
+    "Wǒ yǒu yí ge hǎo péngyou.",
+    "Saya ada seorang kawan baik."
+   ],
+   [
+    "他叫阿里。",
+    "Tā jiào Ālǐ.",
+    "Dia bernama Ali."
+   ],
+   [
+    "我们是同学。",
+    "Wǒmen shì tóngxué.",
+    "Kami rakan sekelas."
+   ],
+   [
+    "我们一起看书，一起玩。",
+    "Wǒmen yìqǐ kàn shū, yìqǐ wán.",
+    "Kami membaca buku bersama-sama dan bermain bersama-sama."
+   ],
+   [
+    "我很高兴。",
+    "Wǒ hěn gāoxìng.",
+    "Saya sangat gembira."
+   ]
+  ],
+  "kata": [
+   [
+    "朋友",
+    "péngyou",
+    "kawan"
+   ],
+   [
+    "同学",
+    "tóngxué",
+    "rakan sekelas"
+   ],
+   [
+    "一起",
+    "yìqǐ",
+    "bersama-sama"
+   ],
+   [
+    "看书",
+    "kàn shū",
+    "membaca buku"
+   ],
+   [
+    "玩",
+    "wán",
+    "bermain"
+   ],
+   [
+    "高兴",
+    "gāoxìng",
+    "gembira"
+   ]
+  ],
+  "soal": [
+   {
+    "s": "Siapakah nama kawan baik itu?",
+    "p": [
+     "Ali",
+     "Xiao Ming",
+     "Mei Ling"
+    ],
+    "j": 0
+   },
+   {
+    "s": "Apakah hubungan mereka?",
+    "p": [
+     "Adik-beradik",
+     "Rakan sekelas",
+     "Jiran"
+    ],
+    "j": 1
+   },
+   {
+    "s": "Apakah yang mereka buat bersama-sama?",
+    "p": [
+     "Makan nasi",
+     "Tidur",
+     "Membaca buku dan bermain"
+    ],
+    "j": 2
+   }
+  ]
+ },
+ {
+  "id": "bc-12",
+  "tahap": 1,
+  "ko": "新年快乐",
+  "ms": "Selamat Tahun Baru",
+  "emoji": "🧧",
+  "ayat": [
+   [
+    "今天是新年。",
+    "Jīntiān shì xīnnián.",
+    "Hari ini Tahun Baru Cina."
+   ],
+   [
+    "我们全家都很高兴。",
+    "Wǒmen quánjiā dōu hěn gāoxìng.",
+    "Seluruh keluarga kami sangat gembira."
+   ],
+   [
+    "爷爷给我红包。",
+    "Yéye gěi wǒ hóngbāo.",
+    "Datuk memberi saya angpau."
+   ],
+   [
+    "我说：“新年快乐！”",
+    "Wǒ shuō: “Xīnnián kuàilè!”",
+    "Saya berkata, “Selamat Tahun Baru!”"
+   ],
+   [
+    "我们一起吃饭。",
+    "Wǒmen yìqǐ chī fàn.",
+    "Kami makan bersama-sama."
+   ]
+  ],
+  "kata": [
+   [
+    "新年",
+    "xīnnián",
+    "Tahun Baru"
+   ],
+   [
+    "全家",
+    "quánjiā",
+    "seluruh keluarga"
+   ],
+   [
+    "爷爷",
+    "yéye",
+    "datuk (sebelah ayah)"
+   ],
+   [
+    "红包",
+    "hóngbāo",
+    "angpau"
+   ],
+   [
+    "快乐",
+    "kuàilè",
+    "bahagia / selamat"
+   ],
+   [
+    "吃饭",
+    "chī fàn",
+    "makan"
+   ]
+  ],
+  "soal": [
+   {
+    "s": "Hari ini perayaan apa?",
+    "p": [
+     "Tahun Baru Cina",
+     "Hari Jadi",
+     "Hari Sekolah"
+    ],
+    "j": 0
+   },
+   {
+    "s": "Siapakah yang memberi angpau?",
+    "p": [
+     "Ayah",
+     "Datuk",
+     "Abang"
+    ],
+    "j": 1
+   },
+   {
+    "s": "Apakah yang mereka buat pada akhir cerita?",
+    "p": [
+     "Pergi ke sekolah",
+     "Menonton televisyen",
+     "Makan bersama-sama"
+    ],
+    "j": 2
+   }
+  ]
+ },
+ {
+  "id": "bc-13",
+  "tahap": 2,
+  "ko": "下雨天",
+  "ms": "Hari Hujan",
+  "emoji": "🌧️",
+  "ayat": [
+   [
+    "今天下雨了。",
+    "Jīntiān xià yǔ le.",
+    "Hari ini hujan turun."
+   ],
+   [
+    "我没有带伞，不能回家。",
+    "Wǒ méiyǒu dài sǎn, bù néng huí jiā.",
+    "Saya tidak membawa payung, jadi tidak boleh pulang."
+   ],
+   [
+    "同学小丽有一把伞。",
+    "Tóngxué Xiǎo Lì yǒu yì bǎ sǎn.",
+    "Rakan sekelas, Xiao Li, ada sebuah payung."
+   ],
+   [
+    "她说：“我们一起走吧！”",
+    "Tā shuō: “Wǒmen yìqǐ zǒu ba!”",
+    "Dia berkata, “Mari kita berjalan bersama!”"
+   ],
+   [
+    "路上，她的伞很大，我们都不湿。",
+    "Lùshang, tā de sǎn hěn dà, wǒmen dōu bù shī.",
+    "Dalam perjalanan, payungnya besar, kami berdua tidak basah."
+   ],
+   [
+    "我家到了，我说：“谢谢你！”",
+    "Wǒ jiā dào le, wǒ shuō: “Xièxie nǐ!”",
+    "Rumah saya sudah sampai, saya berkata, “Terima kasih!”"
+   ],
+   [
+    "她笑着说：“不客气！”",
+    "Tā xiàozhe shuō: “Bú kèqi!”",
+    "Dia tersenyum dan berkata, “Sama-sama!”"
+   ],
+   [
+    "明天我也要帮助她。",
+    "Míngtiān wǒ yě yào bāngzhù tā.",
+    "Esok saya juga mahu menolongnya."
+   ]
+  ],
+  "kata": [
+   [
+    "下雨",
+    "xià yǔ",
+    "hujan turun"
+   ],
+   [
+    "伞",
+    "sǎn",
+    "payung"
+   ],
+   [
+    "带",
+    "dài",
+    "membawa"
+   ],
+   [
+    "湿",
+    "shī",
+    "basah"
+   ],
+   [
+    "谢谢",
+    "xièxie",
+    "terima kasih"
+   ],
+   [
+    "不客气",
+    "bú kèqi",
+    "sama-sama"
+   ],
+   [
+    "帮助",
+    "bāngzhù",
+    "menolong"
+   ]
+  ],
+  "soal": [
+   {
+    "s": "Mengapakah pencerita tidak boleh pulang?",
+    "p": [
+     "Dia sakit",
+     "Dia tidak membawa payung",
+     "Dia tiada rumah"
+    ],
+    "j": 1
+   },
+   {
+    "s": "Siapakah yang ada payung?",
+    "p": [
+     "Xiao Li",
+     "Guru",
+     "Ibu"
+    ],
+    "j": 0
+   },
+   {
+    "s": "Apakah yang pencerita mahu buat esok?",
+    "p": [
+     "Menolong Xiao Li",
+     "Pergi bercuti",
+     "Membeli payung"
+    ],
+    "j": 0
+   }
+  ]
+ },
+ {
+  "id": "bc-14",
+  "tahap": 2,
+  "ko": "找到的钱包",
+  "ms": "Dompet yang Dijumpai",
+  "emoji": "👛",
+  "ayat": [
+   [
+    "星期一，我在学校找到一个红色的钱包。",
+    "Xīngqīyī, wǒ zài xuéxiào zhǎodào yí ge hóngsè de qiánbāo.",
+    "Hari Isnin, saya menjumpai sebuah dompet merah di sekolah."
+   ],
+   [
+    "钱包里有很多钱。",
+    "Qiánbāo lǐ yǒu hěn duō qián.",
+    "Di dalam dompet itu ada banyak wang."
+   ],
+   [
+    "我想：“这不是我的，我不能要。”",
+    "Wǒ xiǎng: “Zhè bú shì wǒ de, wǒ bù néng yào.”",
+    "Saya terfikir, “Ini bukan milik saya, saya tidak boleh ambil.”"
+   ],
+   [
+    "我把钱包给了老师。",
+    "Wǒ bǎ qiánbāo gěi le lǎoshī.",
+    "Saya menyerahkan dompet itu kepada guru."
+   ],
+   [
+    "老师问：“这是谁的？”",
+    "Lǎoshī wèn: “Zhè shì shéi de?”",
+    "Guru bertanya, “Ini milik siapa?”"
+   ],
+   [
+    "后来，一个小男孩来了，他很着急。",
+    "Hòulái, yí ge xiǎo nánhái lái le, tā hěn zháojí.",
+    "Kemudian, seorang budak lelaki datang dan dia sangat bimbang."
+   ],
+   [
+    "老师把钱包还给他，他对我说：“谢谢你！”",
+    "Lǎoshī bǎ qiánbāo huán gěi tā, tā duì wǒ shuō: “Xièxie nǐ!”",
+    "Guru memulangkan dompet itu kepadanya, dia berkata kepada saya, “Terima kasih!”"
+   ],
+   [
+    "我很高兴，因为我做了一件好事。",
+    "Wǒ hěn gāoxìng, yīnwèi wǒ zuò le yí jiàn hǎoshì.",
+    "Saya sangat gembira kerana saya telah melakukan perkara baik."
+   ]
+  ],
+  "kata": [
+   [
+    "找到",
+    "zhǎodào",
+    "menjumpai"
+   ],
+   [
+    "钱包",
+    "qiánbāo",
+    "dompet"
+   ],
+   [
+    "钱",
+    "qián",
+    "wang"
+   ],
+   [
+    "着急",
+    "zháojí",
+    "bimbang / gelisah"
+   ],
+   [
+    "还",
+    "huán",
+    "memulangkan"
+   ],
+   [
+    "因为",
+    "yīnwèi",
+    "kerana"
+   ],
+   [
+    "好事",
+    "hǎoshì",
+    "perkara baik"
+   ]
+  ],
+  "soal": [
+   {
+    "s": "Apakah warna dompet itu?",
+    "p": [
+     "Biru",
+     "Merah",
+     "Hitam"
+    ],
+    "j": 1
+   },
+   {
+    "s": "Apakah yang pencerita buat dengan dompet itu?",
+    "p": [
+     "Menyerahkannya kepada guru",
+     "Menyimpannya",
+     "Membuangnya"
+    ],
+    "j": 0
+   },
+   {
+    "s": "Mengapakah pencerita gembira?",
+    "p": [
+     "Dia dapat wang",
+     "Dia dapat hadiah",
+     "Dia telah melakukan perkara baik"
+    ],
+    "j": 2
+   }
+  ]
+ },
+ {
+  "id": "bc-15",
+  "tahap": 2,
+  "ko": "去公园玩",
+  "ms": "Bermain di Taman",
+  "emoji": "🌳",
+  "ayat": [
+   [
+    "星期六，天气很好。",
+    "Xīngqīliù, tiānqì hěn hǎo.",
+    "Hari Sabtu, cuaca sangat baik."
+   ],
+   [
+    "爸爸说：“我们去公园吧！”",
+    "Bàba shuō: “Wǒmen qù gōngyuán ba!”",
+    "Ayah berkata, “Mari kita pergi ke taman!”"
+   ],
+   [
+    "公园里有很多树和花。",
+    "Gōngyuán lǐ yǒu hěn duō shù hé huā.",
+    "Di taman ada banyak pokok dan bunga."
+   ],
+   [
+    "小鸟在树上唱歌。",
+    "Xiǎo niǎo zài shù shang chàng gē.",
+    "Burung kecil menyanyi di atas pokok."
+   ],
+   [
+    "河里有很多小鱼，妹妹很喜欢。",
+    "Hé lǐ yǒu hěn duō xiǎo yú, mèimei hěn xǐhuan.",
+    "Di sungai ada banyak ikan kecil, adik perempuan sangat suka."
+   ],
+   [
+    "哥哥在草地上踢足球。",
+    "Gēge zài cǎodì shang tī zúqiú.",
+    "Abang bermain bola sepak di atas padang rumput."
+   ],
+   [
+    "妈妈带了面包和水果。",
+    "Māma dài le miànbāo hé shuǐguǒ.",
+    "Ibu membawa roti dan buah-buahan."
+   ],
+   [
+    "我们玩了一天，都很开心。",
+    "Wǒmen wán le yì tiān, dōu hěn kāixīn.",
+    "Kami bermain sepanjang hari dan semua gembira."
+   ]
+  ],
+  "kata": [
+   [
+    "天气",
+    "tiānqì",
+    "cuaca"
+   ],
+   [
+    "公园",
+    "gōngyuán",
+    "taman"
+   ],
+   [
+    "树",
+    "shù",
+    "pokok"
+   ],
+   [
+    "花",
+    "huā",
+    "bunga"
+   ],
+   [
+    "唱歌",
+    "chàng gē",
+    "menyanyi"
+   ],
+   [
+    "足球",
+    "zúqiú",
+    "bola sepak"
+   ],
+   [
+    "水果",
+    "shuǐguǒ",
+    "buah-buahan"
+   ]
+  ],
+  "soal": [
+   {
+    "s": "Bagaimanakah cuaca pada hari Sabtu itu?",
+    "p": [
+     "Hujan",
+     "Baik",
+     "Sejuk"
+    ],
+    "j": 1
+   },
+   {
+    "s": "Apakah yang dilakukan burung kecil?",
+    "p": [
+     "Terbang jauh",
+     "Makan ikan",
+     "Menyanyi di atas pokok"
+    ],
+    "j": 2
+   },
+   {
+    "s": "Siapakah yang bermain bola sepak?",
+    "p": [
+     "Abang",
+     "Ayah",
+     "Adik perempuan"
+    ],
+    "j": 0
+   }
+  ]
+ },
+ {
+  "id": "bc-16",
+  "tahap": 3,
+  "ko": "小兔子的萝卜",
+  "ms": "Lobak Kelinci Kecil",
+  "emoji": "🐰",
+  "ayat": [
+   [
+    "冬天到了，山上很冷，地上没有吃的。",
+    "Dōngtiān dào le, shān shang hěn lěng, dì shang méiyǒu chī de.",
+    "Musim sejuk tiba, di gunung sangat dingin dan tiada makanan di tanah."
+   ],
+   [
+    "小兔子找到了两个大萝卜。",
+    "Xiǎo tùzi zhǎodào le liǎng ge dà luóbo.",
+    "Kelinci kecil menjumpai dua biji lobak besar."
+   ],
+   [
+    "它很高兴，想马上回家吃。",
+    "Tā hěn gāoxìng, xiǎng mǎshàng huí jiā chī.",
+    "Ia sangat gembira dan mahu segera pulang untuk memakannya."
+   ],
+   [
+    "路上，它看见小鹿在树下，小鹿很饿。",
+    "Lùshang, tā kànjiàn xiǎolù zài shù xià, xiǎolù hěn è.",
+    "Dalam perjalanan, ia ternampak anak rusa di bawah pokok, anak rusa itu sangat lapar."
+   ],
+   [
+    "小兔子想了想，把一个萝卜给了小鹿。",
+    "Xiǎo tùzi xiǎng le xiǎng, bǎ yí ge luóbo gěi le xiǎolù.",
+    "Kelinci kecil berfikir sejenak, lalu memberikan sebiji lobak kepada anak rusa."
+   ],
+   [
+    "小鹿说：“谢谢你，你真好！”",
+    "Xiǎolù shuō: “Xièxie nǐ, nǐ zhēn hǎo!”",
+    "Anak rusa berkata, “Terima kasih, awak sangat baik!”"
+   ],
+   [
+    "第二天早上，小兔子的门口有很多萝卜！",
+    "Dì-èr tiān zǎoshang, xiǎo tùzi de ménkǒu yǒu hěn duō luóbo!",
+    "Pagi esoknya, di depan pintu kelinci kecil ada banyak lobak!"
+   ],
+   [
+    "原来，小鹿告诉了森林里的朋友们。",
+    "Yuánlái, xiǎolù gàosu le sēnlín lǐ de péngyoumen.",
+    "Rupa-rupanya, anak rusa telah memberitahu kawan-kawan di hutan."
+   ],
+   [
+    "大家都送来了好吃的东西。",
+    "Dàjiā dōu sòng lái le hǎochī de dōngxi.",
+    "Semua orang menghantar makanan yang sedap."
+   ],
+   [
+    "小兔子笑了：“朋友多，冬天也不冷！”",
+    "Xiǎo tùzi xiào le: “Péngyou duō, dōngtiān yě bù lěng!”",
+    "Kelinci kecil tersenyum, “Kalau kawan ramai, musim sejuk pun tidak dingin!”"
+   ]
+  ],
+  "kata": [
+   [
+    "冬天",
+    "dōngtiān",
+    "musim sejuk"
+   ],
+   [
+    "萝卜",
+    "luóbo",
+    "lobak"
+   ],
+   [
+    "饿",
+    "è",
+    "lapar"
+   ],
+   [
+    "马上",
+    "mǎshàng",
+    "segera"
+   ],
+   [
+    "森林",
+    "sēnlín",
+    "hutan"
+   ],
+   [
+    "告诉",
+    "gàosu",
+    "memberitahu"
+   ],
+   [
+    "原来",
+    "yuánlái",
+    "rupa-rupanya"
+   ]
+  ],
+  "soal": [
+   {
+    "s": "Apakah yang kelinci kecil jumpa?",
+    "p": [
+     "Dua biji lobak besar",
+     "Banyak bunga",
+     "Sebuah rumah"
+    ],
+    "j": 0
+   },
+   {
+    "s": "Mengapakah kelinci memberi sebiji lobak kepada anak rusa?",
+    "p": [
+     "Lobak itu busuk",
+     "Anak rusa sangat lapar",
+     "Kelinci tidak suka lobak"
+    ],
+    "j": 1
+   },
+   {
+    "s": "Apakah yang ada di depan pintu kelinci pada pagi esoknya?",
+    "p": [
+     "Salji",
+     "Surat",
+     "Banyak lobak"
+    ],
+    "j": 2
+   }
+  ]
+ },
+ {
+  "id": "bc-17",
+  "tahap": 3,
+  "ko": "回乡过节",
+  "ms": "Balik Kampung Beraya",
+  "emoji": "🌙",
+  "ayat": [
+   [
+    "开斋节到了，我们全家坐车回乡下。",
+    "Kāizhāi Jié dào le, wǒmen quánjiā zuò chē huí xiāngxia.",
+    "Hari Raya Aidilfitri tiba, seluruh keluarga kami menaiki kereta pulang ke kampung."
+   ],
+   [
+    "路上有很多车，我们走得很慢。",
+    "Lùshang yǒu hěn duō chē, wǒmen zǒu de hěn màn.",
+    "Di jalan raya ada banyak kenderaan, perjalanan kami sangat perlahan."
+   ],
+   [
+    "下午，我们到了外婆家。",
+    "Xiàwǔ, wǒmen dào le wàipó jiā.",
+    "Petang itu, kami sampai di rumah nenek (sebelah ibu)."
+   ],
+   [
+    "外婆很高兴，她做了很多好吃的东西。",
+    "Wàipó hěn gāoxìng, tā zuò le hěn duō hǎochī de dōngxi.",
+    "Nenek sangat gembira dan memasak banyak makanan sedap."
+   ],
+   [
+    "我们都穿新衣服。",
+    "Wǒmen dōu chuān xīn yīfu.",
+    "Kami semua memakai baju baharu."
+   ],
+   [
+    "弟弟说：“外婆，开斋节快乐！”",
+    "Dìdi shuō: “Wàipó, Kāizhāi Jié kuàilè!”",
+    "Adik lelaki berkata, “Nenek, selamat Hari Raya!”"
+   ],
+   [
+    "邻居和亲戚也来了，大家一起吃饭、聊天。",
+    "Línjū hé qīnqi yě lái le, dàjiā yìqǐ chī fàn, liáotiān.",
+    "Jiran dan saudara-mara pun datang, semua makan dan berbual bersama-sama."
+   ],
+   [
+    "外公给每个小朋友一个绿色的小信封。",
+    "Wàigōng gěi měi ge xiǎopéngyou yí ge lǜsè de xiǎo xìnfēng.",
+    "Datuk (sebelah ibu) memberi setiap kanak-kanak sebuah sampul kecil berwarna hijau."
+   ],
+   [
+    "晚上，我们坐在外面看月亮。",
+    "Wǎnshang, wǒmen zuò zài wàimiàn kàn yuèliang.",
+    "Malam itu, kami duduk di luar melihat bulan."
+   ],
+   [
+    "我觉得和家人一起过节真好！",
+    "Wǒ juéde hé jiārén yìqǐ guò jié zhēn hǎo!",
+    "Saya rasa beraya bersama keluarga memang seronok!"
+   ]
+  ],
+  "kata": [
+   [
+    "开斋节",
+    "Kāizhāi Jié",
+    "Hari Raya Aidilfitri"
+   ],
+   [
+    "乡下",
+    "xiāngxia",
+    "kampung"
+   ],
+   [
+    "外婆",
+    "wàipó",
+    "nenek (sebelah ibu)"
+   ],
+   [
+    "亲戚",
+    "qīnqi",
+    "saudara-mara"
+   ],
+   [
+    "聊天",
+    "liáotiān",
+    "berbual"
+   ],
+   [
+    "过节",
+    "guò jié",
+    "menyambut perayaan"
+   ],
+   [
+    "月亮",
+    "yuèliang",
+    "bulan"
+   ]
+  ],
+  "soal": [
+   {
+    "s": "Ke manakah keluarga itu pulang?",
+    "p": [
+     "Rumah kawan",
+     "Rumah nenek di kampung",
+     "Hotel"
+    ],
+    "j": 1
+   },
+   {
+    "s": "Mengapakah perjalanan mereka perlahan?",
+    "p": [
+     "Kereta rosak",
+     "Hari hujan",
+     "Ada banyak kenderaan"
+    ],
+    "j": 2
+   },
+   {
+    "s": "Apakah yang diberi oleh datuk kepada kanak-kanak?",
+    "p": [
+     "Sampul kecil berwarna hijau",
+     "Kereta mainan",
+     "Buku cerita"
+    ],
+    "j": 0
+   }
+  ]
+ },
+ {
+  "id": "bc-18",
+  "tahap": 3,
+  "ko": "新同学",
+  "ms": "Rakan Sekelas Baharu",
+  "emoji": "🏫",
+  "ayat": [
+   [
+    "星期一，我们班来了一个新同学。",
+    "Xīngqīyī, wǒmen bān lái le yí ge xīn tóngxué.",
+    "Hari Isnin, seorang rakan sekelas baharu datang ke kelas kami."
+   ],
+   [
+    "她叫美玲，从很远的地方来。",
+    "Tā jiào Měilíng, cóng hěn yuǎn de dìfang lái.",
+    "Dia bernama Mei Ling dan datang dari tempat yang jauh."
+   ],
+   [
+    "她不认识别人，一个人坐在教室里。",
+    "Tā bú rènshi biérén, yí ge rén zuò zài jiàoshì lǐ.",
+    "Dia tidak kenal orang lain dan duduk seorang diri di dalam kelas."
+   ],
+   [
+    "下课的时候，她看起来有点儿难过。",
+    "Xiàkè de shíhou, tā kàn qǐlái yǒudiǎnr nánguò.",
+    "Waktu rehat, dia kelihatan agak sedih."
+   ],
+   [
+    "我走过去说：“你好，我们一起玩吧！”",
+    "Wǒ zǒu guòqù shuō: “Nǐ hǎo, wǒmen yìqǐ wán ba!”",
+    "Saya berjalan ke arahnya dan berkata, “Helo, mari kita bermain bersama!”"
+   ],
+   [
+    "她笑了，说：“好啊，谢谢你！”",
+    "Tā xiào le, shuō: “Hǎo a, xièxie nǐ!”",
+    "Dia tersenyum dan berkata, “Baiklah, terima kasih!”"
+   ],
+   [
+    "我带她去看图书馆和操场。",
+    "Wǒ dài tā qù kàn túshūguǎn hé cāochǎng.",
+    "Saya membawanya melihat perpustakaan dan padang sekolah."
+   ],
+   [
+    "中午，我们一起吃午饭。",
+    "Zhōngwǔ, wǒmen yìqǐ chī wǔfàn.",
+    "Tengah hari, kami makan tengah hari bersama-sama."
+   ],
+   [
+    "她说：“学校很大，可是现在我不怕了。”",
+    "Tā shuō: “Xuéxiào hěn dà, kěshì xiànzài wǒ bú pà le.”",
+    "Dia berkata, “Sekolah ini besar, tetapi sekarang saya tidak takut lagi.”"
+   ],
+   [
+    "现在，我们是最好的朋友。",
+    "Xiànzài, wǒmen shì zuì hǎo de péngyou.",
+    "Sekarang, kami kawan baik."
+   ]
+  ],
+  "kata": [
+   [
+    "新同学",
+    "xīn tóngxué",
+    "rakan sekelas baharu"
+   ],
+   [
+    "教室",
+    "jiàoshì",
+    "bilik darjah"
+   ],
+   [
+    "认识",
+    "rènshi",
+    "kenal"
+   ],
+   [
+    "难过",
+    "nánguò",
+    "sedih"
+   ],
+   [
+    "图书馆",
+    "túshūguǎn",
+    "perpustakaan"
+   ],
+   [
+    "操场",
+    "cāochǎng",
+    "padang sekolah"
+   ],
+   [
+    "最",
+    "zuì",
+    "paling"
+   ]
+  ],
+  "soal": [
+   {
+    "s": "Siapakah nama rakan sekelas baharu itu?",
+    "p": [
+     "Xiao Li",
+     "Mei Ling",
+     "Ali"
+    ],
+    "j": 1
+   },
+   {
+    "s": "Mengapakah dia kelihatan sedih?",
+    "p": [
+     "Dia tidak kenal sesiapa",
+     "Dia kehilangan buku",
+     "Dia sakit"
+    ],
+    "j": 0
+   },
+   {
+    "s": "Ke manakah pencerita membawa kawan baharunya?",
+    "p": [
+     "Ke pasar",
+     "Ke taman",
+     "Ke perpustakaan dan padang sekolah"
+    ],
+    "j": 2
    }
   ]
  }
