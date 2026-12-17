@@ -287,7 +287,12 @@ button:focus-visible,[role="button"]:focus-visible,input:focus-visible{outline:3
 .lp-status.siap{background:#CDEFD8;color:#1E6B3B;}
 .lp-status.kini{background:var(--kn);color:var(--nv);}
 .lp-status.kunci{background:#E2E8F0;color:#475569;}
-.lp-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;}
+.lp-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;width:100%;max-width:100%;min-width:0;box-sizing:border-box;}
+.lp-grid>*{min-width:0;max-width:100%;box-sizing:border-box;}
+.lp-grid>:not(.cd1){grid-column:1/-1;}
+.lp-grid>:not(.cd1)>*{min-width:0;}
+.lp-grid>.cd1>div>div:first-child{flex-shrink:0;}
+.lp-grid>.cd1 div{min-width:0;max-width:100%;overflow-wrap:break-word;word-break:normal;}
 .lp-grid>.cd1{flex-direction:column;align-items:flex-start;justify-content:flex-start;padding:12px;gap:6px;border-radius:20px;}
 .lp-grid>.cd1>span.ms:last-child{display:none;}
 .lp-grid>.cd1>div{flex-direction:column;align-items:flex-start!important;gap:8px!important;}
