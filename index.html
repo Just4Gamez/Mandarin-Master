@@ -254,7 +254,8 @@ button:focus-visible,[role="button"]:focus-visible,input:focus-visible{outline:3
   .confetti{display:none!important;}
 }
 /* ===== LALUAN BELAJAR (peta tahap) ===== */
-.lp-hero{background:linear-gradient(140deg,var(--nv2) 0%,#2B4C86 100%);color:var(--pt);display:flex;flex-direction:column;gap:10px;overflow:hidden;}
+.lp-hero{background:linear-gradient(140deg,var(--nv2) 0%,#2B4C86 100%);color:var(--pt);display:flex;flex-direction:column;gap:10px;overflow:hidden;flex-shrink:0;}
+.lp-peta,.lp-grid,.lp-banner,.lp-uji,.lp-kunci-nota,.lp-langkah,.lp-tajuk-sek,.lp-bahagian{flex-shrink:0;}
 .lp-hero .lp-hero-atas{display:flex;align-items:center;justify-content:space-between;gap:10px;}
 .lp-chip{display:inline-flex;align-items:center;gap:4px;font-size:11px;font-weight:900;letter-spacing:.6px;text-transform:uppercase;color:var(--nv);background:var(--kn);border:2px solid var(--ink);border-radius:99px;padding:3px 10px;width:fit-content;}
 .lp-hero h2{font-family:'Lilita One',cursive;font-size:24px;line-height:1.15;margin:0;color:var(--pt);-webkit-text-stroke:4px var(--ink);paint-order:stroke fill;}
