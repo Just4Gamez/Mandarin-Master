@@ -958,7 +958,7 @@ button:focus-visible,[role="button"]:focus-visible,input:focus-visible{outline:3
 /* ================= DATA LENGKAP MANDARIN MASTER ================= */
 const visualEmojiMap = {"苹果": "🍎", "猫": "🐱", "水": "💧", "咖啡": "☕", "家": "🏠", "书": "📚", "狗": "🐶", "鸟": "🐦", "钱": "💵", "月亮": "🌙", "星星": "⭐", "花": "🌸", "山": "⛰️", "河": "🌊", "海": "🏖️", "朋友": "🧑‍🤝‍🧑", "牛奶": "🥛", "医生": "👨‍⚕️", "香蕉": "🍌", "西红柿": "🍅", "相机": "📷", "公共汽车": "🚌", "出租车": "🚕", "火车": "🚂", "鞋": "👞", "肥皂": "🧼", "蝴蝶": "🦋", "纸巾": "🧻", "镜子": "🪞", "果汁": "🧃", "狮子": "🦁", "老虎": "🐅", "大象": "🐘", "猴子": "🐵", "熊": "🐻", "兔子": "🐰", "马": "🐎", "牛": "🐂", "鸡": "🐓", "鸭子": "🦆", "鱼": "🐟", "鲨鱼": "🦈", "鲸鱼": "🐋", "树": "🌳", "眼镜": "👓", "雨伞": "🌂", "钥匙": "🔑", "钟": "⏰", "茶": "🍵", "米饭": "🍚", "面条": "🍜", "鸡蛋": "🥚", "学校": "🏫", "电脑": "💻", "手机": "📱", "汽车": "🚗", "飞机": "✈️", "太阳": "☀️", "雨": "🌧️", "月": "🌙", "日": "☀️", "火": "🔥", "手": "✋", "心": "❤️", "面包": "🍞", "西瓜": "🍉", "电视": "📺", "衣服": "👕", "帽子": "🧢", "衣": "👕", "椅子": "🪑", "桌子": "🪑", "杯子": "🥤", "医院": "🏥", "商店": "🏪", "电影": "🎬", "音乐": "🎵", "足球": "⚽", "雪": "❄️", "风": "💨", "天": "🌤️", "人": "🧍"};
 
-const konsonanAsas = [["b", "Bunyi 'p' lembut, tanpa hembusan nafas (seperti 'p' dalam 'pagi')", "爸 bà (ayah)", "爸"], ["p", "'p' dengan hembusan nafas kuat (letak kertas di depan mulut, ia bergerak)", "怕 pà (takut)", "怕"], ["m", "'m' seperti dalam 'makan'", "妈 mā (ibu)", "妈"], ["f", "'f' seperti dalam 'fikir'", "发 fā (keluar)", "发"], ["d", "'t' lembut tanpa hembusan (seperti 't' dalam 'tadi')", "大 dà (besar)", "大"], ["t", "'t' dengan hembusan nafas", "他 tā (dia)", "他"], ["n", "'n' seperti dalam 'nama'", "你 nǐ (awak)", "你"], ["l", "'l' seperti dalam 'lari'", "来 lái (datang)", "来"], ["g", "'k' lembut tanpa hembusan (seperti 'k' dalam 'kali')", "哥 gē (abang)", "哥"], ["k", "'k' dengan hembusan nafas", "看 kàn (lihat)", "看"], ["h", "'h' agak serak dari kerongkong", "好 hǎo (baik)", "好"], ["j", "Seperti 'ji' dalam 'jimat', bibir tersenyum, lidah di belakang gigi bawah", "家 jiā (rumah)", "家"], ["q", "Seperti 'chi' dengan hembusan, bibir tersenyum", "去 qù (pergi)", "去"], ["x", "Seperti 'si' halus (desis), bibir tersenyum", "谢 xiè (terima kasih)", "谢"], ["zh", "Seperti 'j' tetapi hujung lidah dilengkungkan ke belakang", "中 zhōng (tengah)", "中"], ["ch", "Seperti 'ch' dengan lidah melengkung dan hembusan nafas", "吃 chī (makan)", "吃"], ["sh", "Seperti 'sy' dengan lidah melengkung", "是 shì (ialah)", "是"], ["r", "Seperti 'r' dan 'zh' bercampur, lidah melengkung (tidak digulung seperti Melayu)", "人 rén (orang)", "人"], ["z", "Seperti 'dz' tanpa hembusan", "在 zài (di)", "在"], ["c", "Seperti 'ts' (seperti 'ts' dalam 'cats') dengan hembusan", "菜 cài (sayur)", "菜"], ["s", "'s' seperti dalam 'saya'", "三 sān (tiga)", "三"], ["y", "'y' seperti dalam 'yakin'", "有 yǒu (ada)", "有"], ["w", "'w' seperti dalam 'warna'", "我 wǒ (saya)", "我"]];
+const konsonanAsas = [["b", "Bunyi 'p' lembut, tanpa hembusan nafas (seperti 'p' dalam 'pagi')", "爸 bà (ayah)", "爸"], ["p", "'p' dengan hembusan nafas kuat (letak kertas di depan mulut, ia bergerak)", "怕 pà (takut)", "怕"], ["m", "'m' seperti dalam 'makan'", "妈 mā (ibu)", "妈"], ["f", "'f' seperti dalam 'fikir'", "发 fā (hantar)", "发"], ["d", "'t' lembut tanpa hembusan (seperti 't' dalam 'tadi')", "大 dà (besar)", "大"], ["t", "'t' dengan hembusan nafas", "他 tā (dia)", "他"], ["n", "'n' seperti dalam 'nama'", "你 nǐ (awak)", "你"], ["l", "'l' seperti dalam 'lari'", "来 lái (datang)", "来"], ["g", "'k' lembut tanpa hembusan (seperti 'k' dalam 'kali')", "哥 gē (abang)", "哥"], ["k", "'k' dengan hembusan nafas", "看 kàn (lihat)", "看"], ["h", "'h' agak serak dari kerongkong", "好 hǎo (baik)", "好"], ["j", "Seperti 'ji' dalam 'jimat', bibir tersenyum, lidah di belakang gigi bawah", "家 jiā (rumah)", "家"], ["q", "Seperti 'chi' dengan hembusan, bibir tersenyum", "去 qù (pergi)", "去"], ["x", "Seperti 'si' halus (desis), bibir tersenyum", "谢 xiè (terima kasih)", "谢"], ["zh", "Seperti 'j' tetapi hujung lidah dilengkungkan ke belakang", "中 zhōng (tengah)", "中"], ["ch", "Seperti 'ch' dengan lidah melengkung dan hembusan nafas", "吃 chī (makan)", "吃"], ["sh", "Seperti 'sy' dengan lidah melengkung", "是 shì (ialah)", "是"], ["r", "Seperti 'r' dan 'zh' bercampur, lidah melengkung (tidak digulung seperti Melayu)", "人 rén (orang)", "人"], ["z", "Seperti 'dz' tanpa hembusan", "在 zài (di)", "在"], ["c", "Seperti 'ts' (seperti 'ts' dalam 'cats') dengan hembusan", "菜 cài (sayur)", "菜"], ["s", "'s' seperti dalam 'saya'", "三 sān (tiga)", "三"], ["y", "'y' seperti dalam 'yakin'", "有 yǒu (ada)", "有"], ["w", "'w' seperti dalam 'warna'", "我 wǒ (saya)", "我"]];
 
 const vokalAsas = [["a", "'a' penuh, mulut terbuka luas", "他 tā (dia)", "他"], ["o", "'o' bulat dan pendek", "我 wǒ (saya)", "我"], ["e", "Bunyi 'e' belakang tekak (seperti 'ɤ'); bukan 'e' pepet Melayu", "喝 hē (minum)", "喝"], ["i", "'i' seperti dalam 'ini'. (Selepas zh/ch/sh/r/z/c/s bunyinya berbeza, hampir 'er' senyap.)", "你 nǐ (awak)", "你"], ["u", "'u' seperti dalam 'itu'", "书 shū (buku)", "书"], ["ü", "Sebut 'i' sambil bibir dibundarkan seperti 'u'", "女 nǚ (perempuan)", "女"], ["ai", "'ai' seperti 'sungai'", "爱 ài (cinta)", "爱"], ["ei", "'ei' seperti 'ey'", "黑 hēi (hitam)", "黑"], ["ao", "'au' seperti 'pulau'", "好 hǎo (baik)", "好"], ["ou", "'ou' seperti 'o-u'", "头 tóu (kepala)", "头"], ["an", "'an' seperti 'makan'", "三 sān (tiga)", "三"], ["en", "'en' seperti 'en' pendek", "人 rén (orang)", "人"], ["ang", "'ang' seperti 'orang'", "上 shàng (atas)", "上"], ["eng", "'eng' seperti 'ung' pendek", "冷 lěng (sejuk)", "冷"], ["ong", "'ung' bulat seperti 'ong'", "中 zhōng (tengah)", "中"], ["ia", "'i' + 'a' dalam satu bunyi", "家 jiā (rumah)", "家"], ["ie", "'ye' seperti 'yeh'", "谢 xiè (terima kasih)", "谢"], ["iao", "'i' + 'au'", "小 xiǎo (kecil)", "小"], ["iu", "'i' + 'ou' (ditulis iu)", "六 liù (enam)", "六"], ["ian", "'yen' seperti 'yen'", "天 tiān (langit)", "天"], ["in", "'in' seperti 'in'", "您 nín (anda, sopan)", "您"], ["iang", "'i' + 'ang'", "两 liǎng (dua)", "两"], ["ing", "'ing' seperti 'ing' / 'eng'", "星 xīng (bintang)", "星"], ["uo", "'u' + 'o' (seperti 'wo')", "多 duō (banyak)", "多"], ["ui", "'u' + 'ei' (ditulis ui)", "水 shuǐ (air)", "水"], ["uan", "'u' + 'an'", "关 guān (tutup)", "关"], ["un", "'u' + 'en' (ditulis un)", "春 chūn (musim bunga)", "春"], ["üe", "'ü' + 'e'", "月 yuè (bulan)", "月"], ["üan", "'ü' + 'an'", "远 yuǎn (jauh)", "远"], ["ün", "'ü' + 'n'", "云 yún (awan)", "云"]];
 const nadaAsas = [["1", "ā", "Nada 1: tinggi & mendatar (seperti menyanyi satu nota tinggi)", "妈 mā (ibu)", "妈"], ["2", "á", "Nada 2: naik (seperti bertanya 'Hah?')", "麻 má (rami / kebas)", "麻"], ["3", "ǎ", "Nada 3: turun lalu naik sedikit (seperti 'Hmm...' ragu-ragu)", "马 mǎ (kuda)", "马"], ["4", "à", "Nada 4: turun tajam (seperti 'Tidak!' tegas)", "骂 mà (memarahi)", "骂"], ["0", "a", "Nada ringan: pendek dan lembut, tiada tanda", "吗 ma (partikel soalan)", "吗"]];
@@ -2460,7 +2460,7 @@ const writingData = [
   ],
   "nota": [
    "Gurisan 1: Garis berpatah (ikut sudut)",
-   "Gurisan 2: Garis berpatah (ikut sudut)",
+   "Gurisan 2: Garis tegak ke bawah",
    "Gurisan 3: Garis melintang ke kanan"
   ]
  },
@@ -2919,7 +2919,7 @@ const writingData = [
   ],
   "nota": [
    "Gurisan 1: Garis berpatah (ikut sudut)",
-   "Gurisan 2: Garis berpatah (ikut sudut)"
+   "Gurisan 2: Garis tegak ke bawah"
   ]
  },
  {
@@ -3420,7 +3420,7 @@ const levelsData = [
    },
    {
     "char": "不客气",
-    "rumi": "bù kèqi",
+    "rumi": "bú kèqi",
     "desc": "Sama-sama / jangan segan",
     "stroke": "Sapaan"
    },
@@ -4112,7 +4112,7 @@ const levelsData = [
    {
     "char": "少",
     "rumi": "shǎo",
-    "desc": "Sedikit / kurang",
+    "desc": "Kurang / tidak banyak",
     "stroke": "Kata sifat"
    },
    {
@@ -4148,7 +4148,7 @@ const levelsData = [
    {
     "char": "太",
     "rumi": "tài",
-    "desc": "Terlalu / sangat",
+    "desc": "Terlalu",
     "stroke": "Penerang"
    },
    {
@@ -4166,7 +4166,7 @@ const levelsData = [
    {
     "char": "些",
     "rumi": "xiē",
-    "desc": "Beberapa / sedikit (penjodoh bilangan jamak)",
+    "desc": "Beberapa (penjodoh bilangan jamak)",
     "stroke": "Penerang"
    },
    {
@@ -4245,7 +4245,7 @@ const levelsData = [
    {
     "char": "怎么样",
     "rumi": "zěnmeyàng",
-    "desc": "Bagaimana? / macam mana?",
+    "desc": "Macam mana? (bertanya keadaan / pendapat)",
     "stroke": "Kata tanya"
    },
    {
@@ -5082,7 +5082,7 @@ const levelsData = [
    {
     "char": "问题",
     "rumi": "wèntí",
-    "desc": "Soalan; masalah",
+    "desc": "Masalah; persoalan",
     "stroke": "sekolah"
    },
    {
@@ -5244,7 +5244,7 @@ const levelsData = [
    },
    {
     "char": "一下",
-    "rumi": "yīxià",
+    "rumi": "yíxià",
     "desc": "Sekejap; sedikit (melembutkan kata kerja)",
     "stroke": "kata bantu"
    }
@@ -5317,7 +5317,7 @@ const levelsData = [
    },
    {
     "char": "一起",
-    "rumi": "yīqǐ",
+    "rumi": "yìqǐ",
     "desc": "Bersama-sama",
     "stroke": "kata keterangan"
    },
@@ -5481,13 +5481,13 @@ const levelsData = [
    {
     "char": "明白",
     "rumi": "míngbai",
-    "desc": "Faham; jelas",
+    "desc": "Faham; mengerti",
     "stroke": "kata kerja / kata sifat / 我明白了。Wǒ míngbai le."
    },
    {
     "char": "了解",
     "rumi": "liǎojiě",
-    "desc": "Memahami; mengetahui dengan jelas",
+    "desc": "Mengetahui dengan mendalam; mengenali",
     "stroke": "kata kerja / 我想了解中国文化。Wǒ xiǎng liǎojiě Zhōngguó wénhuà."
    },
    {
@@ -5511,7 +5511,7 @@ const levelsData = [
    {
     "char": "简单",
     "rumi": "jiǎndān",
-    "desc": "Ringkas; mudah",
+    "desc": "Ringkas; tidak rumit",
     "stroke": "kata sifat / 这道题很简单。Zhè dào tí hěn jiǎndān."
    },
    {
@@ -5746,9 +5746,9 @@ const levelsData = [
    },
    {
     "char": "行李箱",
-    "rumi": "xínglǐxiāng",
+    "rumi": "xínglixiāng",
     "desc": "Bagasi; beg pakaian",
-    "stroke": "kata nama / 我的行李箱很重。Wǒ de xínglǐxiāng hěn zhòng."
+    "stroke": "kata nama / 我的行李箱很重。Wǒ de xínglixiāng hěn zhòng."
    },
    {
     "char": "街道",
@@ -5964,7 +5964,7 @@ const levelsData = [
    {
     "char": "感冒",
     "rumi": "gǎnmào",
-    "desc": "Selesema; demam selsema",
+    "desc": "Selesema; kena selesema",
     "stroke": "kata nama / kata kerja / 我感冒了。Wǒ gǎnmào le."
    },
    {
@@ -6018,7 +6018,7 @@ const levelsData = [
    {
     "char": "舒服",
     "rumi": "shūfu",
-    "desc": "Selesa; sihat",
+    "desc": "Selesa",
     "stroke": "kata sifat / 我不太舒服。Wǒ bú tài shūfu."
    },
    {
@@ -6049,7 +6049,7 @@ const levelsData = [
     "char": "老",
     "rumi": "lǎo",
     "desc": "Tua",
-    "stroke": "kata sifat / 爷爷年纪老了。Yéye niánjì lǎo le."
+    "stroke": "kata sifat / 爷爷老了。Yéye lǎo le."
    },
    {
     "char": "担心",
@@ -6724,7 +6724,7 @@ const levelsData = [
    {
     "char": "然后",
     "rumi": "ránhòu",
-    "desc": "Kemudian",
+    "desc": "Selepas itu (urutan tindakan)",
     "stroke": "kata hubung / 先吃饭,然后看书。Xiān chīfàn, ránhòu kànshū."
    },
    {
@@ -6754,7 +6754,7 @@ const levelsData = [
    {
     "char": "一直",
     "rumi": "yìzhí",
-    "desc": "Terus; sentiasa",
+    "desc": "Terus; terus-menerus",
     "stroke": "kata keterangan / 一直往前走。Yìzhí wǎng qián zǒu."
    },
    {
@@ -6815,12 +6815,12 @@ const levelsData = [
     "char": "啊",
     "rumi": "a",
     "desc": "Partikel seruan",
-    "stroke": "partikel / 太好了啊!Tài hǎo le a!"
+    "stroke": "partikel / 你好啊!Nǐ hǎo a!"
    },
    {
     "char": "马上",
     "rumi": "mǎshàng",
-    "desc": "Sebentar lagi; segera",
+    "desc": "Segera; serta-merta",
     "stroke": "kata keterangan / 我马上来。Wǒ mǎshàng lái."
    },
    {
@@ -7187,9 +7187,9 @@ const levelsData = [
    },
    {
     "char": "不但",
-    "rumi": "bùdàn",
+    "rumi": "búdàn",
     "desc": "Bukan sahaja",
-    "stroke": "kata hubung / 他不但聪明,而且努力。Tā bùdàn cōngmíng, érqiě nǔlì."
+    "stroke": "kata hubung / 他不但聪明,而且努力。Tā búdàn cōngmíng, érqiě nǔlì."
    },
    {
     "char": "对面",
@@ -7240,7 +7240,7 @@ const specialCategoriesData = [
    {
     "char": "哥哥",
     "rumi": "gēge",
-    "desc": "Abang (kakak lelaki)",
+    "desc": "Abang (saudara lelaki yang lebih tua)",
     "stroke": "Kata nama: keluarga"
    },
    {
@@ -8267,7 +8267,7 @@ const specialCategoriesData = [
    {
     "char": "围巾",
     "rumi": "wéijīn",
-    "desc": "Skarf",
+    "desc": "Skarf leher",
     "stroke": "Pakaian"
    },
    {
@@ -8509,7 +8509,7 @@ const specialCategoriesData = [
    {
     "char": "饭店",
     "rumi": "fàndiàn",
-    "desc": "Restoran / hotel (bergantung konteks)",
+    "desc": "Restoran / kedai makan",
     "stroke": "Kata nama: tempat"
    },
    {
@@ -8594,7 +8594,7 @@ const specialCategoriesData = [
    {
     "char": "车",
     "rumi": "chē",
-    "desc": "Kenderaan / kereta",
+    "desc": "Kenderaan (umum)",
     "stroke": "Pengangkutan"
    },
    {
@@ -8920,7 +8920,7 @@ const specialCategoriesData = [
    {
     "char": "年夜饭",
     "rumi": "niányèfàn",
-    "desc": "Jamuan malam reunion",
+    "desc": "Jamuan makan malam keluarga (malam Tahun Baru Cina)",
     "stroke": "Perayaan & budaya"
    },
    {
@@ -8956,7 +8956,7 @@ const specialCategoriesData = [
    {
     "char": "元宵节",
     "rumi": "Yuánxiāojié",
-    "desc": "Pesta Tanglung (Chap Goh Mei)",
+    "desc": "Chap Goh Mei (malam ke-15 Tahun Baru Cina)",
     "stroke": "Perayaan & budaya"
    },
    {
@@ -9234,13 +9234,13 @@ const specialCategoriesData = [
     "char": "上班",
     "rumi": "shàngbān",
     "desc": "Pergi kerja",
-    "stroke": "Kata nama: pekerjaan"
+    "stroke": "Kata kerja: pekerjaan"
    },
    {
     "char": "下班",
     "rumi": "xiàbān",
     "desc": "Pulang kerja",
-    "stroke": "Kata nama: pekerjaan"
+    "stroke": "Kata kerja: pekerjaan"
    }
   ]
  },
@@ -9407,7 +9407,7 @@ const specialCategoriesData = [
    },
    {
     "char": "成绩",
-    "rumi": "chéngjī",
+    "rumi": "chéngjì",
     "desc": "Keputusan / markah",
     "stroke": "Sekolah & alat tulis"
    },
@@ -9812,7 +9812,7 @@ const specialCategoriesData = [
    {
     "char": "煮",
     "rumi": "zhǔ",
-    "desc": "Rebus / masak",
+    "desc": "Rebus",
     "stroke": "Dapur & peralatan makan"
    },
    {
@@ -9855,7 +9855,7 @@ const specialCategoriesData = [
    {
     "char": "开心",
     "rumi": "kāixīn",
-    "desc": "Gembira",
+    "desc": "Senang hati",
     "stroke": "Perasaan"
    },
    {
@@ -9879,7 +9879,7 @@ const specialCategoriesData = [
    {
     "char": "伤心",
     "rumi": "shāngxīn",
-    "desc": "Sedih hati",
+    "desc": "Pilu / hati terluka",
     "stroke": "Perasaan"
    },
    {
@@ -11286,7 +11286,7 @@ const conversationLabData = [
    {
     "char": "饭后吃，谢谢医生。",
     "rumi": "Fàn hòu chī, xièxie yīshēng.",
-    "desc": "Makan lepas makan, terima kasih doktor.",
+    "desc": "Makan ubat selepas makan, terima kasih doktor.",
     "stroke": "Terima kasih"
    }
   ]
@@ -11635,7 +11635,7 @@ const conversationLabData = [
    {
     "char": "打扰了，这是给你的水果。",
     "rumi": "Dǎrǎo le, zhè shì gěi nǐ de shuǐguǒ.",
-    "desc": "Maaf menganggu, ini buah untuk awak.",
+    "desc": "Maaf mengganggu, ini buah untuk awak.",
     "stroke": "Hadiah"
    },
    {
@@ -12783,7 +12783,7 @@ const grammarLabData = [
     "char": "他有一只猫。",
     "rumi": "Tā yǒu yì zhī māo.",
     "desc": "Dia ada seekor kucing.",
-    "stroke": "只 untuk haiwan kecil dan benda berpasangan."
+    "stroke": "只 untuk haiwan kecil dan sebelah daripada benda berpasangan (cth. 一只手)."
    },
    {
     "char": "我想买五件衣服。",
@@ -13132,7 +13132,7 @@ const grammarLabData = [
    {
     "char": "虽然很贵，但是很好吃。",
     "rumi": "Suīrán hěn guì, dànshì hěn hǎochī.",
-    "desc": "Walaupun mahal, tetapi sedap.",
+    "desc": "Walaupun mahal, ia sedap.",
     "stroke": "虽然 = walaupun; 但是 = tetapi.\nBerbeza dengan bahasa Melayu, 但是 tetap digunakan."
    },
    {
@@ -13273,7 +13273,7 @@ const grammarLabData = [
    {
     "char": "花瓶被打破了。",
     "rumi": "Huāpíng bèi dǎpò le.",
-    "desc": "Pasu bunga telah pecah.",
+    "desc": "Pasu bunga itu telah dipecahkan.",
     "stroke": "Pelaku boleh tidak disebut jika tidak penting."
    },
    {
@@ -13313,9 +13313,9 @@ const grammarLabData = [
     "stroke": "淋湿 = basah kerana kena hujan."
    },
    {
-    "char": "手机没被找到。",
-    "rumi": "Shǒujī méi bèi zhǎodào.",
-    "desc": "Telefon itu tidak ditemui.",
+    "char": "我的书没被弟弟拿走。",
+    "rumi": "Wǒ de shū méi bèi dìdi názǒu.",
+    "desc": "Buku saya tidak diambil oleh adik.",
     "stroke": "Penafian 没 diletak sebelum 被."
    },
    {
@@ -13401,7 +13401,7 @@ const grammarLabData = [
    {
     "char": "门开着。",
     "rumi": "Mén kāizhe.",
-    "desc": "Pintu sedang terbuka.",
+    "desc": "Pintu terbuka.",
     "stroke": "Kata kerja + 着 = keadaan yang berterusan (pintu kekal terbuka)."
    },
    {
@@ -13603,7 +13603,7 @@ const grammarLabData = [
     "char": "我没有他高。",
     "rumi": "Wǒ méiyǒu tā gāo.",
     "desc": "Saya tidak setinggi dia.",
-    "stroke": "A + 没有 + B + kata sifat = A tidak sehebat B."
+    "stroke": "A + 没有 + B + kata sifat = A tidak se... B."
    },
    {
     "char": "今天没有昨天热。",
@@ -13722,8 +13722,8 @@ const grammarLabData = [
    },
    {
     "char": "如果我考得好，爸爸就送我一个礼物。",
-    "rumi": "Rúguǒ wǒ kǎo de hǎo, bàba jiù sòng wǒ yí gè lǐwù.",
-    "desc": "Jika saya dapat markah baik, ayah akan hadiahkan saya sebuah hadiah.",
+    "rumi": "Rúguǒ wǒ kǎo de hǎo, bàba jiù sòng wǒ yí ge lǐwù.",
+    "desc": "Jika saya dapat markah baik, ayah akan memberi saya sebuah hadiah.",
     "stroke": "考得好 = menjawab peperiksaan dengan baik (得 kompleman)."
    }
   ]
@@ -13905,7 +13905,7 @@ const grammarLabData = [
    },
    {
     "char": "从吉隆坡到槟城坐车要四个小时。",
-    "rumi": "Cóng Jílóngpō dào Bīnchéng zuò chē yào sì gè xiǎoshí.",
+    "rumi": "Cóng Jílóngpō dào Bīnchéng zuò chē yào sì ge xiǎoshí.",
     "desc": "Dari Kuala Lumpur ke Pulau Pinang naik kereta mengambil empat jam.",
     "stroke": "要 + tempoh = memerlukan masa."
    },
@@ -14434,7 +14434,7 @@ const rolePlayData = {
     "u",
     "谢谢，打扰了。",
     "Xièxie, dǎrǎo le.",
-    "Terima kasih, maaf menganggu."
+    "Terima kasih, maaf mengganggu."
    ],
    [
     "a",
@@ -16898,7 +16898,7 @@ const bacaData = [
   "id": "bc-8",
   "tahap": 2,
   "ko": "蚂蚁和蝉",
-  "ms": "Semut dan Cicada",
+  "ms": "Semut dan Riang-riang",
   "emoji": "🐜",
   "ayat": [
    [
@@ -16914,12 +16914,12 @@ const bacaData = [
    [
     "蝉在树上唱歌。",
     "Chán zài shù shàng chànggē.",
-    "Cicada menyanyi di atas pokok."
+    "Riang-riang menyanyi di atas pokok."
    ],
    [
     "蝉说：蚂蚁，来玩吧！",
     "Chán shuō: Mǎyǐ, lái wán ba!",
-    "Cicada berkata: Semut, mari bermain!"
+    "Riang-riang berkata: Semut, mari bermain!"
    ],
    [
     "蚂蚁说：我要工作，因为冬天很冷。",
@@ -16929,17 +16929,17 @@ const bacaData = [
    [
     "冬天来了，下雪了，蝉没有吃的。",
     "Dōngtiān lái le, xiàxuě le, chán méiyǒu chī de.",
-    "Musim sejuk tiba, salji turun, cicada tiada makanan."
+    "Musim sejuk tiba, salji turun, riang-riang tiada makanan."
    ],
    [
     "蝉很饿，也很冷，它去找蚂蚁。",
     "Chán hěn è, yě hěn lěng, tā qù zhǎo mǎyǐ.",
-    "Cicada sangat lapar dan juga sejuk, lalu ia pergi mencari semut."
+    "Riang-riang sangat lapar dan juga sejuk, lalu ia pergi mencari semut."
    ],
    [
     "蚂蚁给了蝉一些吃的，蝉说：谢谢你！",
     "Mǎyǐ gěi le chán yìxiē chī de, chán shuō: Xièxie nǐ!",
-    "Semut memberi cicada sedikit makanan, cicada berkata: Terima kasih!"
+    "Semut memberi riang-riang sedikit makanan, riang-riang berkata: Terima kasih!"
    ]
   ],
   "kata": [
@@ -16951,7 +16951,7 @@ const bacaData = [
    [
     "蝉",
     "chán",
-    "cicada"
+    "riang-riang"
    ],
    [
     "夏天",
@@ -16976,7 +16976,7 @@ const bacaData = [
   ],
   "soal": [
    {
-    "s": "Apakah yang cicada buat di atas pokok?",
+    "s": "Apakah yang riang-riang buat di atas pokok?",
     "p": [
      "Tidur",
      "Menyanyi",
@@ -16988,7 +16988,7 @@ const bacaData = [
     "s": "Mengapakah semut bekerja?",
     "p": [
      "Kerana ia tidak suka bermain",
-     "Kerana ia mahu cicada marah",
+     "Kerana ia mahu riang-riang marah",
      "Kerana musim sejuk sangat sejuk"
     ],
     "j": 2
@@ -16996,7 +16996,7 @@ const bacaData = [
    {
     "s": "Pada musim sejuk, apakah yang semut lakukan?",
     "p": [
-     "Memberi makanan kepada cicada",
+     "Memberi makanan kepada riang-riang",
      "Menghalau cicada",
      "Tidur sahaja"
     ],
@@ -17454,7 +17454,7 @@ const bacaData = [
    [
     "同学小丽有一把伞。",
     "Tóngxué Xiǎo Lì yǒu yì bǎ sǎn.",
-    "Rakan sekelas, Xiao Li, ada sebuah payung."
+    "Rakan sekelas, Xiao Li, ada sekaki payung."
    ],
    [
     "她说：“我们一起走吧！”",
@@ -17469,7 +17469,7 @@ const bacaData = [
    [
     "我家到了，我说：“谢谢你！”",
     "Wǒ jiā dào le, wǒ shuō: “Xièxie nǐ!”",
-    "Rumah saya sudah sampai, saya berkata, “Terima kasih!”"
+    "Apabila sampai di rumah saya, saya berkata, “Terima kasih!”"
    ],
    [
     "她笑着说：“不客气！”",
