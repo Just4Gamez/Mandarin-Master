@@ -20253,6 +20253,11 @@ function lpRenderTahap() {
       <button class="tb sm" onclick="lpBukaTahap(${i - 1})">Pergi ke Tahap ${i}</button>
       <div style="font-size:12px;font-weight:700;color:#475569;">Dah biasa dengan Tahap ${i}? Ambil ujiannya terus untuk lompat ke sini.</div>
       <button class="tb pt sm" onclick="lpMulaUjian(${i - 1})">Ambil Ujian Tahap ${i}</button></div>`;
+    if (!lpBuka(i - 1)) {
+      const kini = Math.min(lpKini(), LP_CFG.tahap.length - 1);
+      html = html.replace(/<div class="lp-kunci-nota">[\s\S]*$/, `<div class="lp-kunci-nota"><div><span class="ms" style="vertical-align:middle;">lock</span> Tahap ini dibuka selepas awak lulus <b>Ujian Tahap ${i}</b>. Ikut tahap demi tahap dari Tahap ${kini + 1}.</div>
+      <button class="tb sm" onclick="lpBukaTahap(${kini})">Pergi ke Tahap ${kini + 1}</button></div>`);
+    }
   }
 
   let bahagianLalu = null;
