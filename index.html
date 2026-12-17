@@ -253,6 +253,67 @@ button:focus-visible,[role="button"]:focus-visible,input:focus-visible{outline:3
   *{animation:none!important;transition:none!important;}
   .confetti{display:none!important;}
 }
+/* ===== LALUAN BELAJAR (peta tahap) ===== */
+.lp-hero{background:linear-gradient(140deg,var(--nv2) 0%,#2B4C86 100%);color:var(--pt);display:flex;flex-direction:column;gap:10px;overflow:hidden;}
+.lp-hero .lp-hero-atas{display:flex;align-items:center;justify-content:space-between;gap:10px;}
+.lp-chip{display:inline-flex;align-items:center;gap:4px;font-size:11px;font-weight:900;letter-spacing:.6px;text-transform:uppercase;color:var(--nv);background:var(--kn);border:2px solid var(--ink);border-radius:99px;padding:3px 10px;width:fit-content;}
+.lp-hero h2{font-family:'Lilita One',cursive;font-size:24px;line-height:1.15;margin:0;color:var(--pt);-webkit-text-stroke:4px var(--ink);paint-order:stroke fill;}
+.lp-hero .lp-tahap-nama{font-weight:900;font-size:16px;color:var(--dp2);}
+.lp-bar{height:14px;background:rgba(255,255,255,.18);border:3px solid var(--ink);border-radius:99px;overflow:hidden;}
+.lp-bar>i{display:block;height:100%;background:linear-gradient(90deg,var(--kn),#FFB13B);border-right:3px solid var(--ink);border-radius:99px;transition:width .5s;}
+.lp-bar.cerah{background:#E9EEF5;}
+.lp-seterusnya{background:rgba(255,255,255,.12);border:2px dashed rgba(255,255,255,.45);border-radius:18px;padding:10px 12px;display:flex;align-items:center;gap:10px;font-weight:800;font-size:13px;line-height:1.35;}
+.lp-seterusnya .ms{color:var(--kn);}
+.lp-tajuk-sek{display:flex;align-items:center;justify-content:space-between;margin-top:4px;}
+.lp-tajuk-sek h3{font-family:'Lilita One',cursive;font-size:22px;margin:0;color:var(--pt);-webkit-text-stroke:4px var(--ink);paint-order:stroke fill;}
+.lp-tajuk-sek span{font-size:12px;font-weight:800;color:var(--dp2);}
+.lp-peta{position:relative;display:flex;flex-direction:column;gap:14px;padding-left:4px;}
+.lp-peta::before{content:'';position:absolute;left:31px;top:20px;bottom:20px;width:6px;border-radius:6px;background:repeating-linear-gradient(180deg,rgba(255,255,255,.55) 0 10px,transparent 10px 18px);}
+.lp-nod{position:relative;display:flex;align-items:center;gap:12px;cursor:pointer;}
+.lp-bulat{position:relative;z-index:1;width:58px;height:58px;border-radius:50%;border:3px solid var(--ink);box-shadow:0 4px 0 var(--ink);display:flex;align-items:center;justify-content:center;flex-shrink:0;color:var(--ink);}
+.lp-bulat .ms{font-size:28px;}
+.lp-bulat b{position:absolute;bottom:-6px;right:-6px;min-width:24px;height:24px;border-radius:99px;background:var(--pt);border:2px solid var(--ink);font-size:12px;font-weight:900;display:flex;align-items:center;justify-content:center;padding:0 4px;color:var(--nv);}
+.lp-nod.kini .lp-bulat{animation:lpDenyut 1.8s ease-in-out infinite;}
+.lp-nod.kunci .lp-bulat{background:#7D889C!important;color:#E2E8F0;}
+.lp-nod.kunci .lp-kad{opacity:.78;}
+@keyframes lpDenyut{0%,100%{box-shadow:0 4px 0 var(--ink),0 0 0 0 rgba(255,210,63,.75);}50%{box-shadow:0 4px 0 var(--ink),0 0 0 9px rgba(255,210,63,0);}}
+.lp-kad{flex:1;background:var(--pt);border:3px solid var(--ink);border-radius:20px;box-shadow:0 4px 0 var(--ink);padding:10px 12px;display:flex;flex-direction:column;gap:6px;min-width:0;transition:transform .12s;}
+.lp-nod:active .lp-kad{transform:translateY(3px);}
+.lp-kad-atas{display:flex;align-items:center;justify-content:space-between;gap:6px;}
+.lp-kad .lp-kecil{font-size:10.5px;font-weight:900;letter-spacing:.5px;text-transform:uppercase;color:#64748B;}
+.lp-kad .lp-nama{font-weight:900;font-size:15px;color:var(--nv);line-height:1.25;}
+.lp-status{font-size:10.5px;font-weight:900;border:2px solid var(--ink);border-radius:99px;padding:2px 8px;white-space:nowrap;}
+.lp-status.siap{background:#CDEFD8;color:#1E6B3B;}
+.lp-status.kini{background:var(--kn);color:var(--nv);}
+.lp-status.kunci{background:#E2E8F0;color:#475569;}
+.lp-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;}
+.lp-grid>.cd1{flex-direction:column;align-items:flex-start;justify-content:flex-start;padding:12px;gap:6px;border-radius:20px;}
+.lp-grid>.cd1>span.ms:last-child{display:none;}
+.lp-grid>.cd1>div{flex-direction:column;align-items:flex-start!important;gap:8px!important;}
+.lp-grid>.cd1>div>div:first-child{width:40px!important;height:40px!important;border-radius:13px!important;}
+.lp-grid>.cd1 div[style*="font-size:16px"]{font-size:13.5px!important;line-height:1.25;}
+.lp-grid>.cd1 div[style*="font-size:12px"]{font-size:11px!important;line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;}
+.lp-grid>.cd1:first-child{grid-column:1/-1;flex-direction:row;align-items:center;justify-content:space-between;}
+.lp-grid>.cd1:first-child>div{flex-direction:row;align-items:center!important;}
+.lp-grid>.cd1:first-child>span.ms:last-child{display:inline-block;}
+/* skrin tahap */
+.lp-banner{border:3px solid var(--ink);border-radius:28px;box-shadow:0 6px 0 var(--ink);padding:16px;display:flex;flex-direction:column;gap:10px;color:var(--ink);}
+.lp-banner h2{font-family:'Lilita One',cursive;font-size:25px;line-height:1.15;margin:0;color:var(--nv);}
+.lp-banner .lp-matlamat{background:rgba(255,255,255,.65);border:2px solid var(--ink);border-radius:16px;padding:8px 10px;font-size:13px;font-weight:800;line-height:1.4;color:var(--nv);display:flex;gap:8px;align-items:flex-start;}
+.lp-langkah{display:flex;align-items:center;gap:12px;background:var(--pt);border:3px solid var(--ink);border-radius:20px;box-shadow:0 4px 0 var(--ink);padding:10px 12px;cursor:pointer;transition:transform .12s;}
+.lp-langkah:active{transform:translateY(3px);box-shadow:0 1px 0 var(--ink);}
+.lp-langkah .lp-no{width:38px;height:38px;border-radius:50%;border:3px solid var(--ink);display:flex;align-items:center;justify-content:center;font-family:'Lilita One',cursive;font-size:16px;flex-shrink:0;background:#E9EEF5;color:var(--nv);}
+.lp-langkah.siap .lp-no{background:var(--hj);color:var(--pt);}
+.lp-langkah.kini{background:#FFF6D6;}
+.lp-langkah.kini .lp-no{background:var(--kn);}
+.lp-langkah.tutup{opacity:.55;}
+.lp-langkah .lp-jenis{display:inline-flex;align-items:center;gap:3px;font-size:10px;font-weight:900;letter-spacing:.4px;text-transform:uppercase;border-radius:99px;padding:2px 7px;border:2px solid var(--ink);}
+.lp-langkah .lp-teks{font-weight:900;font-size:14px;color:var(--nv);line-height:1.25;}
+.lp-langkah .lp-sub{font-size:11.5px;font-weight:700;color:#475569;}
+.lp-bahagian{font-size:12px;font-weight:900;letter-spacing:.6px;text-transform:uppercase;color:var(--pt);margin:4px 0 -4px 4px;}
+.lp-uji{background:var(--nv2);color:var(--pt);border:3px solid var(--ink);border-radius:28px;box-shadow:0 6px 0 var(--ink);padding:16px;display:flex;flex-direction:column;gap:10px;}
+.lp-uji h3{font-family:'Lilita One',cursive;font-size:22px;margin:0;color:var(--kn);-webkit-text-stroke:4px var(--ink);paint-order:stroke fill;}
+.lp-kunci-nota{background:#FFF6D6;border:3px solid var(--ink);border-radius:22px;padding:12px;font-weight:800;font-size:13px;color:var(--nv);display:flex;flex-direction:column;gap:8px;}
 </style>
 </head>
 <body>
@@ -301,22 +362,34 @@ button:focus-visible,[role="button"]:focus-visible,input:focus-visible{outline:3
         <div class="pil-hud"><span class="ms" style="color:#E06D88;font-size:18px;">local_fire_department</span><span id="hud-streak">1 Hari</span></div>
       </div>
 
-      <!-- Kad Hero Utama -->
-      <div class="kt dp" style="display:flex;align-items:center;justify-content:space-between;gap:10px;">
-        <div style="display:flex;flex-direction:column;gap:8px;flex:1;">
-          <span class="mn" style="color:var(--nv);background:var(--pt);padding:3px 10px;border-radius:99px;border:2px solid var(--ink);width:fit-content;">KURIKULUM LENGKAP</span>
-          <h2 class="jd2" id="home-greet">Hai, Pelajar!</h2>
-          <p class="isi1" style="font-size:13px;">Teruskan perjalanan belajar Bahasa Mandarin hari ini.</p>
-          <button class="tb nv sm" style="width:fit-content;" onclick="bukaSkim('scr-levels')">Sambung Level</button>
+      <!-- Kad Hero Utama: Laluan Belajar -->
+      <div class="kt lp-hero">
+        <div class="lp-hero-atas">
+          <div style="display:flex;flex-direction:column;gap:8px;flex:1;min-width:0;">
+            <span class="lp-chip" id="lp-chip">TAHAP 1</span>
+            <h2 id="home-greet">Hai, Pelajar!</h2>
+            <div class="lp-tahap-nama" id="lp-hero-tahap"></div>
+          </div>
+          <div id="mascot-home" class="apung" style="flex-shrink:0;"></div>
         </div>
-        <div id="mascot-home" class="apung" style="flex-shrink:0;"></div>
+        <div style="display:flex;align-items:center;gap:10px;"><div class="lp-bar" style="flex:1;"><i id="lp-hero-bar" style="width:0%"></i></div><span id="lp-hero-kira" style="font-weight:900;font-size:12px;white-space:nowrap;"></span></div>
+        <div class="lp-seterusnya" id="lp-hero-seterusnya"></div>
+        <div style="display:flex;gap:10px;">
+          <button class="tb" style="flex:1;" onclick="lpTeruskan()"><span class="ms">play_arrow</span> Teruskan</button>
+          <button class="tb pt" style="padding:12px 16px;" onclick="lpBukaTahap(Math.min(lpKini(), LP_CFG.tahap.length - 1))" aria-label="Lihat tahap semasa"><span class="ms">map</span></button>
+        </div>
       </div>
 
       <!-- Sapaan & jejak pembelajaran -->
       <div class="kt" id="kad-sapa" style="padding:14px;"></div>
 
+      <!-- Peta Laluan Belajar -->
+      <div class="lp-tajuk-sek"><h3>Peta Pembelajaran</h3><span>Ikut tahap demi tahap</span></div>
+      <div class="lp-peta" id="lp-peta"></div>
+
       <!-- Grid Modul Utama -->
-      <div style="display:flex;flex-direction:column;gap:12px;">
+      <div class="lp-tajuk-sek"><h3>Semua Modul</h3><span>Buka bebas bila-bila masa</span></div>
+      <div class="lp-grid" id="lp-modul">
         <div class="cd1" onclick="mulaUlangKaji()">
           <div style="display:flex;align-items:center;gap:12px;">
             <div style="position:relative;width:48px;height:48px;border-radius:16px;background:var(--pt);color:var(--nv);border:3px solid var(--ink);display:flex;align-items:center;justify-content:center;flex-shrink:0;">
@@ -845,6 +918,16 @@ button:focus-visible,[role="button"]:focus-visible,input:focus-visible{outline:3
       </div>
 
       <button class="tb lebar" style="background:var(--mr);" onclick="resetKemajuan()">Set Semula Kemajuan</button>
+    </section>
+
+    <!-- LALUAN BELAJAR: SKRIN TAHAP -->
+    <section id="scr-laluan" class="screen bg-navy-dots">
+      <div style="display:flex;align-items:center;justify-content:space-between;">
+        <button class="rb" onclick="bukaSkim('scr-home')" aria-label="Kembali"><span class="ms">arrow_back</span></button>
+        <h2 class="jd1" id="lp-tahap-tajuk">Tahap 1</h2>
+        <div class="rb ghost"></div>
+      </div>
+      <div id="lp-tahap-isi" style="display:flex;flex-direction:column;gap:12px;"></div>
     </section>
 
     <!-- DOK NAVIGASI BAWAH -->
@@ -19198,6 +19281,1049 @@ window.addEventListener('DOMContentLoaded', () => {
   else if (mula === 'scr-profil') { bukaProfil(); }
   else { bukaSkim(mula); }
 });
+</script>
+<script>
+const LP_CFG = {
+ "teks": {
+  "intro": "Pinyin & 4 nada",
+  "tulis": "Tulis aksara Hanzi"
+ },
+ "tahap": [
+  {
+   "nama": "Pinyin, Nada & Sapaan",
+   "sub": "HSK 1",
+   "ikon": "graphic_eq",
+   "matlamat": "awak boleh menyebut bunyi pinyin, 4 nada dan sapaan asas.",
+   "langkah": [
+    [
+     "intro"
+    ],
+    [
+     "level",
+     1
+    ],
+    [
+     "level",
+     2
+    ],
+    [
+     "tulis",
+     8
+    ],
+    [
+     "ws"
+    ]
+   ],
+   "uji": [
+    [
+     "level",
+     1
+    ],
+    [
+     "level",
+     2
+    ]
+   ]
+  },
+  {
+   "nama": "Perkataan Pertama",
+   "sub": "HSK 1",
+   "ikon": "style",
+   "matlamat": "awak tahu perkataan asas tentang keluarga, makanan, kata kerja dan masa.",
+   "langkah": [
+    [
+     "level",
+     3
+    ],
+    [
+     "level",
+     4
+    ],
+    [
+     "level",
+     5
+    ],
+    [
+     "level",
+     6
+    ],
+    [
+     "special",
+     "sc-keluarga"
+    ],
+    [
+     "special",
+     "sc-makanan"
+    ],
+    [
+     "special",
+     "sc-warna"
+    ],
+    [
+     "tulis",
+     20
+    ]
+   ],
+   "uji": [
+    [
+     "level",
+     3
+    ],
+    [
+     "level",
+     4
+    ],
+    [
+     "level",
+     5
+    ],
+    [
+     "level",
+     6
+    ]
+   ]
+  },
+  {
+   "nama": "Ayat Asas",
+   "sub": "HSK 1",
+   "ikon": "edit_note",
+   "matlamat": "awak boleh membina ayat dengan 是 dan 有, bertanya soalan dan memperkenalkan diri.",
+   "langkah": [
+    [
+     "level",
+     7
+    ],
+    [
+     "level",
+     8
+    ],
+    [
+     "level",
+     9
+    ],
+    [
+     "level",
+     10
+    ],
+    [
+     "grammar",
+     "g1"
+    ],
+    [
+     "grammar",
+     "g2"
+    ],
+    [
+     "grammar",
+     "g3"
+    ],
+    [
+     "grammar",
+     "g4"
+    ],
+    [
+     "grammar",
+     "g5"
+    ],
+    [
+     "grammar",
+     "g6"
+    ],
+    [
+     "grammar",
+     "g8"
+    ],
+    [
+     "tulis",
+     41
+    ],
+    [
+     "baca",
+     "bc-1"
+    ],
+    [
+     "baca",
+     "bc-2"
+    ],
+    [
+     "conv",
+     "cv-1"
+    ],
+    [
+     "conv",
+     "cv-2"
+    ],
+    [
+     "rp",
+     "cv-1"
+    ]
+   ],
+   "uji": [
+    [
+     "level",
+     7
+    ],
+    [
+     "level",
+     8
+    ],
+    [
+     "level",
+     9
+    ],
+    [
+     "level",
+     10
+    ],
+    [
+     "grammar",
+     "g2"
+    ],
+    [
+     "grammar",
+     "g3"
+    ],
+    [
+     "grammar",
+     "g4"
+    ]
+   ]
+  },
+  {
+   "nama": "Hidup Harian",
+   "sub": "HSK 2",
+   "ikon": "forum",
+   "matlamat": "awak boleh bercakap tentang keluarga, membeli-belah, makanan dan tempat.",
+   "langkah": [
+    [
+     "level",
+     11
+    ],
+    [
+     "level",
+     12
+    ],
+    [
+     "level",
+     13
+    ],
+    [
+     "level",
+     14
+    ],
+    [
+     "level",
+     15
+    ],
+    [
+     "special",
+     "sc-nombor"
+    ],
+    [
+     "special",
+     "sc-tempat"
+    ],
+    [
+     "special",
+     "sc-kedai"
+    ],
+    [
+     "special",
+     "sc-rumah"
+    ],
+    [
+     "grammar",
+     "g7"
+    ],
+    [
+     "grammar",
+     "g9"
+    ],
+    [
+     "grammar",
+     "g10"
+    ],
+    [
+     "grammar",
+     "g11"
+    ],
+    [
+     "grammar",
+     "g12"
+    ],
+    [
+     "baca",
+     "bc-3"
+    ],
+    [
+     "baca",
+     "bc-4"
+    ],
+    [
+     "baca",
+     "bc-5"
+    ],
+    [
+     "conv",
+     "cv-3"
+    ],
+    [
+     "conv",
+     "cv-4"
+    ],
+    [
+     "conv",
+     "cv-5"
+    ],
+    [
+     "conv",
+     "cv-6"
+    ],
+    [
+     "rp",
+     "cv-4"
+    ]
+   ],
+   "uji": [
+    [
+     "level",
+     11
+    ],
+    [
+     "level",
+     12
+    ],
+    [
+     "level",
+     13
+    ],
+    [
+     "level",
+     14
+    ],
+    [
+     "level",
+     15
+    ]
+   ]
+  },
+  {
+   "nama": "Lebih Yakin",
+   "sub": "HSK 2",
+   "ikon": "trending_up",
+   "matlamat": "awak boleh membuat janji temu, menerangkan rasa sakit, cuaca dan hobi.",
+   "langkah": [
+    [
+     "level",
+     16
+    ],
+    [
+     "level",
+     17
+    ],
+    [
+     "level",
+     18
+    ],
+    [
+     "level",
+     19
+    ],
+    [
+     "level",
+     20
+    ],
+    [
+     "special",
+     "sc-masa"
+    ],
+    [
+     "special",
+     "sc-perasaan"
+    ],
+    [
+     "special",
+     "sc-badan"
+    ],
+    [
+     "special",
+     "sc-cuaca"
+    ],
+    [
+     "special",
+     "sc-hobi"
+    ],
+    [
+     "special",
+     "sc-angkut"
+    ],
+    [
+     "grammar",
+     "g13"
+    ],
+    [
+     "grammar",
+     "g14"
+    ],
+    [
+     "grammar",
+     "g16"
+    ],
+    [
+     "grammar",
+     "g19"
+    ],
+    [
+     "baca",
+     "bc-11"
+    ],
+    [
+     "baca",
+     "bc-12"
+    ],
+    [
+     "baca",
+     "bc-6"
+    ],
+    [
+     "conv",
+     "cv-7"
+    ],
+    [
+     "conv",
+     "cv-8"
+    ],
+    [
+     "conv",
+     "cv-9"
+    ],
+    [
+     "conv",
+     "cv-10"
+    ],
+    [
+     "conv",
+     "cv-11"
+    ],
+    [
+     "conv",
+     "cv-14"
+    ],
+    [
+     "rp",
+     "cv-9"
+    ]
+   ],
+   "uji": [
+    [
+     "level",
+     16
+    ],
+    [
+     "level",
+     17
+    ],
+    [
+     "level",
+     18
+    ],
+    [
+     "level",
+     19
+    ],
+    [
+     "level",
+     20
+    ]
+   ]
+  },
+  {
+   "nama": "Pertengahan",
+   "sub": "HSK 3",
+   "ikon": "school",
+   "matlamat": "awak boleh berbual di sekolah, tempat kerja dan ketika melancong dengan ayat yang lebih panjang.",
+   "langkah": [
+    [
+     "level",
+     21
+    ],
+    [
+     "level",
+     22
+    ],
+    [
+     "level",
+     23
+    ],
+    [
+     "level",
+     24
+    ],
+    [
+     "level",
+     25
+    ],
+    [
+     "special",
+     "sc-sekolah"
+    ],
+    [
+     "special",
+     "sc-kerja"
+    ],
+    [
+     "special",
+     "sc-pakaian"
+    ],
+    [
+     "special",
+     "sc-buah"
+    ],
+    [
+     "grammar",
+     "g15"
+    ],
+    [
+     "grammar",
+     "g20"
+    ],
+    [
+     "grammar",
+     "g21"
+    ],
+    [
+     "grammar",
+     "g22"
+    ],
+    [
+     "grammar",
+     "g24"
+    ],
+    [
+     "baca",
+     "bc-7"
+    ],
+    [
+     "baca",
+     "bc-8"
+    ],
+    [
+     "baca",
+     "bc-13"
+    ],
+    [
+     "baca",
+     "bc-14"
+    ],
+    [
+     "baca",
+     "bc-15"
+    ],
+    [
+     "conv",
+     "cv-12"
+    ],
+    [
+     "conv",
+     "cv-13"
+    ],
+    [
+     "conv",
+     "cv-15"
+    ],
+    [
+     "conv",
+     "cv-16"
+    ],
+    [
+     "conv",
+     "cv-17"
+    ],
+    [
+     "conv",
+     "cv-23"
+    ],
+    [
+     "rp",
+     "cv-17"
+    ]
+   ],
+   "uji": [
+    [
+     "level",
+     21
+    ],
+    [
+     "level",
+     22
+    ],
+    [
+     "level",
+     23
+    ],
+    [
+     "level",
+     24
+    ],
+    [
+     "level",
+     25
+    ]
+   ]
+  },
+  {
+   "nama": "Ke Arah Lancar",
+   "sub": "HSK 3",
+   "ikon": "workspace_premium",
+   "matlamat": "awak menguasai kosa kata HSK 3, struktur 把 dan 被, dan boleh mengendalikan situasi sebenar.",
+   "langkah": [
+    [
+     "level",
+     26
+    ],
+    [
+     "level",
+     27
+    ],
+    [
+     "level",
+     28
+    ],
+    [
+     "level",
+     29
+    ],
+    [
+     "level",
+     30
+    ],
+    [
+     "special",
+     "sc-haiwan"
+    ],
+    [
+     "special",
+     "sc-dapur"
+    ],
+    [
+     "special",
+     "sc-teknologi"
+    ],
+    [
+     "special",
+     "sc-perayaan"
+    ],
+    [
+     "special",
+     "sc-malaysia"
+    ],
+    [
+     "grammar",
+     "g17"
+    ],
+    [
+     "grammar",
+     "g18"
+    ],
+    [
+     "grammar",
+     "g23"
+    ],
+    [
+     "grammar",
+     "g25"
+    ],
+    [
+     "grammar",
+     "g26"
+    ],
+    [
+     "grammar",
+     "g27"
+    ],
+    [
+     "grammar",
+     "g28"
+    ],
+    [
+     "baca",
+     "bc-9"
+    ],
+    [
+     "baca",
+     "bc-10"
+    ],
+    [
+     "baca",
+     "bc-16"
+    ],
+    [
+     "baca",
+     "bc-17"
+    ],
+    [
+     "baca",
+     "bc-18"
+    ],
+    [
+     "conv",
+     "cv-18"
+    ],
+    [
+     "conv",
+     "cv-19"
+    ],
+    [
+     "conv",
+     "cv-20"
+    ],
+    [
+     "conv",
+     "cv-21"
+    ],
+    [
+     "conv",
+     "cv-22"
+    ],
+    [
+     "conv",
+     "cv-24"
+    ],
+    [
+     "conv",
+     "cv-25"
+    ],
+    [
+     "conv",
+     "cv-26"
+    ],
+    [
+     "conv",
+     "cv-27"
+    ],
+    [
+     "conv",
+     "cv-28"
+    ],
+    [
+     "conv",
+     "cv-29"
+    ],
+    [
+     "conv",
+     "cv-30"
+    ],
+    [
+     "rp",
+     "cv-28"
+    ]
+   ],
+   "uji": [
+    [
+     "level",
+     26
+    ],
+    [
+     "level",
+     27
+    ],
+    [
+     "level",
+     28
+    ],
+    [
+     "level",
+     29
+    ],
+    [
+     "level",
+     30
+    ]
+   ]
+  }
+ ]
+};
+
+/* ================= LALUAN BELAJAR (tahap demi tahap) =================
+   Menyusun modul sedia ada (Pengenalan, Level, Kategori Khas, Grammar,
+   Perbualan, Bacaan, Menulis) mengikut urutan belajar yang betul.
+   Setiap tahap ada Ujian Tahap; lulus untuk membuka tahap seterusnya.
+   Semua modul lama masih boleh dibuka bebas dari "Semua Modul". */
+const LP_WARNA = ['#F2C4CE', '#9FD8F2', '#FFD98A', '#B8E6C1', '#D4C4F7', '#FFC2A8', '#A6E8DD', '#F7B6CF'];
+const LP_JENIS = {
+  intro:   { nama: 'Pengenalan', ikon: 'menu_book', warna: '#E9EEF5' },
+  tulis:   { nama: 'Menulis', ikon: 'draw', warna: '#FCE4EA' },
+  ws:      { nama: 'Cetak', ikon: 'print', warna: '#E9EEF5' },
+  level:   { nama: 'Kosa Kata', ikon: 'school', warna: '#DCEBFF' },
+  special: { nama: 'Tema', ikon: 'category', warna: '#FFF1C9' },
+  grammar: { nama: 'Tatabahasa', ikon: 'account_tree', warna: '#E8DDFB' },
+  conv:    { nama: 'Perbualan', ikon: 'forum', warna: '#D7F3E0' },
+  rp:      { nama: 'Bertutur', ikon: 'mic', warna: '#FFE0D1' },
+  baca:    { nama: 'Bacaan', ikon: 'auto_stories', warna: '#FFE9C7' },
+  latih:   { nama: 'Latihan Ayat', ikon: 'sort', warna: '#E0F2F1' }
+};
+let LP_DARI = false;      // langkah dibuka dari laluan; kembali ke skrin tahap
+let LP_RPDARI = false;    // latihan bertutur dibuka dari laluan
+let LP_TAHAP = 0;         // tahap yang sedang dilihat
+
+function lpS() {
+  if (!S.lp || typeof S.lp !== 'object') S.lp = {};
+  if (!S.lp.lawat) S.lp.lawat = {};
+  if (!S.lp.raikan) S.lp.raikan = {};
+  return S.lp;
+}
+
+function lpObjek(j, id) {
+  if (j === 'level') return levelsData.find(x => x.id === id);
+  if (j === 'special') return specialCategoriesData.find(x => x.id === id);
+  if (j === 'grammar') return grammarLabData.find(x => x.id === id);
+  if (j === 'conv' || j === 'rp') return conversationLabData.find(x => x.id === id);
+  if (j === 'baca') return (typeof bacaData !== 'undefined') ? bacaData.find(x => x.id === id) : null;
+  return null;
+}
+
+function lpRpSiap(id) { return !!(S.rp && S.rp[id] && Object.keys(S.rp[id]).length); }
+
+function lpSiap(l) {
+  const j = l[0], id = l[1];
+  switch (j) {
+    case 'intro': return !!lpS().lawat['scr-intro'];
+    case 'ws': return !!lpS().lawat['scr-worksheet'];
+    case 'tulis': return Object.keys(S.tulis || {}).length >= id;
+    case 'level': case 'special': case 'grammar':
+      return !!(S.selesai && S.selesai[j + '-' + id]);
+    case 'conv': return !!(S.selesai && S.selesai['conv-' + id]) || lpRpSiap(id);
+    case 'rp': return lpRpSiap(id);
+    case 'baca': return !!(S.baca && S.baca[id]);
+    case 'latih': return !!(S.latih && (S.latih.susun || S.latih.isi));
+  }
+  return false;
+}
+
+function lpTeks(l) {
+  const j = l[0], id = l[1], o = lpObjek(j, id);
+  const C = LP_CFG.teks || {};
+  switch (j) {
+    case 'intro': return { t: C.intro || 'Pengenalan huruf & bunyi', s: 'Baca nota dan dengar setiap bunyi' };
+    case 'ws': return { t: 'Cetak & tulis worksheet', s: 'Latih tangan menulis di atas kertas' };
+    case 'tulis': return { t: (C.tulis || 'Latih menulis') + ' (' + Math.min(Object.keys(S.tulis || {}).length, id) + '/' + id + ')', s: 'Surih huruf di Writing Lab ikut urutan gurisan' };
+    case 'latih': return { t: 'Latihan Ayat: susun & isi tempat kosong', s: 'Bina ayat sendiri daripada perkataan' };
+    case 'baca': return o ? { t: o.emoji + ' ' + o.ko, s: o.ms + ' · baca & jawab soalan' } : { t: id, s: '' };
+    case 'rp': return o ? { t: 'Berlakon: ' + lpPendek(o.title), s: 'Bercakap guna mikrofon dengan watak' } : { t: id, s: '' };
+    case 'conv': return o ? { t: lpPendek(o.title), s: o.desc } : { t: id, s: '' };
+    default: return o ? { t: lpPendek(o.title), s: (o.items ? o.items.length + ' kad · ' : '') + 'belajar kad, lulus kuiz' } : { t: String(id), s: '' };
+  }
+}
+function lpPendek(t) { return String(t).replace(/^(HSK \d · )?(Level|Situasi|Lesson|Basic)\s*\d+:\s*/i, '').replace(/^\d+\.\s*/, ''); }
+
+function lpLulus(i) { return !!(S.selesai && S.selesai['tahap-' + (i + 1)]); }
+function lpBuka(i) { return i === 0 || lpLulus(i - 1); }
+function lpKira(i) {
+  const L = LP_CFG.tahap[i].langkah;
+  const siap = L.filter(lpSiap).length;
+  return { siap, jumlah: L.length, pct: L.length ? siap / L.length : 0 };
+}
+function lpKini() {
+  const n = LP_CFG.tahap.length;
+  for (let i = 0; i < n; i++) if (lpBuka(i) && !lpLulus(i)) return i;
+  return n; // semua tahap lulus
+}
+
+/* langkah seterusnya yang disyorkan */
+function lpSeterusnya() {
+  const i = lpKini();
+  if (i >= LP_CFG.tahap.length) return { i: LP_CFG.tahap.length - 1, k: -2, teks: 'Semua tahap selesai! Ulang kaji atau cuba Perbualan lebih sukar.' };
+  const L = LP_CFG.tahap[i].langkah;
+  const k = L.findIndex(l => !lpSiap(l));
+  if (k < 0) return { i, k: -1, teks: 'Ujian Tahap ' + (i + 1) + ' (lulus untuk buka tahap seterusnya)' };
+  return { i, k, teks: lpTeks(L[k]).t };
+}
+
+function lpTeruskan() {
+  const n = lpSeterusnya();
+  if (n.k >= 0) lpBukaLangkah(n.i, n.k);
+  else if (n.k === -1) lpMulaUjian(n.i);
+  else lpBukaTahap(n.i);
+}
+
+function lpBukaTahap(i) {
+  LP_TAHAP = i; lpS().lihat = i;
+  bukaSkim('scr-laluan');
+}
+
+function lpBukaLangkah(i, k) {
+  if (!lpBuka(i)) { toast('Lulus Ujian Tahap ' + i + ' dahulu untuk buka tahap ini 🔒'); bunyiKesan('salah'); return; }
+  const l = LP_CFG.tahap[i].langkah[k], j = l[0], id = l[1];
+  LP_TAHAP = i; lpS().lihat = i;
+  LP_DARI = true;
+  if (j === 'intro') bukaSkim('scr-intro');
+  else if (j === 'ws') bukaWorksheet();
+  else if (j === 'latih') bukaLatih();
+  else if (j === 'baca') bukaBaca(id);
+  else if (j === 'tulis') {
+    let idx = writingData.findIndex(w => !(S.tulis && S.tulis[w.char]));
+    if (idx < 0) idx = 0;
+    pilihWriting(idx);
+  } else if (j === 'rp') {
+    bukaModul('conv', id);
+    if (curModul) curModul.back = 'scr-laluan';
+    bukaRP();
+    LP_RPDARI = document.querySelector('.screen.active') && document.querySelector('.screen.active').id === 'scr-roleplay';
+  } else {
+    bukaModul(j, id);
+    if (curModul) curModul.back = 'scr-laluan';
+  }
+}
+
+/* Ujian Tahap: 10 soalan rawak daripada modul utama tahap itu */
+function lpMulaUjian(i) {
+  if (!lpBuka(i)) { toast('Lulus Ujian Tahap ' + i + ' dahulu 🔒'); bunyiKesan('salah'); return; }
+  const st = LP_CFG.tahap[i];
+  let pool = [];
+  st.uji.forEach(u => { const o = lpObjek(u[0], u[1]); if (o && o.items) pool = pool.concat(o.items); });
+  const lihat = new Set();
+  pool = pool.filter(x => { const k = x.char + '|' + x.desc; if (lihat.has(k)) return false; lihat.add(k); return true; });
+  pool.sort(() => Math.random() - 0.5);
+  LP_TAHAP = i;
+  curModul = { key: 'tahap-' + (i + 1), data: { id: 'tahap-' + (i + 1), title: 'Ujian Tahap ' + (i + 1), items: pool.slice(0, 40) }, back: 'scr-laluan', badge: 'UJIAN TAHAP ' + (i + 1) };
+  curStudyIdx = 0;
+  paparKadStudy();
+  mulaKuiz();
+  toast('Ujian Tahap ' + (i + 1) + ': 10 soalan, perlu 60% untuk lulus');
+}
+
+function lpEsc(t) { return String(t).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c])); }
+
+/* ---------- Laman utama: kad hero + peta ---------- */
+function lpRenderHome() {
+  const N = LP_CFG.tahap.length, kini = lpKini(), n = lpSeterusnya();
+  const iH = Math.min(kini, N - 1), st = LP_CFG.tahap[iH], kr = lpKira(iH);
+  const chip = document.getElementById('lp-chip');
+  if (chip) chip.innerHTML = kini >= N ? '<span class="ms" style="font-size:14px;">workspace_premium</span> SEMUA TAHAP SELESAI' : `TAHAP ${kini + 1} DARI ${N}`;
+  const nm = document.getElementById('lp-hero-tahap');
+  if (nm) nm.textContent = (st.sub ? st.sub + ' · ' : '') + st.nama;
+  const bar = document.getElementById('lp-hero-bar');
+  if (bar) bar.style.width = Math.round((kini >= N ? 1 : kr.pct) * 100) + '%';
+  const kira = document.getElementById('lp-hero-kira');
+  if (kira) kira.textContent = kini >= N ? 'Tahniah!' : `${kr.siap}/${kr.jumlah} langkah`;
+  const sn = document.getElementById('lp-hero-seterusnya');
+  if (sn) sn.innerHTML = `<span class="ms">${n.k === -1 ? 'military_tech' : (n.k === -2 ? 'celebration' : 'arrow_forward')}</span><span>${n.k === -2 ? '' : 'Seterusnya: '}${lpEsc(n.teks)}</span>`;
+
+  const peta = document.getElementById('lp-peta');
+  if (!peta) return;
+  peta.innerHTML = LP_CFG.tahap.map((t, i) => {
+    const buka = lpBuka(i), lulus = lpLulus(i), k = lpKira(i);
+    const kelas = !buka ? 'kunci' : (lulus ? 'siap' : 'kini');
+    const status = !buka ? '<span class="lp-status kunci">🔒 Terkunci</span>'
+      : (lulus ? '<span class="lp-status siap">✓ Lulus</span>' : '<span class="lp-status kini">Sedang belajar</span>');
+    return `<div class="lp-nod ${kelas}" onclick="lpBukaTahap(${i})">
+      <div class="lp-bulat" style="background:${LP_WARNA[i % LP_WARNA.length]};"><span class="ms">${!buka ? 'lock' : (lulus ? 'check' : t.ikon)}</span><b>${i + 1}</b></div>
+      <div class="lp-kad">
+        <div class="lp-kad-atas"><span class="lp-kecil">Tahap ${i + 1}${t.sub ? ' · ' + t.sub : ''}</span>${status}</div>
+        <div class="lp-nama">${lpEsc(t.nama)}</div>
+        <div class="lp-bar cerah" style="height:10px;border-width:2px;"><i style="width:${Math.round(k.pct * 100)}%;border-right-width:2px;"></i></div>
+        <div class="lp-kecil" style="text-transform:none;letter-spacing:0;font-weight:800;">${k.siap}/${k.jumlah} langkah${lulus ? ' · ujian lulus' : ''}</div>
+      </div></div>`;
+  }).join('');
+}
+
+/* ---------- Skrin tahap ---------- */
+function lpRenderTahap() {
+  const i = LP_TAHAP, t = LP_CFG.tahap[i];
+  if (!t) return;
+  const buka = lpBuka(i), lulus = lpLulus(i), kr = lpKira(i);
+  const warna = LP_WARNA[i % LP_WARNA.length];
+  document.getElementById('lp-tahap-tajuk').textContent = 'Tahap ' + (i + 1);
+  const n = lpSeterusnya();
+  const kiniK = (n.i === i && n.k >= 0) ? n.k : -1;
+
+  let html = `<div class="lp-banner" style="background:${warna};">
+    <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;">
+      <span class="lp-chip" style="background:var(--pt);">${t.sub ? lpEsc(t.sub) + ' · ' : ''}${kr.siap}/${kr.jumlah} langkah</span>
+      ${lulus ? '<span class="lp-status siap">✓ Ujian lulus</span>' : (buka ? '' : '<span class="lp-status kunci">🔒 Terkunci</span>')}
+    </div>
+    <h2>${lpEsc(t.nama)}</h2>
+    <div class="lp-bar cerah"><i style="width:${Math.round(kr.pct * 100)}%;"></i></div>
+    <div class="lp-matlamat"><span class="ms" style="font-size:20px;">flag</span><span>Selepas tahap ini: ${lpEsc(t.matlamat)}</span></div>
+  </div>`;
+
+  if (!buka) {
+    html += `<div class="lp-kunci-nota"><div><span class="ms" style="vertical-align:middle;">lock</span> Tahap ini dibuka selepas awak lulus <b>Ujian Tahap ${i}</b>.</div>
+      <button class="tb sm" onclick="lpBukaTahap(${i - 1})">Pergi ke Tahap ${i}</button>
+      <div style="font-size:12px;font-weight:700;color:#475569;">Dah biasa dengan Tahap ${i}? Ambil ujiannya terus untuk lompat ke sini.</div>
+      <button class="tb pt sm" onclick="lpMulaUjian(${i - 1})">Ambil Ujian Tahap ${i}</button></div>`;
+  }
+
+  let bahagianLalu = null;
+  html += t.langkah.map((l, k) => {
+    const siap = lpSiap(l), J = LP_JENIS[l[0]] || LP_JENIS.level, x = lpTeks(l);
+    const bh = J.nama;
+    let tajukBh = '';
+    if (bh !== bahagianLalu) { bahagianLalu = bh; tajukBh = `<div class="lp-bahagian">${bh}</div>`; }
+    const kelas = !buka ? 'tutup' : (siap ? 'siap' : (k === kiniK ? 'kini' : ''));
+    return tajukBh + `<div class="lp-langkah ${kelas}" onclick="lpBukaLangkah(${i},${k})">
+      <div class="lp-no">${siap ? '✓' : k + 1}</div>
+      <div style="flex:1;min-width:0;display:flex;flex-direction:column;gap:3px;">
+        <div style="display:flex;gap:6px;align-items:center;flex-wrap:wrap;"><span class="lp-jenis" style="background:${J.warna};"><span class="ms" style="font-size:13px;">${J.ikon}</span>${J.nama}</span>${k === kiniK ? '<span class="lp-jenis" style="background:var(--kn);">Seterusnya</span>' : ''}</div>
+        <div class="lp-teks">${lpEsc(x.t)}</div>
+        <div class="lp-sub">${lpEsc(x.s)}</div>
+      </div>
+      <span class="ms" style="color:var(--nv);">${buka ? 'chevron_right' : 'lock'}</span></div>`;
+  }).join('');
+
+  const semuaSiap = kr.siap === kr.jumlah;
+  html += `<div class="lp-uji">
+    <div style="display:flex;align-items:center;gap:10px;"><span class="ms" style="font-size:34px;color:var(--kn);">military_tech</span><h3>Ujian Tahap ${i + 1}</h3></div>
+    <div style="font-size:13px;font-weight:700;line-height:1.45;">${lulus ? 'Lulus! Tahap ' + (i + 2 <= LP_CFG.tahap.length ? (i + 2) + ' sudah dibuka.' : 'akhir selesai. Tahniah!') : '10 soalan rawak daripada tahap ini, 3 nyawa, perlu 60% untuk lulus. ' + (semuaSiap ? 'Semua langkah sudah siap, awak sedia!' : 'Disyorkan selepas semua langkah siap, tapi awak boleh cuba bila-bila masa.')}</div>
+    <button class="tb ${lulus ? 'pt' : (semuaSiap ? 'hj' : '')} lebar" ${buka ? '' : 'disabled'} onclick="lpMulaUjian(${i})">${lulus ? 'Ulang Ujian' : 'Ambil Ujian Tahap ' + (i + 1)}</button>
+    ${lulus && i + 1 < LP_CFG.tahap.length ? `<button class="tb sm lebar" onclick="lpBukaTahap(${i + 1})">Tahap ${i + 2} <span class="ms">arrow_forward</span></button>` : ''}
+  </div>`;
+  document.getElementById('lp-tahap-isi').innerHTML = html;
+
+  // raikan tahap baharu yang lulus
+  const R = lpS().raikan;
+  if (lulus && !R[i]) {
+    R[i] = 1; saveState();
+    setTimeout(() => { try { konfeti(); } catch (e) {} toast(i + 1 < LP_CFG.tahap.length ? `Tahap ${i + 1} lulus! Tahap ${i + 2} kini dibuka 🔓` : 'Semua tahap selesai! Hebat! 🏆'); }, 500);
+  }
+}
+
+/* ---------- Sambungan kepada fungsi sedia ada ---------- */
+(function () {
+  LP_TAHAP = (S.lp && S.lp.lihat) || 0;
+  const LP_KEMBALI = ['scr-home', 'scr-levels', 'scr-grammar', 'scr-conv', 'scr-special', 'scr-baca'];
+  const asal = bukaSkim;
+  bukaSkim = function (id) {
+    if (id !== 'scr-roleplay') LP_RPDARI = false;
+    if (id === 'scr-laluan') LP_DARI = false;
+    else if (LP_DARI && LP_KEMBALI.includes(id)) { id = 'scr-laluan'; LP_DARI = false; }
+    if (id === 'scr-intro' || id === 'scr-worksheet') lpS().lawat[id] = 1;
+    asal(id);
+    if (id === 'scr-laluan') lpRenderTahap();
+    if (id === 'scr-home') lpRenderHome();
+  };
+  const asalCadangan = cadanganSeterusnya;
+  cadanganSeterusnya = function () {
+    const due = (typeof srsDue === 'function') ? srsDue().length : 0;
+    if (due >= 3) return asalCadangan();
+    const n = lpSeterusnya();
+    const t = LP_CFG.tahap[n.i];
+    if (n.k === -2) return asalCadangan();
+    return { teks: (n.k === -1 ? 'cuba ' : 'teruskan Tahap ' + (n.i + 1) + ' (' + t.nama + '): ') + n.teks, aksi: lpTeruskan, butang: 'Teruskan' };
+  };
+  if (typeof tutupRP === 'function') {
+    const asalTutupRP = tutupRP;
+    tutupRP = function () {
+      if (LP_RPDARI) { LP_RPDARI = false; if (typeof rpHenti === 'function') rpHenti(); bukaSkim('scr-laluan'); return; }
+      asalTutupRP();
+    };
+  }
+  // dok bawah sentiasa membawa ke skrin yang ditekan
+  document.addEventListener('click', function (e) {
+    if (e.target && e.target.closest && e.target.closest('#dock')) { LP_DARI = false; LP_RPDARI = false; }
+  }, true);
+  if (typeof skrinSelamat !== 'undefined' && !skrinSelamat.includes('scr-laluan')) skrinSelamat.push('scr-laluan');
+})();
 </script>
 <script>
 if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')) {
