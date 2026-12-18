@@ -1,5 +1,5 @@
 /* Mandarin Master - service worker (offline). Tukar VERSI bila fail aplikasi dikemas kini. */
-const VERSI = 'mandarin-master-v11';
+const VERSI = 'mandarin-master-v12';
 const FAIL_UTAMA = ['./', './index.html', './manifest.json',
   './icon-192.png', './icon-512.png', './icon-maskable-512.png', './apple-touch-icon.png'];
 
